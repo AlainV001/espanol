@@ -2165,6 +2165,18 @@
             {
               "es": "poseer",
               "fr": "posséder"
+            },
+            {
+              "es": "soñar",
+              "fr": "rêver"
+            },
+            {
+              "es": "viajar",
+              "fr": "voyager"
+            },
+            {
+              "es": "volver",
+              "fr": "revenir / retourner"
             }
           ]
         },
@@ -2445,6 +2457,114 @@
             {
               "es": "el apartado",
               "fr": "la section / le paragraphe"
+            },
+            {
+              "es": "la cocina",
+              "fr": "la cuisine"
+            },
+            {
+              "es": "el corazón",
+              "fr": "le cœur"
+            },
+            {
+              "es": "el fuego",
+              "fr": "le feu"
+            },
+            {
+              "es": "la cena",
+              "fr": "le dîner"
+            },
+            {
+              "es": "la montaña",
+              "fr": "la montagne"
+            },
+            {
+              "es": "la guitarra",
+              "fr": "la guitare"
+            },
+            {
+              "es": "el avión",
+              "fr": "l'avion"
+            },
+            {
+              "es": "el viento",
+              "fr": "le vent"
+            },
+            {
+              "es": "el mar",
+              "fr": "la mer"
+            },
+            {
+              "es": "¿Qué hora es?",
+              "fr": "Quelle heure est-il ?"
+            },
+            {
+              "es": "¿Qué voy a hacer?",
+              "fr": "Qu'est-ce que je vais faire ?"
+            },
+            {
+              "es": "la moto",
+              "fr": "la moto"
+            },
+            {
+              "es": "la lluvia",
+              "fr": "la pluie"
+            },
+            {
+              "es": "la noche",
+              "fr": "la nuit"
+            },
+            {
+              "es": "la vecina",
+              "fr": "la voisine"
+            },
+            {
+              "es": "camelar",
+              "fr": "séduire / draguer (familier)"
+            },
+            {
+              "es": "la canela",
+              "fr": "la cannelle"
+            },
+            {
+              "es": "menear",
+              "fr": "secouer / remuer"
+            },
+            {
+              "es": "la castaña",
+              "fr": "la châtaigne"
+            },
+            {
+              "es": "un banco",
+              "fr": "une banque"
+            },
+            {
+              "es": "estoy soltero",
+              "fr": "je suis célibataire"
+            },
+            {
+              "es": "tengo pareja",
+              "fr": "j'ai un copain / une copine"
+            },
+            {
+              "es": "me levanto a",
+              "fr": "je me lève à"
+            },
+            {
+              "es": "vegetariano",
+              "fr": "végétarien"
+            },
+            {
+              "es": "los domingos",
+              "fr": "le dimanche (habituellement)"
+            },
+            {
+              "es": "los sábados",
+              "fr": "le samedi (habituellement)"
+            },
+            {
+              "es": "me quedo en",
+              "fr": "je reste à / dans"
             }
           ]
         }
@@ -4009,6 +4129,300 @@
               "fr": "J'ai acheté des fleurs pour ma mère.",
               "blankWord": "para",
               "blankOptions": ["porque", "por", "para"]
+            }
+          ]
+        },
+        {
+          "id": "gramatica-se-su-estructura",
+          "title": "SE y SU/SUS: estructura",
+          "kind": "vocab",
+          "updated": "2026-11-22",
+          "notes": [
+            "SE es el pronombre reflexivo de verbos como LLAMARSE: se usa con él/ella/usted (se llama) y con ellos/ellas/ustedes (se llaman).",
+            "SU/SUS es un adjetivo posesivo que va delante de un sustantivo y significa de él, de ella, de usted, de ellos, de ellas o de ustedes. Solo cambia según el sustantivo (singular su, plural sus), nunca según el género o el número del poseedor."
+          ],
+          "notesFr": [
+            "SE est le pronom réfléchi des verbes comme LLAMARSE : on l'utilise avec il/elle/vous de politesse (se llama) et avec ils/elles/vous de politesse au pluriel (se llaman).",
+            "SU/SUS est un adjectif possessif placé devant un nom. Il signifie son, sa ou leur selon le contexte. Il ne varie que selon le nom possédé (singulier su, pluriel sus), jamais selon le genre ou le nombre du possesseur, contrairement au français son/sa/leur."
+          ],
+          "items": [
+            {
+              "es": "Ella se llama María.",
+              "fr": "Elle s'appelle María. (SE : pronom réfléchi de llamarse)"
+            },
+            {
+              "es": "Su apellido es García.",
+              "fr": "Son nom de famille est García. (SU : adjectif possessif devant un nom)"
+            },
+            {
+              "es": "Él se llama Pedro.",
+              "fr": "Il s'appelle Pedro. (SE : pronom réfléchi de llamarse)"
+            },
+            {
+              "es": "Su nombre es Pedro.",
+              "fr": "Son prénom est Pedro. (SU : adjectif possessif devant un nom)"
+            },
+            {
+              "es": "¿Cómo se llama tu amigo?",
+              "fr": "Comment s'appelle ton ami ? (SE : pronom réfléchi de llamarse)"
+            },
+            {
+              "es": "Su amigo se llama Luis.",
+              "fr": "Son ami s'appelle Luis. (SU devant le nom, SE avec le verbe)"
+            },
+            {
+              "es": "Los niños se llaman Ana y Luis.",
+              "fr": "Les enfants s'appellent Ana et Luis. (SE : pronom réfléchi, pluriel)"
+            },
+            {
+              "es": "Sus nombres son Ana y Luis.",
+              "fr": "Leurs prénoms sont Ana et Luis. (SUS : pluriel du nom, pas du possesseur)"
+            },
+            {
+              "es": "Usted se llama señor López, ¿verdad?",
+              "fr": "Vous vous appelez monsieur López, n'est-ce pas ? (SE : pronom réfléchi avec usted)"
+            },
+            {
+              "es": "Su correo electrónico es importante.",
+              "fr": "Son adresse e-mail est importante. (SU : adjectif possessif devant un nom)"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-se-su-frases",
+          "title": "Completa con SE o SU/SUS",
+          "kind": "phrase",
+          "updated": "2026-11-22",
+          "items": [
+            {
+              "es": "Mi amigo se llama Pedro.",
+              "fr": "Mon ami s'appelle Pedro.",
+              "blankWord": "se",
+              "blankOptions": ["se", "su", "sus"]
+            },
+            {
+              "es": "El perro de mi vecino se llama Rex.",
+              "fr": "Le chien de mon voisin s'appelle Rex.",
+              "blankWord": "se",
+              "blankOptions": ["se", "su", "sus"]
+            },
+            {
+              "es": "Me gusta su apellido.",
+              "fr": "J'aime son nom de famille.",
+              "blankWord": "su",
+              "blankOptions": ["se", "su", "sus"]
+            },
+            {
+              "es": "No conozco su apellido.",
+              "fr": "Je ne connais pas son nom de famille.",
+              "blankWord": "su",
+              "blankOptions": ["se", "su", "sus"]
+            },
+            {
+              "es": "Me gustan sus zapatos.",
+              "fr": "J'aime ses chaussures.",
+              "blankWord": "sus",
+              "blankOptions": ["se", "su", "sus"]
+            },
+            {
+              "es": "No sé cómo se llaman los hijos de Elena.",
+              "fr": "Je ne sais pas comment s'appellent les enfants d'Elena.",
+              "blankWord": "se",
+              "blankOptions": ["se", "su", "sus"]
+            },
+            {
+              "es": "Tengo dos amigas y siempre recuerdo sus nombres.",
+              "fr": "J'ai deux amies et je me souviens toujours de leurs prénoms.",
+              "blankWord": "sus",
+              "blankOptions": ["se", "su", "sus"]
+            },
+            {
+              "es": "Nunca olvido su número de teléfono.",
+              "fr": "Je n'oublie jamais son numéro de téléphone.",
+              "blankWord": "su",
+              "blankOptions": ["se", "su", "sus"]
+            }
+          ]
+        },
+        {
+          "id": "gramatica-interrogativos",
+          "title": "Los interrogativos",
+          "kind": "vocab",
+          "updated": "2026-11-22",
+          "notes": [
+            "Los interrogativos siempre llevan tilde y se usan entre ¿ y ?.",
+            "CUÁL/CUÁLES y CUÁNTO/CUÁNTA/CUÁNTOS/CUÁNTAS cambian según el sustantivo al que se refieren."
+          ],
+          "notesFr": [
+            "Les mots interrogatifs portent toujours un accent écrit et s'utilisent entre ¿ et ?.",
+            "CUÁL/CUÁLES et CUÁNTO/CUÁNTA/CUÁNTOS/CUÁNTAS changent selon le nom auquel ils se réfèrent."
+          ],
+          "items": [
+            {
+              "es": "¿quién?",
+              "fr": "qui ?"
+            },
+            {
+              "es": "¿quiénes?",
+              "fr": "qui ? (plusieurs personnes)"
+            },
+            {
+              "es": "¿dónde?",
+              "fr": "où ?"
+            },
+            {
+              "es": "¿de dónde?",
+              "fr": "d'où ?"
+            },
+            {
+              "es": "¿por qué?",
+              "fr": "pourquoi ?"
+            },
+            {
+              "es": "¿qué?",
+              "fr": "quoi ? / quel(le) ?"
+            },
+            {
+              "es": "¿cómo?",
+              "fr": "comment ?"
+            },
+            {
+              "es": "¿cuál?",
+              "fr": "lequel ? / quel(le) ? (singulier)"
+            },
+            {
+              "es": "¿cuáles?",
+              "fr": "lesquels ? / quel(le)s ? (pluriel)"
+            },
+            {
+              "es": "¿cuándo?",
+              "fr": "quand ?"
+            },
+            {
+              "es": "¿cuánto?",
+              "fr": "combien ? (masculin singulier)"
+            },
+            {
+              "es": "¿cuántos?",
+              "fr": "combien ? (masculin pluriel)"
+            },
+            {
+              "es": "¿cuánta?",
+              "fr": "combien ? (féminin singulier)"
+            },
+            {
+              "es": "¿cuántas?",
+              "fr": "combien ? (féminin pluriel)"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-interrogativos-frases",
+          "title": "Completa con el interrogativo",
+          "kind": "phrase",
+          "updated": "2026-11-22",
+          "items": [
+            {
+              "es": "¿Quién es tu profesor?",
+              "fr": "Qui est ton professeur ?",
+              "blankWord": "Quién",
+              "blankOptions": ["Quién", "Quiénes", "Qué", "Cómo"]
+            },
+            {
+              "es": "¿Quiénes son esos chicos?",
+              "fr": "Qui sont ces garçons ?",
+              "blankWord": "Quiénes",
+              "blankOptions": ["Quién", "Quiénes", "Cuáles", "Qué"]
+            },
+            {
+              "es": "¿Dónde vives?",
+              "fr": "Où habites-tu ?",
+              "blankWord": "Dónde",
+              "blankOptions": ["Dónde", "Cuándo", "Cómo", "Qué"]
+            },
+            {
+              "es": "¿De dónde es tu familia?",
+              "fr": "D'où vient ta famille ?",
+              "blankWord": "dónde",
+              "blankOptions": ["dónde", "cuándo", "cómo", "qué"]
+            },
+            {
+              "es": "¿Por qué estudias español?",
+              "fr": "Pourquoi étudies-tu l'espagnol ?",
+              "blankWord": "Por qué",
+              "blankOptions": ["Por qué", "Qué", "Cómo", "Cuándo"]
+            },
+            {
+              "es": "¿Qué quieres comer?",
+              "fr": "Qu'est-ce que tu veux manger ?",
+              "blankWord": "Qué",
+              "blankOptions": ["Qué", "Cuál", "Cómo", "Cuándo"]
+            },
+            {
+              "es": "¿Cómo llegamos a la estación?",
+              "fr": "Comment arrive-t-on à la gare ?",
+              "blankWord": "Cómo",
+              "blankOptions": ["Cómo", "Cuándo", "Dónde", "Qué"]
+            },
+            {
+              "es": "¿Cuál es tu color favorito?",
+              "fr": "Quelle est ta couleur préférée ?",
+              "blankWord": "Cuál",
+              "blankOptions": ["Cuál", "Cuáles", "Qué", "Cómo"]
+            },
+            {
+              "es": "¿Cuáles son tus películas favoritas?",
+              "fr": "Quels sont tes films préférés ?",
+              "blankWord": "Cuáles",
+              "blankOptions": ["Cuáles", "Cuál", "Qué", "Quiénes"]
+            },
+            {
+              "es": "¿Cuándo empiezan las clases?",
+              "fr": "Quand commencent les cours ?",
+              "blankWord": "Cuándo",
+              "blankOptions": ["Cuándo", "Dónde", "Cómo", "Qué"]
+            },
+            {
+              "es": "¿Cuánto cuesta este libro?",
+              "fr": "Combien coûte ce livre ?",
+              "blankWord": "Cuánto",
+              "blankOptions": ["Cuánto", "Cuántos", "Cuánta", "Cuántas"]
+            },
+            {
+              "es": "¿Cuántos hermanos tienes?",
+              "fr": "Combien de frères et sœurs as-tu ?",
+              "blankWord": "Cuántos",
+              "blankOptions": ["Cuántos", "Cuánto", "Cuánta", "Cuántas"]
+            },
+            {
+              "es": "¿Cuánta agua necesitas?",
+              "fr": "De combien d'eau as-tu besoin ?",
+              "blankWord": "Cuánta",
+              "blankOptions": ["Cuánta", "Cuánto", "Cuántos", "Cuántas"]
+            },
+            {
+              "es": "¿Cuántas personas hay en tu familia?",
+              "fr": "Combien de personnes y a-t-il dans ta famille ?",
+              "blankWord": "Cuántas",
+              "blankOptions": ["Cuántas", "Cuántos", "Cuánto", "Cuánta"]
+            },
+            {
+              "es": "¿Cuál de estos platos me recomiendas?",
+              "fr": "Lequel de ces plats me recommandes-tu ?",
+              "blankWord": "Cuál",
+              "blankOptions": ["Cuál", "Cuáles", "Qué", "Cómo"]
+            },
+            {
+              "es": "¿Qué hay aquí adentro?",
+              "fr": "Qu'est-ce qu'il y a là-dedans ?",
+              "blankWord": "Qué",
+              "blankOptions": ["Qué", "Cuál", "Dónde", "Cómo"]
+            },
+            {
+              "es": "¿Cuántas personas vendrán?",
+              "fr": "Combien de personnes viendront ?",
+              "blankWord": "Cuántas",
+              "blankOptions": ["Cuántas", "Cuántos", "Cuánto", "Cuánta"]
             }
           ]
         },
