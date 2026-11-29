@@ -1885,6 +1885,9 @@
           "notes": [
             "En español, los signos de interrogación (¿?) y de exclamación (¡!) se escriben al principio Y al final de la frase: ¿Cómo estás? ¡Qué bien!"
           ],
+          "notesFr": [
+            "En espagnol, les signes d'interrogation (¿?) et d'exclamation (¡!) s'écrivent au début ET à la fin de la phrase : «¿Cómo estás?» «¡Qué bien!»"
+          ],
           "items": [
             {
               "es": "el punto (.)",
@@ -2565,6 +2568,46 @@
             {
               "es": "me quedo en",
               "fr": "je reste à / dans"
+            },
+            {
+              "es": "enseñar",
+              "fr": "enseigner"
+            },
+            {
+              "es": "enero",
+              "fr": "janvier"
+            },
+            {
+              "es": "una de la tarde",
+              "fr": "une heure de l'après-midi"
+            },
+            {
+              "es": "son las tres y media de la tarde",
+              "fr": "il est trois heures et demie de l'après-midi"
+            },
+            {
+              "es": "la tienda",
+              "fr": "le magasin"
+            },
+            {
+              "es": "¿qué es eso?",
+              "fr": "qu'est-ce que c'est, ça ?"
+            },
+            {
+              "es": "¿quiénes sacan notas altas?",
+              "fr": "qui a de bonnes notes ? (plusieurs personnes)"
+            },
+            {
+              "es": "rubio",
+              "fr": "blond"
+            },
+            {
+              "es": "rojo",
+              "fr": "rouge"
+            },
+            {
+              "es": "azul",
+              "fr": "bleu"
             }
           ]
         }
@@ -2588,9 +2631,9 @@
             "\"z\" final → cambia a \"c\" + es (luz → luces, lápiz → lápices)."
           ],
           "notesFr": [
-            "Voyelle finale : on ajoute un s. Italiano devient italianos.",
-            "Consonne finale : on ajoute es. Hotel devient hoteles. L'accent écrit peut disparaître s'il n'est plus nécessaire : alemán devient alemanes, inglés devient ingleses.",
-            "Le z final devient c, puis on ajoute es. Luz devient luces, lápiz devient lápices."
+            "Voyelle finale : on ajoute un s. «Italiano» devient «italianos».",
+            "Consonne finale : on ajoute es. «Hotel» devient «hoteles». L'accent écrit peut disparaître s'il n'est plus nécessaire : «alemán» devient «alemanes», «inglés» devient «ingleses».",
+            "Le z final devient c, puis on ajoute es. «Luz» devient «luces», «lápiz» devient «lápices»."
           ],
           "items": [
             {
@@ -2649,12 +2692,12 @@
             "Los nombres terminados en -ista son invariables: el/la periodista."
           ],
           "notesFr": [
-            "Les noms sont masculins ou féminins. En général, le masculin se termine en o et le féminin en a, avec des exceptions comme la mano, la moto, el problema, el planeta.",
-            "Terminaison en o ou en e : elle est remplacée par un a. El chico devient la chica. Exception : el ou la cantante.",
-            "Terminaison en consonne : on ajoute un a, et l'accent écrit peut disparaître. Un francés devient una francesa.",
-            "Autre terminaison particulière : el actor devient la actriz.",
-            "Certains noms sont complètement différents : el hombre et la mujer, la madre et el padre.",
-            "Les noms terminés en ista sont invariables : el ou la periodista."
+            "Les noms sont masculins ou féminins. En général, le masculin se termine en o et le féminin en a, avec des exceptions comme «la mano, la moto, el problema, el planeta».",
+            "Terminaison en o ou en e : elle est remplacée par un a. «El chico» devient «la chica». Exception : el ou la «cantante».",
+            "Terminaison en consonne : on ajoute un a, et l'accent écrit peut disparaître. «Un francés» devient «una francesa».",
+            "Autre terminaison particulière : «el actor» devient «la actriz».",
+            "Certains noms sont complètement différents : «el hombre» et «la mujer», «la madre» et «el padre».",
+            "Les noms terminés en ista sont invariables : el ou la «periodista»."
           ],
           "items": [
             {
@@ -2700,7 +2743,7 @@
             "El artículo determinado concuerda en género y número con el nombre: el (masc. sing.), la (fem. sing.), los (masc. pl.), las (fem. pl.)."
           ],
           "notesFr": [
-            "L'article défini s'accorde en genre et en nombre avec le nom : el au masculin singulier, la au féminin singulier, los au masculin pluriel, las au féminin pluriel."
+            "L'article défini s'accorde en genre et en nombre avec le nom : «el» au masculin singulier, «la» au féminin singulier, «los» au masculin pluriel, «las» au féminin pluriel."
           ],
           "items": [
             {
@@ -2786,7 +2829,7 @@
             "El artículo indeterminado también concuerda en género y número: un (masc. sing.), una (fem. sing.), unos (masc. pl.), unas (fem. pl.). \"Uno\" significa \"1\"."
           ],
           "notesFr": [
-            "L'article indéfini s'accorde aussi en genre et en nombre : un au masculin singulier, una au féminin singulier, unos au masculin pluriel, unas au féminin pluriel. Uno tout seul signifie le nombre un."
+            "L'article indéfini s'accorde aussi en genre et en nombre : «un» au masculin singulier, «una» au féminin singulier, «unos» au masculin pluriel, «unas» au féminin pluriel. «Uno» tout seul signifie le nombre un."
           ],
           "items": [
             {
@@ -2873,8 +2916,8 @@
             "Algunas son invariables: estadounidense, marroquí, belga (el/la mismo/a para los dos géneros)."
           ],
           "notesFr": [
-            "Les nationalités suivent les mêmes règles de genre : o devient a, italiano devient italiana, et on ajoute un a après une consonne, francés devient francesa, sans accent.",
-            "Certaines sont invariables : estadounidense, marroquí, belga, la même forme pour les deux genres."
+            "Les nationalités suivent les mêmes règles de genre : o devient a, «italiano» devient «italiana», et on ajoute un a après une consonne, «francés» devient «francesa», sans accent.",
+            "Certaines sont invariables : «estadounidense», «marroquí», «belga», la même forme pour les deux genres."
           ],
           "items": [
             {
@@ -2944,7 +2987,7 @@
             "SER se usa para una situación duradera que no cambia (o cambia lenta y difícilmente): la identidad, la nacionalidad, el carácter, la profesión, la apariencia física."
           ],
           "notesFr": [
-            "SER s'utilise pour une situation durable qui ne change pas, ou qui change lentement et difficilement : l'identité, la nationalité, le caractère, la profession, l'apparence physique."
+            "«SER» s'utilise pour une situation durable qui ne change pas, ou qui change lentement et difficilement : l'identité, la nationalité, le caractère, la profession, l'apparence physique."
           ],
           "items": [
             {
@@ -2982,7 +3025,7 @@
             "ESTAR se usa para una situación momentánea que puede cambiar: el estado psicológico (humor), el estado físico (salud) y también la posición/ubicación (Recuerda: para expresar la posición se usa ESTAR)."
           ],
           "notesFr": [
-            "ESTAR s'utilise pour une situation momentanée qui peut changer : l'état psychologique, l'humeur, l'état physique, la santé, et aussi la position ou l'emplacement. Pour exprimer la position, on utilise toujours ESTAR."
+            "«ESTAR» s'utilise pour une situation momentanée qui peut changer : l'état psychologique, l'humeur, l'état physique, la santé, et aussi la position ou l'emplacement. Pour exprimer la position, on utilise toujours «ESTAR»."
           ],
           "items": [
             {
@@ -3023,7 +3066,7 @@
           ],
           "notesFr": [
             "Terminaisons régulières des verbes en AR : o, as, a, amos, áis, an.",
-            "Autres verbes en AR : cantar, viajar, cocinar, estudiar."
+            "Autres verbes en AR : «cantar», «viajar», «cocinar», «estudiar»."
           ],
           "items": [
             {
@@ -3064,7 +3107,7 @@
           ],
           "notesFr": [
             "Terminaisons régulières des verbes en ER : o, es, e, emos, éis, en.",
-            "Autres verbes en ER : ver, comer, beber."
+            "Autres verbes en ER : «ver», «comer», «beber»."
           ],
           "items": [
             {
@@ -3105,7 +3148,7 @@
           ],
           "notesFr": [
             "Terminaisons régulières des verbes en IR : o, es, e, imos, ís, en.",
-            "Autres verbes en IR : escribir, asistir, abrir."
+            "Autres verbes en IR : «escribir», «asistir», «abrir»."
           ],
           "items": [
             {
@@ -3143,8 +3186,8 @@
             "ESTAR: situación momentánea → estado psicológico, estado físico, y la posición/ubicación (Estoy cansado. Estoy resfriado. Estoy en Caracas.)."
           ],
           "notesFr": [
-            "SER exprime une situation durable : l'identité, la nationalité, le caractère, la profession, l'apparence physique.",
-            "ESTAR exprime une situation momentanée : l'état psychologique, l'état physique, et la position ou l'emplacement."
+            "«SER» exprime une situation durable : l'identité, la nationalité, le caractère, la profession, l'apparence physique.",
+            "«ESTAR» exprime une situation momentanée : l'état psychologique, l'état physique, et la position ou l'emplacement."
           ],
           "items": [
             {
@@ -3386,7 +3429,7 @@
             "Este/esta/estos/estas = aquí, cerca de quien habla. Ese/esa/esos/esas = ahí, cerca de la persona con quien hablas. Aquel/aquella/aquellos/aquellas = allí/allá, lejos de los dos."
           ],
           "notesFr": [
-            "Este, esta, estos, estas désignent ce qui est près de la personne qui parle. Ese, esa, esos, esas désignent ce qui est près de la personne à qui l'on parle. Aquel, aquella, aquellos, aquellas désignent ce qui est loin des deux."
+            "«Este, esta, estos, estas» désignent ce qui est près de la personne qui parle. «Ese, esa, esos, esas» désignent ce qui est près de la personne à qui l'on parle. «Aquel, aquella, aquellos, aquellas» désignent ce qui est loin des deux."
           ],
           "diagram": "<svg viewBox='0 0 600 170' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='este, ese, aquel'><line x1='70' y1='90' x2='560' y2='90' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><polygon points='560,90 548,84 548,96' fill='var(--muted)'/><text x='560' y='115' text-anchor='end' font-size='12' fill='var(--muted)'>+ lejos</text><circle cx='35' cy='78' r='10' fill='var(--primary)'/><rect x='25' y='88' width='20' height='26' rx='6' fill='var(--primary)'/><text x='35' y='140' text-anchor='middle' font-size='14' fill='var(--text)'>yo</text><circle cx='170' cy='90' r='18' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='170' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>este (aquí)</text><circle cx='350' cy='90' r='14' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='350' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>ese (ahí)</text><circle cx='520' cy='90' r='11' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='520' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>aquel (allí/allá)</text></svg>",
           "items": [
@@ -3566,7 +3609,7 @@
             "GUSTAR funciona al revés que en francés: el sujeto gramatical es la cosa que gusta, no la persona. Se usa siempre con un pronombre de objeto indirecto: me, te, le, nos, os, les."
           ],
           "notesFr": [
-            "GUSTAR fonctionne à l'envers du français : le sujet grammatical est la chose qui plaît, pas la personne. Il s'utilise toujours avec un pronom d'objet indirect : me, te, le, nos, os, les."
+            "«GUSTAR» fonctionne à l'envers du français : le sujet grammatical est la chose qui plaît, pas la personne. Il s'utilise toujours avec un pronom d'objet indirect : «me, te, le, nos, os, les»."
           ],
           "items": [
             {
@@ -3604,7 +3647,7 @@
             "GUSTA se usa delante de un infinitivo (o varios infinitivos juntos) y delante de un sustantivo singular. GUSTAN se usa delante de un sustantivo plural."
           ],
           "notesFr": [
-            "GUSTA s'utilise devant un infinitif, ou plusieurs infinitifs ensemble, et devant un nom singulier. GUSTAN s'utilise devant un nom pluriel."
+            "«GUSTA» s'utilise devant un infinitif, ou plusieurs infinitifs ensemble, et devant un nom singulier. «GUSTAN» s'utilise devant un nom pluriel."
           ],
           "items": [
             {
@@ -3650,7 +3693,7 @@
             "Para insistir o aclarar a quién le gusta algo, se puede añadir 'a + pronombre tónico' delante del pronombre normal: a mí me, a ti te, a él/ella le, a nosotros nos, a vosotros os, a ellos/ellas les."
           ],
           "notesFr": [
-            "Pour insister ou préciser à qui quelque chose plaît, on peut ajouter à plus un pronom tonique devant le pronom normal : a mí me, a ti te, a él ou a ella le, a nosotros nos, a vosotros os, a ellos ou a ellas les."
+            "Pour insister ou préciser à qui quelque chose plaît, on peut ajouter à plus un pronom tonique devant le pronom normal : «a mí me», «a ti te», «a él» ou «a ella le», «a nosotros nos», «a vosotros os», «a ellos» ou «a ellas les»."
           ],
           "items": [
             {
@@ -3744,7 +3787,7 @@
             "Para decir cuánto te gusta algo, se añade un adverbio de grado después de gusta/gustan: muchísimo, mucho, bastante, un poco. En la forma negativa, 'nada' refuerza la negación. ENCANTAR sustituye a GUSTAR para el grado más alto."
           ],
           "notesFr": [
-            "Pour dire à quel point on aime quelque chose, on ajoute un adverbe d'intensité après gusta ou gustan : muchísimo, mucho, bastante, un poco. À la forme négative, nada renforce la négation. ENCANTAR remplace GUSTAR pour le degré le plus élevé."
+            "Pour dire à quel point on aime quelque chose, on ajoute un adverbe d'intensité après «gusta» ou «gustan» : «muchísimo, mucho, bastante, un poco». À la forme négative, «nada» renforce la négation. «ENCANTAR» remplace «GUSTAR» pour le degré le plus élevé."
           ],
           "items": [
             {
@@ -3787,10 +3830,10 @@
           "kind": "vocab",
           "updated": "2026-11-15",
           "notes": [
-            "Para estar de acuerdo con una frase afirmativa se usa TAMBIÉN (a mí también = moi aussi). Para estar de acuerdo con una frase negativa se usa TAMPOCO (a mí tampoco = moi non plus). Para decir lo contrario de lo que dice la otra persona se usa NO (si ella dijo algo positivo) o SÍ (si ella dijo algo negativo)."
+            "Para estar de acuerdo con una frase afirmativa se usa TAMBIÉN (a mí también = «moi aussi»). Para estar de acuerdo con una frase negativa se usa TAMPOCO (a mí tampoco = «moi non plus»). Para decir lo contrario de lo que dice la otra persona se usa NO (si ella dijo algo positivo) o SÍ (si ella dijo algo negativo)."
           ],
           "notesFr": [
-            "Pour être d'accord avec une phrase affirmative, on utilise también, qui veut dire aussi. Pour être d'accord avec une phrase négative, on utilise tampoco, qui veut dire non plus. Pour dire le contraire de ce que dit l'autre personne, on utilise no si elle a dit quelque chose de positif, ou sí si elle a dit quelque chose de négatif."
+            "Pour être d'accord avec une phrase affirmative, on utilise «también», qui veut dire aussi. Pour être d'accord avec une phrase négative, on utilise «tampoco», qui veut dire non plus. Pour dire le contraire de ce que dit l'autre personne, on utilise «no» si elle a dit quelque chose de positif, ou «sí» si elle a dit quelque chose de négatif."
           ],
           "items": [
             {
@@ -3837,7 +3880,7 @@
             "GUSTAR es un verbo regular en -AR con sus 6 personas (gusto, gustas, gusta, gustamos, gustáis, gustan). Casi siempre se usa en 3ª persona (gusta/gustan) porque lo que gusta suele ser una cosa. Pero si lo que gusta es una PERSONA, esa persona es el sujeto gramatical y el verbo se conjuga según ella. El pronombre sujeto puede ir antes o después del verbo: 'Tú me gustas' = 'Me gustas tú'."
           ],
           "notesFr": [
-            "GUSTAR est un verbe régulier en AR avec ses six personnes. Il s'utilise presque toujours à la troisième personne, parce que ce qui plaît est généralement une chose. Mais si ce qui plaît est une personne, cette personne devient le sujet grammatical et le verbe se conjugue selon elle. Le pronom sujet peut se placer avant ou après le verbe."
+            "«GUSTAR» est un verbe régulier en AR avec ses six personnes. Il s'utilise presque toujours à la troisième personne, parce que ce qui plaît est généralement une chose. Mais si ce qui plaît est une personne, cette personne devient le sujet grammatical et le verbe se conjugue selon elle. Le pronom sujet peut se placer avant ou après le verbe."
           ],
           "items": [
             {
@@ -3915,7 +3958,7 @@
             "MUY es un adverbio invariable: va delante de un adjetivo o de otro adverbio (muy alto, muy bien). MUCHO es variable cuando acompaña a un sustantivo: concuerda en género y número (mucho/mucha/muchos/muchas + sustantivo). MUCHO es invariable cuando acompaña a un verbo, como adverbio de cantidad (trabaja mucho)."
           ],
           "notesFr": [
-            "MUY est un adverbe invariable : il se place devant un adjectif ou devant un autre adverbe. MUCHO est variable quand il accompagne un nom : il s'accorde en genre et en nombre. MUCHO est invariable quand il accompagne un verbe, comme adverbe de quantité."
+            "«MUY» est un adverbe invariable : il se place devant un adjectif ou devant un autre adverbe. «MUCHO» est variable quand il accompagne un nom : il s'accorde en genre et en nombre. «MUCHO» est invariable quand il accompagne un verbe, comme adverbe de quantité."
           ],
           "items": [
             {
@@ -4030,8 +4073,8 @@
             "Para expresar un plan o un motivo futuro: PARA + infinitivo, o PORQUE + quiero/quieres + infinitivo (Estudio para aprobar el examen. Estudio porque quiero aprobar el examen.)."
           ],
           "notesFr": [
-            "Pour exprimer un motif actuel : POR plus un nom, ou PORQUE plus un verbe conjugué. Par exemple : No salgo por la lluvia, ou No salgo porque llueve.",
-            "Pour exprimer un plan ou un motif futur : PARA plus un infinitif, ou PORQUE plus quiero ou quieres plus un infinitif. Par exemple : Estudio para aprobar el examen, ou Estudio porque quiero aprobar el examen."
+            "Pour exprimer un motif actuel : «POR» plus un nom, ou «PORQUE» plus un verbe conjugué. Par exemple : «No salgo por la lluvia», ou «No salgo porque llueve».",
+            "Pour exprimer un plan ou un motif futur : «PARA» plus un infinitif, ou «PORQUE» plus «quiero» ou «quieres» plus un infinitif. Par exemple : «Estudio para aprobar el examen», ou «Estudio porque quiero aprobar el examen»."
           ],
           "items": [
             {
@@ -4142,8 +4185,8 @@
             "SU/SUS es un adjetivo posesivo que va delante de un sustantivo y significa de él, de ella, de usted, de ellos, de ellas o de ustedes. Solo cambia según el sustantivo (singular su, plural sus), nunca según el género o el número del poseedor."
           ],
           "notesFr": [
-            "SE est le pronom réfléchi des verbes comme LLAMARSE : on l'utilise avec il/elle/vous de politesse (se llama) et avec ils/elles/vous de politesse au pluriel (se llaman).",
-            "SU/SUS est un adjectif possessif placé devant un nom. Il signifie son, sa ou leur selon le contexte. Il ne varie que selon le nom possédé (singulier su, pluriel sus), jamais selon le genre ou le nombre du possesseur, contrairement au français son/sa/leur."
+            "«SE» est le pronom réfléchi des verbes comme «LLAMARSE» : on l'utilise avec il/elle/vous de politesse («se llama») et avec ils/elles/vous de politesse au pluriel («se llaman»).",
+            "«SU»/«SUS» est un adjectif possessif placé devant un nom. Il signifie son, sa ou leur selon le contexte. Il ne varie que selon le nom possédé (singulier «su», pluriel «sus»), jamais selon le genre ou le nombre du possesseur, contrairement au français son/sa/leur."
           ],
           "items": [
             {
@@ -4251,11 +4294,13 @@
           "updated": "2026-11-22",
           "notes": [
             "Los interrogativos siempre llevan tilde y se usan entre ¿ y ?.",
-            "CUÁL/CUÁLES y CUÁNTO/CUÁNTA/CUÁNTOS/CUÁNTAS cambian según el sustantivo al que se refieren."
+            "CUÁL/CUÁLES y CUÁNTO/CUÁNTA/CUÁNTOS/CUÁNTAS cambian según el sustantivo al que se refieren.",
+            "QUIÉN se usa cuando se espera una sola persona en la respuesta; QUIÉNES, cuando se esperan varias personas."
           ],
           "notesFr": [
             "Les mots interrogatifs portent toujours un accent écrit et s'utilisent entre ¿ et ?.",
-            "CUÁL/CUÁLES et CUÁNTO/CUÁNTA/CUÁNTOS/CUÁNTAS changent selon le nom auquel ils se réfèrent."
+            "«CUÁL»/«CUÁLES» et «CUÁNTO»/«CUÁNTA»/«CUÁNTOS»/«CUÁNTAS» changent selon le nom auquel ils se réfèrent.",
+            "«QUIÉN» s'utilise quand on attend une seule personne dans la réponse ; «QUIÉNES», quand on en attend plusieurs."
           ],
           "items": [
             {
@@ -4427,6 +4472,90 @@
           ]
         },
         {
+          "id": "gramatica-porque-por-que",
+          "title": "¿POR QUÉ? / PORQUE",
+          "kind": "vocab",
+          "updated": "2026-11-22",
+          "notes": [
+            "¿POR QUÉ? (2 palabras, con tilde en qué) se usa para preguntar: ¿Por qué no vienes?",
+            "PORQUE (1 palabra, sin tilde) se usa para responder, dando la razón: No vengo porque estoy enfermo."
+          ],
+          "notesFr": [
+            "«¿POR QUÉ?» (2 mots, avec accent sur qué) sert à poser une question : «¿Por qué no vienes?» = Pourquoi ne viens-tu pas ?",
+            "«PORQUE» (1 mot, sans accent) sert à répondre, en donnant la raison : «No vengo porque estoy enfermo». = Je ne viens pas parce que je suis malade."
+          ],
+          "items": [
+            {
+              "es": "¿Por qué estudias español?",
+              "fr": "Pourquoi étudies-tu l'espagnol ? (question)"
+            },
+            {
+              "es": "Estudio español porque me gusta.",
+              "fr": "J'étudie l'espagnol parce que ça me plaît. (réponse)"
+            },
+            {
+              "es": "¿Por qué no vienes a la fiesta?",
+              "fr": "Pourquoi ne viens-tu pas à la fête ? (question)"
+            },
+            {
+              "es": "No vengo porque estoy enfermo.",
+              "fr": "Je ne viens pas parce que je suis malade. (réponse)"
+            },
+            {
+              "es": "¿Por qué llegaste tarde?",
+              "fr": "Pourquoi es-tu arrivé en retard ? (question)"
+            },
+            {
+              "es": "Llegué tarde porque perdí el autobús.",
+              "fr": "Je suis arrivé en retard parce que j'ai manqué le bus. (réponse)"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-porque-por-que-frases",
+          "title": "Completa con POR QUÉ o PORQUE",
+          "kind": "phrase",
+          "updated": "2026-11-22",
+          "items": [
+            {
+              "es": "¿Por qué estás triste?",
+              "fr": "Pourquoi es-tu triste ?",
+              "blankWord": "Por qué",
+              "blankOptions": ["Por qué", "Porque"]
+            },
+            {
+              "es": "Estoy triste porque perdí mi trabajo.",
+              "fr": "Je suis triste parce que j'ai perdu mon travail.",
+              "blankWord": "porque",
+              "blankOptions": ["Por qué", "porque"]
+            },
+            {
+              "es": "¿Por qué no me llamaste ayer?",
+              "fr": "Pourquoi ne m'as-tu pas appelé hier ?",
+              "blankWord": "Por qué",
+              "blankOptions": ["Por qué", "Porque"]
+            },
+            {
+              "es": "No te llamé porque no tenía tiempo.",
+              "fr": "Je ne t'ai pas appelé parce que je n'avais pas le temps.",
+              "blankWord": "porque",
+              "blankOptions": ["Por qué", "porque"]
+            },
+            {
+              "es": "¿Por qué estudias tanto?",
+              "fr": "Pourquoi étudies-tu autant ?",
+              "blankWord": "Por qué",
+              "blankOptions": ["Por qué", "Porque"]
+            },
+            {
+              "es": "Estudio tanto porque quiero aprobar.",
+              "fr": "J'étudie autant parce que je veux réussir.",
+              "blankWord": "porque",
+              "blankOptions": ["Por qué", "porque"]
+            }
+          ]
+        },
+        {
           "id": "posicion-preposiciones",
           "title": "Preposiciones de posición",
           "kind": "vocab",
@@ -4521,7 +4650,7 @@
             "Aquí = muy cerca de quien habla. Ahí = cerca de la persona con quien hablas. Allí = lejos de los dos. Allá = todavía más lejos, o de forma imprecisa (muy usado en América Latina)."
           ],
           "notesFr": [
-            "Aquí veut dire tout près de la personne qui parle. Ahí veut dire près de la personne à qui l'on parle. Allí veut dire loin des deux. Allá veut dire encore plus loin, ou de façon imprécise — c'est très utilisé en Amérique latine."
+            "«Aquí» veut dire tout près de la personne qui parle. «Ahí» veut dire près de la personne à qui l'on parle. «Allí» veut dire loin des deux. «Allá» veut dire encore plus loin, ou de façon imprécise — c'est très utilisé en Amérique latine."
           ],
           "diagram": "<svg viewBox='0 0 600 170' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Distancia: aquí, ahí, allí, allá'><line x1='70' y1='90' x2='560' y2='90' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><polygon points='560,90 548,84 548,96' fill='var(--muted)'/><text x='560' y='115' text-anchor='end' font-size='12' fill='var(--muted)'>+ lejos</text><circle cx='35' cy='78' r='10' fill='var(--primary)'/><rect x='25' y='88' width='20' height='26' rx='6' fill='var(--primary)'/><text x='35' y='140' text-anchor='middle' font-size='14' fill='var(--text)'>yo</text><circle cx='140' cy='90' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='140' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>aquí</text><circle cx='280' cy='90' r='14' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='280' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>ahí</text><circle cx='410' cy='90' r='12' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='410' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>allí</text><circle cx='530' cy='90' r='10' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='530' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>allá</text></svg>",
           "items": [

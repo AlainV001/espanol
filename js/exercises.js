@@ -27,6 +27,28 @@ function wait(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 
+// Picks which language's grammar explanation to read aloud (and in which base
+// voice) for the session's current direction: FR -> ES reads the French
+// explanation, ES -> FR reads the Spanish one. A subsection's lockDirection
+// (grammar drills that are always ES -> FR) overrides the global toggle.
+function explanationForDirection(subsection, lockDirection) {
+  const dir = lockDirection || window.Direction.get();
+  return dir === 'fr-es'
+    ? { notes: subsection.notesFr, baseLang: 'fr-FR', altLang: 'es-ES' }
+    : { notes: subsection.notes, baseLang: 'es-ES', altLang: 'fr-FR' };
+}
+
+async function speakExplanation(subsection, lockDirection, stillCurrent) {
+  const { notes, baseLang, altLang } = explanationForDirection(subsection, lockDirection);
+  if (!notes || !notes.length) return;
+  for (const note of notes) {
+    if (!stillCurrent()) return;
+    await window.speakMixed(note, baseLang, altLang);
+    if (!stillCurrent()) return;
+    await wait(400);
+  }
+}
+
 function attachSpeakHandlers(container) {
   container.querySelectorAll('[data-speak]').forEach(btn => {
     btn.addEventListener('click', e => {
@@ -100,7 +122,7 @@ function runFlashcards(container, subsectionId, items, onFinish, lockDirection) 
 }
 
 // ---------- Listening (auto-plays through every card with its translation) ----------
-function runListening(container, subsectionId, items, onFinish, lockDirection, notesFr) {
+function runListening(container, subsectionId, items, onFinish, lockDirection, subsection) {
   const order = orderForSession(subsectionId, items);
   let pos = 0;
   let playing = true;
@@ -191,19 +213,16 @@ function runListening(container, subsectionId, items, onFinish, lockDirection, n
     if (playing) playSequence();
   }
 
-  // Reads the grammar explanation aloud in French once, before the first card,
-  // so a driver hears the rule before the drill starts. Only runs at session
-  // start — pause/resume and navigation go straight to playSequence().
+  // Reads the grammar explanation aloud once, before the first card, so a
+  // driver hears the rule before the drill starts. Read in whichever language
+  // is the session's current direction (see explanationForDirection). Only
+  // runs at session start — pause/resume and navigation go straight to
+  // playSequence().
   async function introAndPlay() {
     const myToken = token;
     const stillCurrent = () => container.isConnected && token === myToken && playing;
-    if (playing && notesFr && notesFr.length) {
-      for (const note of notesFr) {
-        if (!stillCurrent()) return;
-        await window.speak(note, 'fr-FR');
-        if (!stillCurrent()) return;
-        await wait(400);
-      }
+    if (playing && subsection) {
+      await speakExplanation(subsection, lockDirection, stillCurrent);
       if (!stillCurrent()) return;
     }
     playSequence();
@@ -273,16 +292,8 @@ function runAutoListening(container, allSubs) {
       if (!stillCurrent()) return;
       await wait(500);
       if (!stillCurrent()) return;
-      const notesFr = current.subsection.notesFr;
-      if (notesFr && notesFr.length) {
-        for (const note of notesFr) {
-          if (!stillCurrent()) return;
-          await window.speak(note, 'fr-FR');
-          if (!stillCurrent()) return;
-          await wait(400);
-        }
-        if (!stillCurrent()) return;
-      }
+      await speakExplanation(current.subsection, current.subsection.lockDirection, stillCurrent);
+      if (!stillCurrent()) return;
     }
     playSequence();
   }

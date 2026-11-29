@@ -84,5 +84,30 @@ async function speak(text, lang = 'es-ES') {
   });
 }
 
+// Grammar explanations quote words/sentences from the *other* language inline
+// (e.g. a French explanation citing "italiano devient italianos"). Those spans
+// are marked in content.json with «guillemets» so they get read with the other
+// language's voice instead of the explanation's base language.
+function splitMixedSegments(text) {
+  const segments = [];
+  const re = /«([^»]*)»/g;
+  let lastIndex = 0;
+  let match;
+  while ((match = re.exec(text))) {
+    if (match.index > lastIndex) segments.push({ text: text.slice(lastIndex, match.index), alt: false });
+    segments.push({ text: match[1], alt: true });
+    lastIndex = re.lastIndex;
+  }
+  if (lastIndex < text.length) segments.push({ text: text.slice(lastIndex), alt: false });
+  return segments.map(s => ({ ...s, text: s.text.trim() })).filter(s => s.text);
+}
+
+async function speakMixed(text, baseLang, altLang) {
+  for (const seg of splitMixedSegments(text)) {
+    await speak(seg.text, seg.alt ? altLang : baseLang);
+  }
+}
+
 window.speak = speak;
+window.speakMixed = speakMixed;
 window.AnswerDelay = { get: getAnswerDelay, set: setAnswerDelay, adjust: adjustAnswerDelay, MIN_DELAY, MAX_DELAY, DELAY_STEP };
