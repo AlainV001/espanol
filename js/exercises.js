@@ -27,8 +27,8 @@ function wait(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 
-async function speakExplanation(subsection, lockDirection, stillCurrent) {
-  const { notes, lang, altLang } = window.Direction.pickExplanation(subsection, lockDirection);
+async function speakExplanation(subsection, stillCurrent) {
+  const { notes, lang, altLang } = window.Direction.pickExplanation(subsection);
   if (!notes || !notes.length) return;
   for (const note of notes) {
     if (!stillCurrent()) return;
@@ -211,7 +211,7 @@ function runListening(container, subsectionId, items, onFinish, lockDirection, s
     const myToken = token;
     const stillCurrent = () => container.isConnected && token === myToken && playing;
     if (playing && subsection) {
-      await speakExplanation(subsection, lockDirection, stillCurrent);
+      await speakExplanation(subsection, stillCurrent);
       if (!stillCurrent()) return;
     }
     playSequence();
@@ -281,7 +281,7 @@ function runAutoListening(container, allSubs) {
       if (!stillCurrent()) return;
       await wait(500);
       if (!stillCurrent()) return;
-      await speakExplanation(current.subsection, current.subsection.lockDirection, stillCurrent);
+      await speakExplanation(current.subsection, stillCurrent);
       if (!stillCurrent()) return;
     }
     playSequence();

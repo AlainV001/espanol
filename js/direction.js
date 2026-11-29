@@ -32,10 +32,12 @@ function bindDirectionToggle(container, onToggle) {
 
 // Picks which language's grammar explanation to show/read for the current
 // direction: FR -> ES uses the French explanation (notesFr), ES -> FR uses
-// the Spanish one (notes). A subsection's lockDirection (grammar drills that
-// are always ES -> FR) overrides the global toggle.
-function pickExplanation(subsection, lockDirection) {
-  const dir = lockDirection || getDirection();
+// the Spanish one (notes). Always follows the global direction, even on a
+// lockDirection subsection (plural, gender, conjugation...) — that lock only
+// forces the drilled items to stay Spanish-only, it isn't the user's chosen
+// explanation language.
+function pickExplanation(subsection) {
+  const dir = getDirection();
   return dir === 'fr-es'
     ? { notes: subsection.notesFr, lang: 'fr-FR', altLang: 'es-ES' }
     : { notes: subsection.notes, lang: 'es-ES', altLang: 'fr-FR' };

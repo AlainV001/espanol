@@ -141,7 +141,7 @@ function renderTheme(content, themeId) {
             <div class="subsection-title">${sub.title}${updatedHtml}${runsHtml}${starHtml}${badgeHtml}</div>
             ${sub.diagram ? `<div class="theme-diagram">${sub.diagram}</div>` : ''}
             ${(() => {
-              const { notes } = window.Direction.pickExplanation(sub, sub.lockDirection);
+              const { notes } = window.Direction.pickExplanation(sub);
               return notes && notes.length
                 ? `<ul class="subsection-notes">${notes.map(n => `<li>${n}</li>`).join('')}</ul>`
                 : '';
