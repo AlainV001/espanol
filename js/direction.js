@@ -30,10 +30,22 @@ function bindDirectionToggle(container, onToggle) {
   });
 }
 
+// Picks which language's grammar explanation to show/read for the current
+// direction: FR -> ES uses the French explanation (notesFr), ES -> FR uses
+// the Spanish one (notes). A subsection's lockDirection (grammar drills that
+// are always ES -> FR) overrides the global toggle.
+function pickExplanation(subsection, lockDirection) {
+  const dir = lockDirection || getDirection();
+  return dir === 'fr-es'
+    ? { notes: subsection.notesFr, lang: 'fr-FR', altLang: 'es-ES' }
+    : { notes: subsection.notes, lang: 'es-ES', altLang: 'fr-FR' };
+}
+
 window.Direction = {
   get: getDirection,
   set: setDirection,
   toggle: toggleDirection,
   toggleHtml: directionToggleHtml,
-  bindToggle: bindDirectionToggle
+  bindToggle: bindDirectionToggle,
+  pickExplanation
 };

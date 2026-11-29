@@ -140,9 +140,12 @@ function renderTheme(content, themeId) {
           <div class="subsection-card">
             <div class="subsection-title">${sub.title}${updatedHtml}${runsHtml}${starHtml}${badgeHtml}</div>
             ${sub.diagram ? `<div class="theme-diagram">${sub.diagram}</div>` : ''}
-            ${sub.notes && sub.notes.length ? `
-              <ul class="subsection-notes">${sub.notes.map(n => `<li>${n}</li>`).join('')}</ul>
-            ` : ''}
+            ${(() => {
+              const { notes } = window.Direction.pickExplanation(sub, sub.lockDirection);
+              return notes && notes.length
+                ? `<ul class="subsection-notes">${notes.map(n => `<li>${n}</li>`).join('')}</ul>`
+                : '';
+            })()}
             <div class="subsection-meta">${p.mastered} / ${p.total} dominadas ${p.due ? `· ${p.due} para repasar` : ''}</div>
             <div class="mode-buttons">
               ${modeButtonsHtml(`#/session/${sub.id}`, modeKeys)}

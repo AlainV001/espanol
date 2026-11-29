@@ -27,23 +27,12 @@ function wait(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 
-// Picks which language's grammar explanation to read aloud (and in which base
-// voice) for the session's current direction: FR -> ES reads the French
-// explanation, ES -> FR reads the Spanish one. A subsection's lockDirection
-// (grammar drills that are always ES -> FR) overrides the global toggle.
-function explanationForDirection(subsection, lockDirection) {
-  const dir = lockDirection || window.Direction.get();
-  return dir === 'fr-es'
-    ? { notes: subsection.notesFr, baseLang: 'fr-FR', altLang: 'es-ES' }
-    : { notes: subsection.notes, baseLang: 'es-ES', altLang: 'fr-FR' };
-}
-
 async function speakExplanation(subsection, lockDirection, stillCurrent) {
-  const { notes, baseLang, altLang } = explanationForDirection(subsection, lockDirection);
+  const { notes, lang, altLang } = window.Direction.pickExplanation(subsection, lockDirection);
   if (!notes || !notes.length) return;
   for (const note of notes) {
     if (!stillCurrent()) return;
-    await window.speakMixed(note, baseLang, altLang);
+    await window.speakMixed(note, lang, altLang);
     if (!stillCurrent()) return;
     await wait(400);
   }
@@ -215,8 +204,8 @@ function runListening(container, subsectionId, items, onFinish, lockDirection, s
 
   // Reads the grammar explanation aloud once, before the first card, so a
   // driver hears the rule before the drill starts. Read in whichever language
-  // is the session's current direction (see explanationForDirection). Only
-  // runs at session start — pause/resume and navigation go straight to
+  // is the session's current direction (see window.Direction.pickExplanation).
+  // Only runs at session start — pause/resume and navigation go straight to
   // playSequence().
   async function introAndPlay() {
     const myToken = token;
