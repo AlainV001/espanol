@@ -2610,6 +2610,182 @@
               "fr": "bleu"
             }
           ]
+        },
+        {
+          "id": "vocab-turistas-tiempo",
+          "title": "Turistas y expresiones de tiempo",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "turistas",
+              "fr": "touristes"
+            },
+            {
+              "es": "el fin de semana",
+              "fr": "le week-end"
+            },
+            {
+              "es": "los próximos días",
+              "fr": "les prochains jours"
+            },
+            {
+              "es": "el resto de",
+              "fr": "le reste de"
+            }
+          ]
+        },
+        {
+          "id": "vocab-dias-semana",
+          "title": "Los días de la semana",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "lunes",
+              "fr": "lundi"
+            },
+            {
+              "es": "martes",
+              "fr": "mardi"
+            },
+            {
+              "es": "miércoles",
+              "fr": "mercredi"
+            },
+            {
+              "es": "jueves",
+              "fr": "jeudi"
+            },
+            {
+              "es": "viernes",
+              "fr": "vendredi"
+            },
+            {
+              "es": "sábado",
+              "fr": "samedi"
+            },
+            {
+              "es": "domingo",
+              "fr": "dimanche"
+            }
+          ]
+        },
+        {
+          "id": "vocab-expresiones-variadas",
+          "title": "Expresiones variadas",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "buscar a alguien para",
+              "fr": "chercher quelqu'un pour"
+            },
+            {
+              "es": "¡qué bien!",
+              "fr": "c'est super ! / génial !"
+            },
+            {
+              "es": "casi todo",
+              "fr": "presque tout"
+            },
+            {
+              "es": "¿qué hace cada uno?",
+              "fr": "que fait chacun ?"
+            },
+            {
+              "es": "verdadero o falso",
+              "fr": "vrai ou faux"
+            }
+          ]
+        },
+        {
+          "id": "vocab-geografia-clima",
+          "title": "Geografía y clima",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "más de",
+              "fr": "plus de"
+            },
+            {
+              "es": "millones de habitantes",
+              "fr": "des millions d'habitants"
+            },
+            {
+              "es": "en el sur",
+              "fr": "dans le sud"
+            },
+            {
+              "es": "un lago",
+              "fr": "un lac"
+            },
+            {
+              "es": "el clima",
+              "fr": "le climat"
+            },
+            {
+              "es": "tropical",
+              "fr": "tropical"
+            },
+            {
+              "es": "en el oeste",
+              "fr": "dans l'ouest"
+            }
+          ]
+        },
+        {
+          "id": "vocab-cultura-general",
+          "title": "Cultura y vida cotidiana",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "un caballo",
+              "fr": "un cheval"
+            },
+            {
+              "es": "un plato típico",
+              "fr": "un plat typique"
+            },
+            {
+              "es": "una bebida típica",
+              "fr": "une boisson typique"
+            },
+            {
+              "es": "un equipo",
+              "fr": "une équipe"
+            }
+          ]
+        },
+        {
+          "id": "vocab-general-batch",
+          "title": "Vocabulario variado",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "tus respuestas",
+              "fr": "tes réponses"
+            },
+            {
+              "es": "la nieve",
+              "fr": "la neige"
+            },
+            {
+              "es": "la carne",
+              "fr": "la viande"
+            },
+            {
+              "es": "está de viaje por",
+              "fr": "il/elle est en voyage à travers"
+            },
+            {
+              "es": "aquí todo es precioso",
+              "fr": "ici, tout est magnifique"
+            }
+          ]
         }
       ]
     },
@@ -4328,182 +4504,6 @@
                 "tapas",
                 "viaje"
               ]
-            }
-          ]
-        },
-        {
-          "id": "vocab-turistas-tiempo",
-          "title": "Turistas y expresiones de tiempo",
-          "kind": "vocab",
-          "updated": "2026-11-30",
-          "items": [
-            {
-              "es": "turistas",
-              "fr": "touristes"
-            },
-            {
-              "es": "el fin de semana",
-              "fr": "le week-end"
-            },
-            {
-              "es": "los próximos días",
-              "fr": "les prochains jours"
-            },
-            {
-              "es": "el resto de",
-              "fr": "le reste de"
-            }
-          ]
-        },
-        {
-          "id": "vocab-dias-semana",
-          "title": "Los días de la semana",
-          "kind": "vocab",
-          "updated": "2026-11-30",
-          "items": [
-            {
-              "es": "lunes",
-              "fr": "lundi"
-            },
-            {
-              "es": "martes",
-              "fr": "mardi"
-            },
-            {
-              "es": "miércoles",
-              "fr": "mercredi"
-            },
-            {
-              "es": "jueves",
-              "fr": "jeudi"
-            },
-            {
-              "es": "viernes",
-              "fr": "vendredi"
-            },
-            {
-              "es": "sábado",
-              "fr": "samedi"
-            },
-            {
-              "es": "domingo",
-              "fr": "dimanche"
-            }
-          ]
-        },
-        {
-          "id": "vocab-expresiones-variadas",
-          "title": "Expresiones variadas",
-          "kind": "vocab",
-          "updated": "2026-11-30",
-          "items": [
-            {
-              "es": "buscar a alguien para",
-              "fr": "chercher quelqu'un pour"
-            },
-            {
-              "es": "¡qué bien!",
-              "fr": "c'est super ! / génial !"
-            },
-            {
-              "es": "casi todo",
-              "fr": "presque tout"
-            },
-            {
-              "es": "¿qué hace cada uno?",
-              "fr": "que fait chacun ?"
-            },
-            {
-              "es": "verdadero o falso",
-              "fr": "vrai ou faux"
-            }
-          ]
-        },
-        {
-          "id": "vocab-geografia-clima",
-          "title": "Geografía y clima",
-          "kind": "vocab",
-          "updated": "2026-11-30",
-          "items": [
-            {
-              "es": "más de",
-              "fr": "plus de"
-            },
-            {
-              "es": "millones de habitantes",
-              "fr": "des millions d'habitants"
-            },
-            {
-              "es": "en el sur",
-              "fr": "dans le sud"
-            },
-            {
-              "es": "un lago",
-              "fr": "un lac"
-            },
-            {
-              "es": "el clima",
-              "fr": "le climat"
-            },
-            {
-              "es": "tropical",
-              "fr": "tropical"
-            },
-            {
-              "es": "en el oeste",
-              "fr": "dans l'ouest"
-            }
-          ]
-        },
-        {
-          "id": "vocab-cultura-general",
-          "title": "Cultura y vida cotidiana",
-          "kind": "vocab",
-          "updated": "2026-11-30",
-          "items": [
-            {
-              "es": "un caballo",
-              "fr": "un cheval"
-            },
-            {
-              "es": "un plato típico",
-              "fr": "un plat typique"
-            },
-            {
-              "es": "una bebida típica",
-              "fr": "une boisson typique"
-            },
-            {
-              "es": "un equipo",
-              "fr": "une équipe"
-            }
-          ]
-        },
-        {
-          "id": "vocab-general-batch",
-          "title": "Vocabulario variado",
-          "kind": "vocab",
-          "updated": "2026-11-30",
-          "items": [
-            {
-              "es": "tus respuestas",
-              "fr": "tes réponses"
-            },
-            {
-              "es": "la nieve",
-              "fr": "la neige"
-            },
-            {
-              "es": "la carne",
-              "fr": "la viande"
-            },
-            {
-              "es": "está de viaje por",
-              "fr": "il/elle est en voyage à travers"
-            },
-            {
-              "es": "aquí todo es precioso",
-              "fr": "ici, tout est magnifique"
             }
           ]
         }
