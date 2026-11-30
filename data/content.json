@@ -2979,6 +2979,1541 @@
           ]
         },
         {
+          "id": "posicion-aqui-ahi-alli-alla",
+          "title": "Aquí, ahí, allí, allá (distancia)",
+          "kind": "vocab",
+          "notes": [
+            "Aquí = muy cerca de quien habla. Ahí = cerca de la persona con quien hablas. Allí = lejos de los dos. Allá = todavía más lejos, o de forma imprecisa (muy usado en América Latina)."
+          ],
+          "notesFr": [
+            "«Aquí» veut dire tout près de la personne qui parle. «Ahí» veut dire près de la personne à qui l'on parle. «Allí» veut dire loin des deux. «Allá» veut dire encore plus loin, ou de façon imprécise — c'est très utilisé en Amérique latine."
+          ],
+          "diagram": "<svg viewBox='0 0 600 170' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Distancia: aquí, ahí, allí, allá'><line x1='70' y1='90' x2='560' y2='90' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><polygon points='560,90 548,84 548,96' fill='var(--muted)'/><text x='560' y='115' text-anchor='end' font-size='12' fill='var(--muted)'>+ lejos</text><circle cx='35' cy='78' r='10' fill='var(--primary)'/><rect x='25' y='88' width='20' height='26' rx='6' fill='var(--primary)'/><text x='35' y='140' text-anchor='middle' font-size='14' fill='var(--text)'>yo</text><circle cx='140' cy='90' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='140' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>aquí</text><circle cx='280' cy='90' r='14' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='280' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>ahí</text><circle cx='410' cy='90' r='12' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='410' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>allí</text><circle cx='530' cy='90' r='10' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='530' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>allá</text></svg>",
+          "items": [
+            {
+              "es": "aquí",
+              "fr": "ici"
+            },
+            {
+              "es": "ahí",
+              "fr": "là"
+            },
+            {
+              "es": "allí",
+              "fr": "là-bas"
+            },
+            {
+              "es": "allá",
+              "fr": "là-bas (más lejos)"
+            }
+          ]
+        },
+        {
+          "id": "posicion-aqui-ahi-alli-alla-frases",
+          "title": "Completa con aquí, ahí, allí o allá",
+          "kind": "phrase",
+          "items": [
+            {
+              "es": "El reloj está allá.",
+              "fr": "L'horloge est là-bas.",
+              "blankWord": "allá",
+              "blankOptions": [
+                "aquí",
+                "ahí",
+                "allí",
+                "allá"
+              ],
+              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allá'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/></svg>"
+            },
+            {
+              "es": "El periódico está aquí.",
+              "fr": "Le journal est ici.",
+              "blankWord": "aquí",
+              "blankOptions": [
+                "aquí",
+                "ahí",
+                "allí",
+                "allá"
+              ],
+              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
+            },
+            {
+              "es": "La papelera está allá.",
+              "fr": "La corbeille est là-bas.",
+              "blankWord": "allá",
+              "blankOptions": [
+                "aquí",
+                "ahí",
+                "allí",
+                "allá"
+              ],
+              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allá'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/></svg>"
+            },
+            {
+              "es": "La cámara está allá.",
+              "fr": "L'appareil photo est là-bas.",
+              "blankWord": "allá",
+              "blankOptions": [
+                "aquí",
+                "ahí",
+                "allí",
+                "allá"
+              ],
+              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allá'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/></svg>"
+            },
+            {
+              "es": "La llave está allí.",
+              "fr": "La clé est là-bas.",
+              "blankWord": "allí",
+              "blankOptions": [
+                "aquí",
+                "ahí",
+                "allí",
+                "allá"
+              ],
+              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
+            },
+            {
+              "es": "Las tijeras están aquí.",
+              "fr": "Les ciseaux sont ici.",
+              "blankWord": "aquí",
+              "blankOptions": [
+                "aquí",
+                "ahí",
+                "allí",
+                "allá"
+              ],
+              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
+            },
+            {
+              "es": "El calendario está allá.",
+              "fr": "Le calendrier est là-bas.",
+              "blankWord": "allá",
+              "blankOptions": [
+                "aquí",
+                "ahí",
+                "allí",
+                "allá"
+              ],
+              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allá'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/></svg>"
+            },
+            {
+              "es": "El disco (CD) está allí.",
+              "fr": "Le CD est là-bas.",
+              "blankWord": "allí",
+              "blankOptions": [
+                "aquí",
+                "ahí",
+                "allí",
+                "allá"
+              ],
+              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
+            },
+            {
+              "es": "Las gafas están allí.",
+              "fr": "Les lunettes sont là-bas.",
+              "blankWord": "allí",
+              "blankOptions": [
+                "aquí",
+                "ahí",
+                "allí",
+                "allá"
+              ],
+              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
+            },
+            {
+              "es": "El ordenador está aquí.",
+              "fr": "L'ordinateur est ici.",
+              "blankWord": "aquí",
+              "blankOptions": [
+                "aquí",
+                "ahí",
+                "allí",
+                "allá"
+              ],
+              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-demostrativos",
+          "title": "Los demostrativos: este, ese, aquel",
+          "kind": "vocab",
+          "lockDirection": "es-fr",
+          "notes": [
+            "Este/esta/estos/estas = aquí, cerca de quien habla. Ese/esa/esos/esas = ahí, cerca de la persona con quien hablas. Aquel/aquella/aquellos/aquellas = allí/allá, lejos de los dos."
+          ],
+          "notesFr": [
+            "«Este, esta, estos, estas» désignent ce qui est près de la personne qui parle. «Ese, esa, esos, esas» désignent ce qui est près de la personne à qui l'on parle. «Aquel, aquella, aquellos, aquellas» désignent ce qui est loin des deux."
+          ],
+          "diagram": "<svg viewBox='0 0 600 170' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='este, ese, aquel'><line x1='70' y1='90' x2='560' y2='90' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><polygon points='560,90 548,84 548,96' fill='var(--muted)'/><text x='560' y='115' text-anchor='end' font-size='12' fill='var(--muted)'>+ lejos</text><circle cx='35' cy='78' r='10' fill='var(--primary)'/><rect x='25' y='88' width='20' height='26' rx='6' fill='var(--primary)'/><text x='35' y='140' text-anchor='middle' font-size='14' fill='var(--text)'>yo</text><circle cx='170' cy='90' r='18' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='170' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>este (aquí)</text><circle cx='350' cy='90' r='14' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='350' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>ese (ahí)</text><circle cx='520' cy='90' r='11' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='520' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>aquel (allí/allá)</text></svg>",
+          "items": [
+            {
+              "es": "masculino singular (aquí)",
+              "fr": "este"
+            },
+            {
+              "es": "femenino singular (aquí)",
+              "fr": "esta"
+            },
+            {
+              "es": "masculino plural (aquí)",
+              "fr": "estos"
+            },
+            {
+              "es": "femenino plural (aquí)",
+              "fr": "estas"
+            },
+            {
+              "es": "masculino singular (ahí)",
+              "fr": "ese"
+            },
+            {
+              "es": "femenino singular (ahí)",
+              "fr": "esa"
+            },
+            {
+              "es": "masculino plural (ahí)",
+              "fr": "esos"
+            },
+            {
+              "es": "femenino plural (ahí)",
+              "fr": "esas"
+            },
+            {
+              "es": "masculino singular (allí/allá)",
+              "fr": "aquel"
+            },
+            {
+              "es": "femenino singular (allí/allá)",
+              "fr": "aquella"
+            },
+            {
+              "es": "masculino plural (allí/allá)",
+              "fr": "aquellos"
+            },
+            {
+              "es": "femenino plural (allí/allá)",
+              "fr": "aquellas"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-demostrativos-frases",
+          "title": "Completa con el demostrativo",
+          "kind": "phrase",
+          "items": [
+            {
+              "es": "Este disco es de Miguel.",
+              "fr": "Ce CD-ci est à Miguel.",
+              "blankWord": "Este",
+              "blankOptions": [
+                "Este",
+                "Ese",
+                "Aquel"
+              ],
+              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='este'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='18' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>este</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>ese</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquel</text></svg>"
+            },
+            {
+              "es": "Este lápiz es corto.",
+              "fr": "Ce crayon-ci est court.",
+              "blankWord": "Este",
+              "blankOptions": [
+                "Este",
+                "Ese",
+                "Aquel"
+              ],
+              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='este'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='18' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>este</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>ese</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquel</text></svg>"
+            },
+            {
+              "es": "Ese ordenador es viejo.",
+              "fr": "Cet ordinateur-là est vieux.",
+              "blankWord": "Ese",
+              "blankOptions": [
+                "Este",
+                "Ese",
+                "Aquel"
+              ],
+              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='ese'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='15' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>este</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>ese</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquel</text></svg>"
+            },
+            {
+              "es": "Esos documentos son importantes.",
+              "fr": "Ces documents-là sont importants.",
+              "blankWord": "Esos",
+              "blankOptions": [
+                "Estos",
+                "Esos",
+                "Aquellos"
+              ],
+              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='esos'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='15' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>estos</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esos</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquellos</text></svg>"
+            },
+            {
+              "es": "Estas tijeras son rojas.",
+              "fr": "Ces ciseaux-ci sont rouges.",
+              "blankWord": "Estas",
+              "blankOptions": [
+                "Estas",
+                "Esas",
+                "Aquellas"
+              ],
+              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='estas'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='18' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>estas</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esas</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquellas</text></svg>"
+            },
+            {
+              "es": "Estas fotos son de mis vacaciones.",
+              "fr": "Ces photos-ci sont de mes vacances.",
+              "blankWord": "Estas",
+              "blankOptions": [
+                "Estas",
+                "Esas",
+                "Aquellas"
+              ],
+              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='estas'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='18' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>estas</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esas</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquellas</text></svg>"
+            },
+            {
+              "es": "Aquella cámara es de Oscar.",
+              "fr": "Cet appareil photo, là-bas, est à Oscar.",
+              "blankWord": "Aquella",
+              "blankOptions": [
+                "Esta",
+                "Esa",
+                "Aquella"
+              ],
+              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquella'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='12' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esta</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esa</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquella</text></svg>"
+            },
+            {
+              "es": "Aquella impresora es nueva.",
+              "fr": "Cette imprimante, là-bas, est neuve.",
+              "blankWord": "Aquella",
+              "blankOptions": [
+                "Esta",
+                "Esa",
+                "Aquella"
+              ],
+              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquella'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='12' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esta</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esa</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquella</text></svg>"
+            },
+            {
+              "es": "Aquel portátil es nuevo.",
+              "fr": "Cet ordinateur portable, là-bas, est neuf.",
+              "blankWord": "Aquel",
+              "blankOptions": [
+                "Este",
+                "Ese",
+                "Aquel"
+              ],
+              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquel'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='12' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>este</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>ese</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquel</text></svg>"
+            },
+            {
+              "es": "Esas gafas son de David.",
+              "fr": "Ces lunettes-là sont à David.",
+              "blankWord": "Esas",
+              "blankOptions": [
+                "Estas",
+                "Esas",
+                "Aquellas"
+              ],
+              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='esas'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='15' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>estas</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esas</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquellas</text></svg>"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-muy-mucho-estructura",
+          "title": "MUY y MUCHO/A/OS/AS: estructura",
+          "kind": "vocab",
+          "updated": "2026-11-16",
+          "notes": [
+            "MUY es un adverbio invariable: va delante de un adjetivo o de otro adverbio (muy alto, muy bien). MUCHO es variable cuando acompaña a un sustantivo: concuerda en género y número (mucho/mucha/muchos/muchas + sustantivo). MUCHO es invariable cuando acompaña a un verbo, como adverbio de cantidad (trabaja mucho)."
+          ],
+          "notesFr": [
+            "«MUY» est un adverbe invariable : il se place devant un adjectif ou devant un autre adverbe. «MUCHO» est variable quand il accompagne un nom : il s'accorde en genre et en nombre. «MUCHO» est invariable quand il accompagne un verbe, comme adverbe de quantité."
+          ],
+          "items": [
+            {
+              "es": "muy alto",
+              "fr": "très grand (adjectif, invariable)"
+            },
+            {
+              "es": "muy bien",
+              "fr": "très bien (adverbe, invariable)"
+            },
+            {
+              "es": "mucho dinero",
+              "fr": "beaucoup d'argent (nom masc. singulier)"
+            },
+            {
+              "es": "mucha suerte",
+              "fr": "beaucoup de chance (nom fém. singulier)"
+            },
+            {
+              "es": "muchos libros",
+              "fr": "beaucoup de livres (nom masc. pluriel)"
+            },
+            {
+              "es": "muchas casas",
+              "fr": "beaucoup de maisons (nom fém. pluriel)"
+            },
+            {
+              "es": "Como mucho.",
+              "fr": "Je mange beaucoup. (après un verbe, invariable)"
+            },
+            {
+              "es": "Trabaja mucho.",
+              "fr": "Il/Elle travaille beaucoup. (après un verbe, invariable)"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-muy-mucho-frases",
+          "title": "Completa con MUY o MUCHO/A/OS/AS",
+          "kind": "phrase",
+          "updated": "2026-11-16",
+          "items": [
+            {
+              "es": "Este libro es muy interesante.",
+              "fr": "Ce livre est très intéressant.",
+              "blankWord": "muy",
+              "blankOptions": [
+                "muy",
+                "mucho",
+                "mucha"
+              ]
+            },
+            {
+              "es": "Tengo mucho trabajo.",
+              "fr": "J'ai beaucoup de travail.",
+              "blankWord": "mucho",
+              "blankOptions": [
+                "muy",
+                "mucho",
+                "mucha"
+              ]
+            },
+            {
+              "es": "Hay muchas personas en la fiesta.",
+              "fr": "Il y a beaucoup de personnes à la fête.",
+              "blankWord": "muchas",
+              "blankOptions": [
+                "muy",
+                "muchos",
+                "muchas"
+              ]
+            },
+            {
+              "es": "Duerme mucho los fines de semana.",
+              "fr": "Il/Elle dort beaucoup le week-end.",
+              "blankWord": "mucho",
+              "blankOptions": [
+                "muy",
+                "mucho",
+                "mucha"
+              ]
+            },
+            {
+              "es": "Mi hermana tiene muchos amigos.",
+              "fr": "Ma sœur a beaucoup d'amis.",
+              "blankWord": "muchos",
+              "blankOptions": [
+                "muy",
+                "muchos",
+                "muchas"
+              ]
+            },
+            {
+              "es": "Él está muy nervioso.",
+              "fr": "Il est très nerveux.",
+              "blankWord": "muy",
+              "blankOptions": [
+                "muy",
+                "mucho",
+                "muchos"
+              ]
+            },
+            {
+              "es": "Bebe mucha agua cada día.",
+              "fr": "Il/Elle boit beaucoup d'eau chaque jour.",
+              "blankWord": "mucha",
+              "blankOptions": [
+                "muy",
+                "mucho",
+                "mucha"
+              ]
+            },
+            {
+              "es": "Hace mucho calor en verano.",
+              "fr": "Il fait très chaud en été.",
+              "blankWord": "mucho",
+              "blankOptions": [
+                "muy",
+                "mucho",
+                "mucha"
+              ]
+            },
+            {
+              "es": "Las chicas están muy contentas.",
+              "fr": "Les filles sont très contentes.",
+              "blankWord": "muy",
+              "blankOptions": [
+                "muy",
+                "mucho",
+                "muchas"
+              ]
+            },
+            {
+              "es": "Necesito mucha paciencia.",
+              "fr": "J'ai besoin de beaucoup de patience.",
+              "blankWord": "mucha",
+              "blankOptions": [
+                "muy",
+                "mucho",
+                "mucha"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gramatica-porque-por-para-estructura",
+          "title": "PORQUE / POR / PARA: estructura",
+          "kind": "vocab",
+          "updated": "2026-11-17",
+          "notes": [
+            "Para expresar un motivo actual: POR + sustantivo, o PORQUE + verbo conjugado (No salgo por la lluvia. No salgo porque llueve.).",
+            "Para expresar un plan o un motivo futuro: PARA + infinitivo, o PORQUE + quiero/quieres + infinitivo (Estudio para aprobar el examen. Estudio porque quiero aprobar el examen.)."
+          ],
+          "notesFr": [
+            "Pour exprimer un motif actuel : «POR» plus un nom, ou «PORQUE» plus un verbe conjugué. Par exemple : «No salgo por la lluvia», ou «No salgo porque llueve».",
+            "Pour exprimer un plan ou un motif futur : «PARA» plus un infinitif, ou «PORQUE» plus «quiero» ou «quieres» plus un infinitif. Par exemple : «Estudio para aprobar el examen», ou «Estudio porque quiero aprobar el examen»."
+          ],
+          "items": [
+            {
+              "es": "No salgo por la lluvia.",
+              "fr": "Je ne sors pas à cause de la pluie. (motif actuel : POR + nom)"
+            },
+            {
+              "es": "No salgo porque llueve.",
+              "fr": "Je ne sors pas parce qu'il pleut. (motif actuel : PORQUE + verbe conjugué)"
+            },
+            {
+              "es": "Estoy cansado por el viaje.",
+              "fr": "Je suis fatigué à cause du voyage. (motif actuel : POR + nom)"
+            },
+            {
+              "es": "Estoy cansado porque viajé mucho.",
+              "fr": "Je suis fatigué parce que j'ai beaucoup voyagé. (motif actuel : PORQUE + verbe conjugué)"
+            },
+            {
+              "es": "Estudio para aprobar el examen.",
+              "fr": "J'étudie pour réussir l'examen. (plan futur : PARA + infinitif)"
+            },
+            {
+              "es": "Estudio porque quiero aprobar el examen.",
+              "fr": "J'étudie parce que je veux réussir l'examen. (plan futur : PORQUE + quiero + infinitif)"
+            },
+            {
+              "es": "Ahorro dinero para viajar.",
+              "fr": "J'économise de l'argent pour voyager. (plan futur : PARA + infinitif)"
+            },
+            {
+              "es": "Ahorro dinero porque quiero viajar.",
+              "fr": "J'économise de l'argent parce que je veux voyager. (plan futur : PORQUE + quiero + infinitif)"
+            },
+            {
+              "es": "Trabajas mucho para ganar más.",
+              "fr": "Tu travailles beaucoup pour gagner plus. (plan futur : PARA + infinitif)"
+            },
+            {
+              "es": "Trabajas mucho porque quieres ganar más.",
+              "fr": "Tu travailles beaucoup parce que tu veux gagner plus. (plan futur : PORQUE + quieres + infinitif)"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-porque-por-para-frases",
+          "title": "Completa con PORQUE, POR o PARA",
+          "kind": "phrase",
+          "updated": "2026-11-17",
+          "items": [
+            {
+              "es": "No fui a la fiesta porque estaba enfermo.",
+              "fr": "Je ne suis pas allé à la fête parce que j'étais malade.",
+              "blankWord": "porque",
+              "blankOptions": [
+                "porque",
+                "por",
+                "para"
+              ]
+            },
+            {
+              "es": "Este libro es para ti.",
+              "fr": "Ce livre est pour toi.",
+              "blankWord": "para",
+              "blankOptions": [
+                "porque",
+                "por",
+                "para"
+              ]
+            },
+            {
+              "es": "Gracias por tu ayuda.",
+              "fr": "Merci pour ton aide.",
+              "blankWord": "por",
+              "blankOptions": [
+                "porque",
+                "por",
+                "para"
+              ]
+            },
+            {
+              "es": "Viajamos por avión.",
+              "fr": "Nous voyageons en avion.",
+              "blankWord": "por",
+              "blankOptions": [
+                "porque",
+                "por",
+                "para"
+              ]
+            },
+            {
+              "es": "Estudio español porque quiero trabajar en España.",
+              "fr": "J'étudie l'espagnol parce que je veux travailler en Espagne.",
+              "blankWord": "porque",
+              "blankOptions": [
+                "porque",
+                "por",
+                "para"
+              ]
+            },
+            {
+              "es": "Necesito el informe para el viernes.",
+              "fr": "J'ai besoin du rapport pour vendredi.",
+              "blankWord": "para",
+              "blankOptions": [
+                "porque",
+                "por",
+                "para"
+              ]
+            },
+            {
+              "es": "Caminamos por el centro de la ciudad.",
+              "fr": "Nous marchons à travers le centre-ville.",
+              "blankWord": "por",
+              "blankOptions": [
+                "porque",
+                "por",
+                "para"
+              ]
+            },
+            {
+              "es": "Compré flores para mi madre.",
+              "fr": "J'ai acheté des fleurs pour ma mère.",
+              "blankWord": "para",
+              "blankOptions": [
+                "porque",
+                "por",
+                "para"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gramatica-se-su-estructura",
+          "title": "SE y SU/SUS: estructura",
+          "kind": "vocab",
+          "updated": "2026-11-22",
+          "notes": [
+            "SE es el pronombre reflexivo de verbos como LLAMARSE: se usa con él/ella/usted (se llama) y con ellos/ellas/ustedes (se llaman).",
+            "SU/SUS es un adjetivo posesivo que va delante de un sustantivo y significa de él, de ella, de usted, de ellos, de ellas o de ustedes. Solo cambia según el sustantivo (singular su, plural sus), nunca según el género o el número del poseedor."
+          ],
+          "notesFr": [
+            "«SE» est le pronom réfléchi des verbes comme «LLAMARSE» : on l'utilise avec il/elle/vous de politesse («se llama») et avec ils/elles/vous de politesse au pluriel («se llaman»).",
+            "«SU»/«SUS» est un adjectif possessif placé devant un nom. Il signifie son, sa ou leur selon le contexte. Il ne varie que selon le nom possédé (singulier «su», pluriel «sus»), jamais selon le genre ou le nombre du possesseur, contrairement au français son/sa/leur."
+          ],
+          "items": [
+            {
+              "es": "Ella se llama María.",
+              "fr": "Elle s'appelle María. (SE : pronom réfléchi de llamarse)"
+            },
+            {
+              "es": "Su apellido es García.",
+              "fr": "Son nom de famille est García. (SU : adjectif possessif devant un nom)"
+            },
+            {
+              "es": "Él se llama Pedro.",
+              "fr": "Il s'appelle Pedro. (SE : pronom réfléchi de llamarse)"
+            },
+            {
+              "es": "Su nombre es Pedro.",
+              "fr": "Son prénom est Pedro. (SU : adjectif possessif devant un nom)"
+            },
+            {
+              "es": "¿Cómo se llama tu amigo?",
+              "fr": "Comment s'appelle ton ami ? (SE : pronom réfléchi de llamarse)"
+            },
+            {
+              "es": "Su amigo se llama Luis.",
+              "fr": "Son ami s'appelle Luis. (SU devant le nom, SE avec le verbe)"
+            },
+            {
+              "es": "Los niños se llaman Ana y Luis.",
+              "fr": "Les enfants s'appellent Ana et Luis. (SE : pronom réfléchi, pluriel)"
+            },
+            {
+              "es": "Sus nombres son Ana y Luis.",
+              "fr": "Leurs prénoms sont Ana et Luis. (SUS : pluriel du nom, pas du possesseur)"
+            },
+            {
+              "es": "Usted se llama señor López, ¿verdad?",
+              "fr": "Vous vous appelez monsieur López, n'est-ce pas ? (SE : pronom réfléchi avec usted)"
+            },
+            {
+              "es": "Su correo electrónico es importante.",
+              "fr": "Son adresse e-mail est importante. (SU : adjectif possessif devant un nom)"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-se-su-frases",
+          "title": "Completa con SE o SU/SUS",
+          "kind": "phrase",
+          "updated": "2026-11-22",
+          "items": [
+            {
+              "es": "Mi amigo se llama Pedro.",
+              "fr": "Mon ami s'appelle Pedro.",
+              "blankWord": "se",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "El perro de mi vecino se llama Rex.",
+              "fr": "Le chien de mon voisin s'appelle Rex.",
+              "blankWord": "se",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "Me gusta su apellido.",
+              "fr": "J'aime son nom de famille.",
+              "blankWord": "su",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "No conozco su apellido.",
+              "fr": "Je ne connais pas son nom de famille.",
+              "blankWord": "su",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "Me gustan sus zapatos.",
+              "fr": "J'aime ses chaussures.",
+              "blankWord": "sus",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "No sé cómo se llaman los hijos de Elena.",
+              "fr": "Je ne sais pas comment s'appellent les enfants d'Elena.",
+              "blankWord": "se",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "Tengo dos amigas y siempre recuerdo sus nombres.",
+              "fr": "J'ai deux amies et je me souviens toujours de leurs prénoms.",
+              "blankWord": "sus",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "Nunca olvido su número de teléfono.",
+              "fr": "Je n'oublie jamais son numéro de téléphone.",
+              "blankWord": "su",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gramatica-interrogativos",
+          "title": "Los interrogativos",
+          "kind": "vocab",
+          "updated": "2026-11-22",
+          "notes": [
+            "Los interrogativos siempre llevan tilde y se usan entre ¿ y ?.",
+            "CUÁL/CUÁLES y CUÁNTO/CUÁNTA/CUÁNTOS/CUÁNTAS cambian según el sustantivo al que se refieren.",
+            "QUIÉN se usa cuando se espera una sola persona en la respuesta; QUIÉNES, cuando se esperan varias personas."
+          ],
+          "notesFr": [
+            "Les mots interrogatifs portent toujours un accent écrit et s'utilisent entre ¿ et ?.",
+            "«CUÁL»/«CUÁLES» et «CUÁNTO»/«CUÁNTA»/«CUÁNTOS»/«CUÁNTAS» changent selon le nom auquel ils se réfèrent.",
+            "«QUIÉN» s'utilise quand on attend une seule personne dans la réponse ; «QUIÉNES», quand on en attend plusieurs."
+          ],
+          "items": [
+            {
+              "es": "¿quién?",
+              "fr": "qui ?"
+            },
+            {
+              "es": "¿quiénes?",
+              "fr": "qui ? (plusieurs personnes)"
+            },
+            {
+              "es": "¿dónde?",
+              "fr": "où ?"
+            },
+            {
+              "es": "¿de dónde?",
+              "fr": "d'où ?"
+            },
+            {
+              "es": "¿por qué?",
+              "fr": "pourquoi ?"
+            },
+            {
+              "es": "¿qué?",
+              "fr": "quoi ? / quel(le) ?"
+            },
+            {
+              "es": "¿cómo?",
+              "fr": "comment ?"
+            },
+            {
+              "es": "¿cuál?",
+              "fr": "lequel ? / quel(le) ? (singulier)"
+            },
+            {
+              "es": "¿cuáles?",
+              "fr": "lesquels ? / quel(le)s ? (pluriel)"
+            },
+            {
+              "es": "¿cuándo?",
+              "fr": "quand ?"
+            },
+            {
+              "es": "¿cuánto?",
+              "fr": "combien ? (masculin singulier)"
+            },
+            {
+              "es": "¿cuántos?",
+              "fr": "combien ? (masculin pluriel)"
+            },
+            {
+              "es": "¿cuánta?",
+              "fr": "combien ? (féminin singulier)"
+            },
+            {
+              "es": "¿cuántas?",
+              "fr": "combien ? (féminin pluriel)"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-interrogativos-frases",
+          "title": "Completa con el interrogativo",
+          "kind": "phrase",
+          "updated": "2026-11-22",
+          "items": [
+            {
+              "es": "¿Quién es tu profesor?",
+              "fr": "Qui est ton professeur ?",
+              "blankWord": "Quién",
+              "blankOptions": [
+                "Quién",
+                "Quiénes",
+                "Qué",
+                "Cómo"
+              ]
+            },
+            {
+              "es": "¿Quiénes son esos chicos?",
+              "fr": "Qui sont ces garçons ?",
+              "blankWord": "Quiénes",
+              "blankOptions": [
+                "Quién",
+                "Quiénes",
+                "Cuáles",
+                "Qué"
+              ]
+            },
+            {
+              "es": "¿Dónde vives?",
+              "fr": "Où habites-tu ?",
+              "blankWord": "Dónde",
+              "blankOptions": [
+                "Dónde",
+                "Cuándo",
+                "Cómo",
+                "Qué"
+              ]
+            },
+            {
+              "es": "¿De dónde es tu familia?",
+              "fr": "D'où vient ta famille ?",
+              "blankWord": "dónde",
+              "blankOptions": [
+                "dónde",
+                "cuándo",
+                "cómo",
+                "qué"
+              ]
+            },
+            {
+              "es": "¿Por qué estudias español?",
+              "fr": "Pourquoi étudies-tu l'espagnol ?",
+              "blankWord": "Por qué",
+              "blankOptions": [
+                "Por qué",
+                "Qué",
+                "Cómo",
+                "Cuándo"
+              ]
+            },
+            {
+              "es": "¿Qué quieres comer?",
+              "fr": "Qu'est-ce que tu veux manger ?",
+              "blankWord": "Qué",
+              "blankOptions": [
+                "Qué",
+                "Cuál",
+                "Cómo",
+                "Cuándo"
+              ]
+            },
+            {
+              "es": "¿Cómo llegamos a la estación?",
+              "fr": "Comment arrive-t-on à la gare ?",
+              "blankWord": "Cómo",
+              "blankOptions": [
+                "Cómo",
+                "Cuándo",
+                "Dónde",
+                "Qué"
+              ]
+            },
+            {
+              "es": "¿Cuál es tu color favorito?",
+              "fr": "Quelle est ta couleur préférée ?",
+              "blankWord": "Cuál",
+              "blankOptions": [
+                "Cuál",
+                "Cuáles",
+                "Qué",
+                "Cómo"
+              ]
+            },
+            {
+              "es": "¿Cuáles son tus películas favoritas?",
+              "fr": "Quels sont tes films préférés ?",
+              "blankWord": "Cuáles",
+              "blankOptions": [
+                "Cuáles",
+                "Cuál",
+                "Qué",
+                "Quiénes"
+              ]
+            },
+            {
+              "es": "¿Cuándo empiezan las clases?",
+              "fr": "Quand commencent les cours ?",
+              "blankWord": "Cuándo",
+              "blankOptions": [
+                "Cuándo",
+                "Dónde",
+                "Cómo",
+                "Qué"
+              ]
+            },
+            {
+              "es": "¿Cuánto cuesta este libro?",
+              "fr": "Combien coûte ce livre ?",
+              "blankWord": "Cuánto",
+              "blankOptions": [
+                "Cuánto",
+                "Cuántos",
+                "Cuánta",
+                "Cuántas"
+              ]
+            },
+            {
+              "es": "¿Cuántos hermanos tienes?",
+              "fr": "Combien de frères et sœurs as-tu ?",
+              "blankWord": "Cuántos",
+              "blankOptions": [
+                "Cuántos",
+                "Cuánto",
+                "Cuánta",
+                "Cuántas"
+              ]
+            },
+            {
+              "es": "¿Cuánta agua necesitas?",
+              "fr": "De combien d'eau as-tu besoin ?",
+              "blankWord": "Cuánta",
+              "blankOptions": [
+                "Cuánta",
+                "Cuánto",
+                "Cuántos",
+                "Cuántas"
+              ]
+            },
+            {
+              "es": "¿Cuántas personas hay en tu familia?",
+              "fr": "Combien de personnes y a-t-il dans ta famille ?",
+              "blankWord": "Cuántas",
+              "blankOptions": [
+                "Cuántas",
+                "Cuántos",
+                "Cuánto",
+                "Cuánta"
+              ]
+            },
+            {
+              "es": "¿Cuál de estos platos me recomiendas?",
+              "fr": "Lequel de ces plats me recommandes-tu ?",
+              "blankWord": "Cuál",
+              "blankOptions": [
+                "Cuál",
+                "Cuáles",
+                "Qué",
+                "Cómo"
+              ]
+            },
+            {
+              "es": "¿Qué hay aquí adentro?",
+              "fr": "Qu'est-ce qu'il y a là-dedans ?",
+              "blankWord": "Qué",
+              "blankOptions": [
+                "Qué",
+                "Cuál",
+                "Dónde",
+                "Cómo"
+              ]
+            },
+            {
+              "es": "¿Cuántas personas vendrán?",
+              "fr": "Combien de personnes viendront ?",
+              "blankWord": "Cuántas",
+              "blankOptions": [
+                "Cuántas",
+                "Cuántos",
+                "Cuánto",
+                "Cuánta"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gramatica-porque-por-que",
+          "title": "¿POR QUÉ? / PORQUE",
+          "kind": "vocab",
+          "updated": "2026-11-22",
+          "notes": [
+            "¿POR QUÉ? (2 palabras, con tilde en qué) se usa para preguntar: ¿Por qué no vienes?",
+            "PORQUE (1 palabra, sin tilde) se usa para responder, dando la razón: No vengo porque estoy enfermo."
+          ],
+          "notesFr": [
+            "«¿POR QUÉ?» (2 mots, avec accent sur qué) sert à poser une question : «¿Por qué no vienes?» = Pourquoi ne viens-tu pas ?",
+            "«PORQUE» (1 mot, sans accent) sert à répondre, en donnant la raison : «No vengo porque estoy enfermo». = Je ne viens pas parce que je suis malade."
+          ],
+          "items": [
+            {
+              "es": "¿Por qué estudias español?",
+              "fr": "Pourquoi étudies-tu l'espagnol ? (question)"
+            },
+            {
+              "es": "Estudio español porque me gusta.",
+              "fr": "J'étudie l'espagnol parce que ça me plaît. (réponse)"
+            },
+            {
+              "es": "¿Por qué no vienes a la fiesta?",
+              "fr": "Pourquoi ne viens-tu pas à la fête ? (question)"
+            },
+            {
+              "es": "No vengo porque estoy enfermo.",
+              "fr": "Je ne viens pas parce que je suis malade. (réponse)"
+            },
+            {
+              "es": "¿Por qué llegaste tarde?",
+              "fr": "Pourquoi es-tu arrivé en retard ? (question)"
+            },
+            {
+              "es": "Llegué tarde porque perdí el autobús.",
+              "fr": "Je suis arrivé en retard parce que j'ai manqué le bus. (réponse)"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-porque-por-que-frases",
+          "title": "Completa con POR QUÉ o PORQUE",
+          "kind": "phrase",
+          "updated": "2026-11-22",
+          "items": [
+            {
+              "es": "¿Por qué estás triste?",
+              "fr": "Pourquoi es-tu triste ?",
+              "blankWord": "Por qué",
+              "blankOptions": [
+                "Por qué",
+                "Porque"
+              ]
+            },
+            {
+              "es": "Estoy triste porque perdí mi trabajo.",
+              "fr": "Je suis triste parce que j'ai perdu mon travail.",
+              "blankWord": "porque",
+              "blankOptions": [
+                "Por qué",
+                "porque"
+              ]
+            },
+            {
+              "es": "¿Por qué no me llamaste ayer?",
+              "fr": "Pourquoi ne m'as-tu pas appelé hier ?",
+              "blankWord": "Por qué",
+              "blankOptions": [
+                "Por qué",
+                "Porque"
+              ]
+            },
+            {
+              "es": "No te llamé porque no tenía tiempo.",
+              "fr": "Je ne t'ai pas appelé parce que je n'avais pas le temps.",
+              "blankWord": "porque",
+              "blankOptions": [
+                "Por qué",
+                "porque"
+              ]
+            },
+            {
+              "es": "¿Por qué estudias tanto?",
+              "fr": "Pourquoi étudies-tu autant ?",
+              "blankWord": "Por qué",
+              "blankOptions": [
+                "Por qué",
+                "Porque"
+              ]
+            },
+            {
+              "es": "Estudio tanto porque quiero aprobar.",
+              "fr": "J'étudie autant parce que je veux réussir.",
+              "blankWord": "porque",
+              "blankOptions": [
+                "Por qué",
+                "porque"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "posicion-preposiciones",
+          "title": "Preposiciones de posición",
+          "kind": "vocab",
+          "items": [
+            {
+              "es": "sobre / encima de",
+              "fr": "sur / au-dessus de"
+            },
+            {
+              "es": "debajo de",
+              "fr": "sous / en dessous de"
+            },
+            {
+              "es": "a la izquierda de",
+              "fr": "à gauche de"
+            },
+            {
+              "es": "a la derecha de",
+              "fr": "à droite de"
+            },
+            {
+              "es": "delante de",
+              "fr": "devant"
+            },
+            {
+              "es": "detrás de",
+              "fr": "derrière"
+            },
+            {
+              "es": "dentro de / en",
+              "fr": "dans / à l'intérieur de"
+            },
+            {
+              "es": "fuera de",
+              "fr": "hors de / à l'extérieur de"
+            }
+          ],
+          "diagram": "<svg viewBox='0 0 430 610' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Diagrama de posiciones'><g transform='translate(10,10)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='100' cy='26' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>encima / sobre</text></g><g transform='translate(220,10)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='100' cy='114' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>debajo</text></g><g transform='translate(10,160)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='54' cy='70' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>a la izquierda</text></g><g transform='translate(220,160)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='146' cy='70' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>a la derecha</text></g><g transform='translate(10,310)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='88' cy='96' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>delante</text></g><g transform='translate(220,310)'><circle cx='112' cy='58' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>detrás</text></g><g transform='translate(10,460)'><rect x='78' y='48' width='44' height='44' rx='6' fill='none' stroke='var(--primary)' stroke-width='3'/><circle cx='100' cy='70' r='14' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>dentro / en</text></g><g transform='translate(220,460)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='165' cy='105' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>fuera</text></g></svg>"
+        },
+        {
+          "id": "posicion-contrarios",
+          "title": "Forma la frase contraria",
+          "kind": "phrase",
+          "items": [
+            {
+              "es": "El libro está sobre la mesa.",
+              "fr": "Le livre est sur la table."
+            },
+            {
+              "es": "La bicicleta está fuera del garaje.",
+              "fr": "Le vélo est en dehors du garage."
+            },
+            {
+              "es": "La estatua está detrás del museo.",
+              "fr": "La statue est derrière le musée."
+            },
+            {
+              "es": "El diccionario está debajo del cuaderno.",
+              "fr": "Le dictionnaire est sous le cahier."
+            },
+            {
+              "es": "El hotel está a la derecha de la calle.",
+              "fr": "L'hôtel est à droite de la rue."
+            },
+            {
+              "es": "El documento está sobre el libro.",
+              "fr": "Le document est sur le livre."
+            },
+            {
+              "es": "La pelota está fuera del armario.",
+              "fr": "Le ballon est en dehors de l'armoire."
+            },
+            {
+              "es": "El dinero está a la izquierda de la foto.",
+              "fr": "L'argent est à gauche de la photo."
+            },
+            {
+              "es": "El gato está debajo de la silla.",
+              "fr": "Le chat est sous la chaise."
+            },
+            {
+              "es": "La ventana está a la derecha del salón.",
+              "fr": "La fenêtre est à droite du salon."
+            }
+          ]
+        },
+        {
+          "id": "gramatica-ir-de",
+          "title": "Ir de + sustantivo",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "notes": [
+            "Ir de + sustantivo (sin artículo) expresa una actividad concreta, no un destino.",
+            "El sustantivo suele ir en plural cuando implica una serie de acciones (compras, copas, tapas).",
+            "Se diferencia de 'ir a', que indica destino: ir a Madrid ≠ ir de compras."
+          ],
+          "notesFr": [
+            "Ir de + nom (sans article) exprime une activité précise, pas une destination.",
+            "Le nom est souvent au pluriel quand l'activité se répète (compras, copas, tapas).",
+            "À distinguer de 'ir a', qui indique une destination : ir a Madrid ≠ ir de compras."
+          ],
+          "items": [
+            {
+              "es": "ir de compras",
+              "fr": "aller faire les courses / du shopping"
+            },
+            {
+              "es": "ir de tapas",
+              "fr": "sortir manger des tapas"
+            },
+            {
+              "es": "ir de copas",
+              "fr": "sortir boire un verre"
+            },
+            {
+              "es": "ir de fiesta",
+              "fr": "sortir faire la fête"
+            },
+            {
+              "es": "ir de vacaciones",
+              "fr": "partir en vacances"
+            },
+            {
+              "es": "ir de viaje",
+              "fr": "partir en voyage"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-ir-de-frases",
+          "title": "Completa con ir de + sustantivo",
+          "kind": "phrase",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "Mañana voy de compras al supermercado.",
+              "fr": "Demain je vais faire les courses au supermarché.",
+              "blankWord": "compras",
+              "blankOptions": [
+                "compras",
+                "tapas",
+                "copas",
+                "vacaciones"
+              ]
+            },
+            {
+              "es": "Esta noche vamos de copas con mis amigos.",
+              "fr": "Ce soir on sort boire un verre avec mes amis.",
+              "blankWord": "copas",
+              "blankOptions": [
+                "copas",
+                "compras",
+                "tapas",
+                "viaje"
+              ]
+            },
+            {
+              "es": "El sábado vamos de tapas por los bares del barrio.",
+              "fr": "Samedi on sort manger des tapas dans les bars du quartier.",
+              "blankWord": "tapas",
+              "blankOptions": [
+                "tapas",
+                "copas",
+                "compras",
+                "fiesta"
+              ]
+            },
+            {
+              "es": "En agosto nos vamos de vacaciones a la playa.",
+              "fr": "En août, nous partons en vacances à la plage.",
+              "blankWord": "vacaciones",
+              "blankOptions": [
+                "vacaciones",
+                "viaje",
+                "compras",
+                "fiesta"
+              ]
+            },
+            {
+              "es": "El próximo mes voy de viaje a Perú.",
+              "fr": "Le mois prochain, je pars en voyage au Pérou.",
+              "blankWord": "viaje",
+              "blankOptions": [
+                "viaje",
+                "vacaciones",
+                "tapas",
+                "compras"
+              ]
+            },
+            {
+              "es": "Los viernes mis primos van de fiesta hasta la madrugada.",
+              "fr": "Le vendredi, mes cousins sortent faire la fête jusqu'à l'aube.",
+              "blankWord": "fiesta",
+              "blankOptions": [
+                "fiesta",
+                "copas",
+                "tapas",
+                "viaje"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "vocab-turistas-tiempo",
+          "title": "Turistas y expresiones de tiempo",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "turistas",
+              "fr": "touristes"
+            },
+            {
+              "es": "el fin de semana",
+              "fr": "le week-end"
+            },
+            {
+              "es": "los próximos días",
+              "fr": "les prochains jours"
+            },
+            {
+              "es": "el resto de",
+              "fr": "le reste de"
+            }
+          ]
+        },
+        {
+          "id": "vocab-dias-semana",
+          "title": "Los días de la semana",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "lunes",
+              "fr": "lundi"
+            },
+            {
+              "es": "martes",
+              "fr": "mardi"
+            },
+            {
+              "es": "miércoles",
+              "fr": "mercredi"
+            },
+            {
+              "es": "jueves",
+              "fr": "jeudi"
+            },
+            {
+              "es": "viernes",
+              "fr": "vendredi"
+            },
+            {
+              "es": "sábado",
+              "fr": "samedi"
+            },
+            {
+              "es": "domingo",
+              "fr": "dimanche"
+            }
+          ]
+        },
+        {
+          "id": "vocab-expresiones-variadas",
+          "title": "Expresiones variadas",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "buscar a alguien para",
+              "fr": "chercher quelqu'un pour"
+            },
+            {
+              "es": "¡qué bien!",
+              "fr": "c'est super ! / génial !"
+            },
+            {
+              "es": "casi todo",
+              "fr": "presque tout"
+            },
+            {
+              "es": "¿qué hace cada uno?",
+              "fr": "que fait chacun ?"
+            },
+            {
+              "es": "verdadero o falso",
+              "fr": "vrai ou faux"
+            }
+          ]
+        },
+        {
+          "id": "vocab-geografia-clima",
+          "title": "Geografía y clima",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "más de",
+              "fr": "plus de"
+            },
+            {
+              "es": "millones de habitantes",
+              "fr": "des millions d'habitants"
+            },
+            {
+              "es": "en el sur",
+              "fr": "dans le sud"
+            },
+            {
+              "es": "un lago",
+              "fr": "un lac"
+            },
+            {
+              "es": "el clima",
+              "fr": "le climat"
+            },
+            {
+              "es": "tropical",
+              "fr": "tropical"
+            },
+            {
+              "es": "en el oeste",
+              "fr": "dans l'ouest"
+            }
+          ]
+        },
+        {
+          "id": "vocab-cultura-general",
+          "title": "Cultura y vida cotidiana",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "un caballo",
+              "fr": "un cheval"
+            },
+            {
+              "es": "un plato típico",
+              "fr": "un plat typique"
+            },
+            {
+              "es": "una bebida típica",
+              "fr": "une boisson typique"
+            },
+            {
+              "es": "un equipo",
+              "fr": "une équipe"
+            }
+          ]
+        },
+        {
+          "id": "vocab-general-batch",
+          "title": "Vocabulario variado",
+          "kind": "vocab",
+          "updated": "2026-11-30",
+          "items": [
+            {
+              "es": "tus respuestas",
+              "fr": "tes réponses"
+            },
+            {
+              "es": "la nieve",
+              "fr": "la neige"
+            },
+            {
+              "es": "la carne",
+              "fr": "la viande"
+            },
+            {
+              "es": "está de viaje por",
+              "fr": "il/elle est en voyage à travers"
+            },
+            {
+              "es": "aquí todo es precioso",
+              "fr": "ici, tout est magnifique"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conjugacion",
+      "title": "Conjugación",
+      "subsections": [
+        {
           "id": "gramatica-ser-conjugacion",
           "title": "El verbo SER: conjugación",
           "kind": "vocab",
@@ -3421,343 +4956,6 @@
           ]
         },
         {
-          "id": "posicion-aqui-ahi-alli-alla",
-          "title": "Aquí, ahí, allí, allá (distancia)",
-          "kind": "vocab",
-          "notes": [
-            "Aquí = muy cerca de quien habla. Ahí = cerca de la persona con quien hablas. Allí = lejos de los dos. Allá = todavía más lejos, o de forma imprecisa (muy usado en América Latina)."
-          ],
-          "notesFr": [
-            "«Aquí» veut dire tout près de la personne qui parle. «Ahí» veut dire près de la personne à qui l'on parle. «Allí» veut dire loin des deux. «Allá» veut dire encore plus loin, ou de façon imprécise — c'est très utilisé en Amérique latine."
-          ],
-          "diagram": "<svg viewBox='0 0 600 170' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Distancia: aquí, ahí, allí, allá'><line x1='70' y1='90' x2='560' y2='90' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><polygon points='560,90 548,84 548,96' fill='var(--muted)'/><text x='560' y='115' text-anchor='end' font-size='12' fill='var(--muted)'>+ lejos</text><circle cx='35' cy='78' r='10' fill='var(--primary)'/><rect x='25' y='88' width='20' height='26' rx='6' fill='var(--primary)'/><text x='35' y='140' text-anchor='middle' font-size='14' fill='var(--text)'>yo</text><circle cx='140' cy='90' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='140' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>aquí</text><circle cx='280' cy='90' r='14' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='280' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>ahí</text><circle cx='410' cy='90' r='12' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='410' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>allí</text><circle cx='530' cy='90' r='10' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='530' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>allá</text></svg>",
-          "items": [
-            {
-              "es": "aquí",
-              "fr": "ici"
-            },
-            {
-              "es": "ahí",
-              "fr": "là"
-            },
-            {
-              "es": "allí",
-              "fr": "là-bas"
-            },
-            {
-              "es": "allá",
-              "fr": "là-bas (más lejos)"
-            }
-          ]
-        },
-        {
-          "id": "posicion-aqui-ahi-alli-alla-frases",
-          "title": "Completa con aquí, ahí, allí o allá",
-          "kind": "phrase",
-          "items": [
-            {
-              "es": "El reloj está allá.",
-              "fr": "L'horloge est là-bas.",
-              "blankWord": "allá",
-              "blankOptions": [
-                "aquí",
-                "ahí",
-                "allí",
-                "allá"
-              ],
-              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allá'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/></svg>"
-            },
-            {
-              "es": "El periódico está aquí.",
-              "fr": "Le journal est ici.",
-              "blankWord": "aquí",
-              "blankOptions": [
-                "aquí",
-                "ahí",
-                "allí",
-                "allá"
-              ],
-              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
-            },
-            {
-              "es": "La papelera está allá.",
-              "fr": "La corbeille est là-bas.",
-              "blankWord": "allá",
-              "blankOptions": [
-                "aquí",
-                "ahí",
-                "allí",
-                "allá"
-              ],
-              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allá'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/></svg>"
-            },
-            {
-              "es": "La cámara está allá.",
-              "fr": "L'appareil photo est là-bas.",
-              "blankWord": "allá",
-              "blankOptions": [
-                "aquí",
-                "ahí",
-                "allí",
-                "allá"
-              ],
-              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allá'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/></svg>"
-            },
-            {
-              "es": "La llave está allí.",
-              "fr": "La clé est là-bas.",
-              "blankWord": "allí",
-              "blankOptions": [
-                "aquí",
-                "ahí",
-                "allí",
-                "allá"
-              ],
-              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
-            },
-            {
-              "es": "Las tijeras están aquí.",
-              "fr": "Les ciseaux sont ici.",
-              "blankWord": "aquí",
-              "blankOptions": [
-                "aquí",
-                "ahí",
-                "allí",
-                "allá"
-              ],
-              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
-            },
-            {
-              "es": "El calendario está allá.",
-              "fr": "Le calendrier est là-bas.",
-              "blankWord": "allá",
-              "blankOptions": [
-                "aquí",
-                "ahí",
-                "allí",
-                "allá"
-              ],
-              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allá'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/></svg>"
-            },
-            {
-              "es": "El disco (CD) está allí.",
-              "fr": "Le CD est là-bas.",
-              "blankWord": "allí",
-              "blankOptions": [
-                "aquí",
-                "ahí",
-                "allí",
-                "allá"
-              ],
-              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
-            },
-            {
-              "es": "Las gafas están allí.",
-              "fr": "Les lunettes sont là-bas.",
-              "blankWord": "allí",
-              "blankOptions": [
-                "aquí",
-                "ahí",
-                "allí",
-                "allá"
-              ],
-              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='allí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='6' fill='var(--border)'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
-            },
-            {
-              "es": "El ordenador está aquí.",
-              "fr": "L'ordinateur est ici.",
-              "blankWord": "aquí",
-              "blankOptions": [
-                "aquí",
-                "ahí",
-                "allí",
-                "allá"
-              ],
-              "cue": "<svg viewBox='0 0 220 50' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquí'><line x1='20' y1='25' x2='200' y2='25' stroke='var(--border)' stroke-width='2'/><circle cx='20' cy='25' r='6' fill='var(--primary)'/><circle cx='60' cy='25' r='9' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='100' cy='25' r='6' fill='var(--border)'/><circle cx='140' cy='25' r='6' fill='var(--border)'/><circle cx='180' cy='25' r='6' fill='var(--border)'/></svg>"
-            }
-          ]
-        },
-        {
-          "id": "gramatica-demostrativos",
-          "title": "Los demostrativos: este, ese, aquel",
-          "kind": "vocab",
-          "lockDirection": "es-fr",
-          "notes": [
-            "Este/esta/estos/estas = aquí, cerca de quien habla. Ese/esa/esos/esas = ahí, cerca de la persona con quien hablas. Aquel/aquella/aquellos/aquellas = allí/allá, lejos de los dos."
-          ],
-          "notesFr": [
-            "«Este, esta, estos, estas» désignent ce qui est près de la personne qui parle. «Ese, esa, esos, esas» désignent ce qui est près de la personne à qui l'on parle. «Aquel, aquella, aquellos, aquellas» désignent ce qui est loin des deux."
-          ],
-          "diagram": "<svg viewBox='0 0 600 170' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='este, ese, aquel'><line x1='70' y1='90' x2='560' y2='90' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><polygon points='560,90 548,84 548,96' fill='var(--muted)'/><text x='560' y='115' text-anchor='end' font-size='12' fill='var(--muted)'>+ lejos</text><circle cx='35' cy='78' r='10' fill='var(--primary)'/><rect x='25' y='88' width='20' height='26' rx='6' fill='var(--primary)'/><text x='35' y='140' text-anchor='middle' font-size='14' fill='var(--text)'>yo</text><circle cx='170' cy='90' r='18' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='170' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>este (aquí)</text><circle cx='350' cy='90' r='14' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='350' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>ese (ahí)</text><circle cx='520' cy='90' r='11' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='520' y='140' text-anchor='middle' font-size='15' fill='var(--text)'>aquel (allí/allá)</text></svg>",
-          "items": [
-            {
-              "es": "masculino singular (aquí)",
-              "fr": "este"
-            },
-            {
-              "es": "femenino singular (aquí)",
-              "fr": "esta"
-            },
-            {
-              "es": "masculino plural (aquí)",
-              "fr": "estos"
-            },
-            {
-              "es": "femenino plural (aquí)",
-              "fr": "estas"
-            },
-            {
-              "es": "masculino singular (ahí)",
-              "fr": "ese"
-            },
-            {
-              "es": "femenino singular (ahí)",
-              "fr": "esa"
-            },
-            {
-              "es": "masculino plural (ahí)",
-              "fr": "esos"
-            },
-            {
-              "es": "femenino plural (ahí)",
-              "fr": "esas"
-            },
-            {
-              "es": "masculino singular (allí/allá)",
-              "fr": "aquel"
-            },
-            {
-              "es": "femenino singular (allí/allá)",
-              "fr": "aquella"
-            },
-            {
-              "es": "masculino plural (allí/allá)",
-              "fr": "aquellos"
-            },
-            {
-              "es": "femenino plural (allí/allá)",
-              "fr": "aquellas"
-            }
-          ]
-        },
-        {
-          "id": "gramatica-demostrativos-frases",
-          "title": "Completa con el demostrativo",
-          "kind": "phrase",
-          "items": [
-            {
-              "es": "Este disco es de Miguel.",
-              "fr": "Ce CD-ci est à Miguel.",
-              "blankWord": "Este",
-              "blankOptions": [
-                "Este",
-                "Ese",
-                "Aquel"
-              ],
-              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='este'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='18' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>este</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>ese</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquel</text></svg>"
-            },
-            {
-              "es": "Este lápiz es corto.",
-              "fr": "Ce crayon-ci est court.",
-              "blankWord": "Este",
-              "blankOptions": [
-                "Este",
-                "Ese",
-                "Aquel"
-              ],
-              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='este'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='18' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>este</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>ese</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquel</text></svg>"
-            },
-            {
-              "es": "Ese ordenador es viejo.",
-              "fr": "Cet ordinateur-là est vieux.",
-              "blankWord": "Ese",
-              "blankOptions": [
-                "Este",
-                "Ese",
-                "Aquel"
-              ],
-              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='ese'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='15' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>este</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>ese</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquel</text></svg>"
-            },
-            {
-              "es": "Esos documentos son importantes.",
-              "fr": "Ces documents-là sont importants.",
-              "blankWord": "Esos",
-              "blankOptions": [
-                "Estos",
-                "Esos",
-                "Aquellos"
-              ],
-              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='esos'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='15' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>estos</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esos</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquellos</text></svg>"
-            },
-            {
-              "es": "Estas tijeras son rojas.",
-              "fr": "Ces ciseaux-ci sont rouges.",
-              "blankWord": "Estas",
-              "blankOptions": [
-                "Estas",
-                "Esas",
-                "Aquellas"
-              ],
-              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='estas'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='18' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>estas</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esas</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquellas</text></svg>"
-            },
-            {
-              "es": "Estas fotos son de mis vacaciones.",
-              "fr": "Ces photos-ci sont de mes vacances.",
-              "blankWord": "Estas",
-              "blankOptions": [
-                "Estas",
-                "Esas",
-                "Aquellas"
-              ],
-              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='estas'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='18' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>estas</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esas</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquellas</text></svg>"
-            },
-            {
-              "es": "Aquella cámara es de Oscar.",
-              "fr": "Cet appareil photo, là-bas, est à Oscar.",
-              "blankWord": "Aquella",
-              "blankOptions": [
-                "Esta",
-                "Esa",
-                "Aquella"
-              ],
-              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquella'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='12' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esta</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esa</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquella</text></svg>"
-            },
-            {
-              "es": "Aquella impresora es nueva.",
-              "fr": "Cette imprimante, là-bas, est neuve.",
-              "blankWord": "Aquella",
-              "blankOptions": [
-                "Esta",
-                "Esa",
-                "Aquella"
-              ],
-              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquella'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='12' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esta</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esa</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquella</text></svg>"
-            },
-            {
-              "es": "Aquel portátil es nuevo.",
-              "fr": "Cet ordinateur portable, là-bas, est neuf.",
-              "blankWord": "Aquel",
-              "blankOptions": [
-                "Este",
-                "Ese",
-                "Aquel"
-              ],
-              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='aquel'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='12' fill='var(--border)'/><circle cx='230' cy='30' r='12' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>este</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>ese</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquel</text></svg>"
-            },
-            {
-              "es": "Esas gafas son de David.",
-              "fr": "Ces lunettes-là sont à David.",
-              "blankWord": "Esas",
-              "blankOptions": [
-                "Estas",
-                "Esas",
-                "Aquellas"
-              ],
-              "cue": "<svg viewBox='0 0 260 70' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='esas'><line x1='20' y1='30' x2='240' y2='30' stroke='var(--muted)' stroke-width='2' stroke-dasharray='4 4'/><circle cx='20' cy='22' r='8' fill='var(--primary)'/><rect x='12' y='30' width='16' height='20' rx='5' fill='var(--primary)'/><circle cx='90' cy='30' r='14' fill='var(--border)'/><circle cx='160' cy='30' r='15' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><circle cx='230' cy='30' r='9' fill='var(--border)'/><text x='90' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>estas</text><text x='160' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>esas</text><text x='230' y='58' text-anchor='middle' font-size='13' fill='var(--text)'>aquellas</text></svg>"
-            }
-          ]
-        },
-        {
           "id": "gramatica-gustar-estructura",
           "title": "El verbo GUSTAR: estructura",
           "kind": "vocab",
@@ -3889,49 +5087,73 @@
               "es": "A Pedro le gusta el cine.",
               "fr": "Pedro aime le cinéma.",
               "blankWord": "gusta",
-              "blankOptions": ["gusta", "gustan"]
+              "blankOptions": [
+                "gusta",
+                "gustan"
+              ]
             },
             {
               "es": "A mis padres les gustan los viajes.",
               "fr": "Mes parents aiment les voyages.",
               "blankWord": "gustan",
-              "blankOptions": ["gusta", "gustan"]
+              "blankOptions": [
+                "gusta",
+                "gustan"
+              ]
             },
             {
               "es": "Nos gusta cocinar.",
               "fr": "Nous aimons cuisiner.",
               "blankWord": "gusta",
-              "blankOptions": ["gusta", "gustan"]
+              "blankOptions": [
+                "gusta",
+                "gustan"
+              ]
             },
             {
               "es": "¿Os gustan las fiestas?",
               "fr": "Vous aimez les fêtes ? (vosotros)",
               "blankWord": "gustan",
-              "blankOptions": ["gusta", "gustan"]
+              "blankOptions": [
+                "gusta",
+                "gustan"
+              ]
             },
             {
               "es": "A ella le gusta leer novelas.",
               "fr": "Elle aime lire des romans.",
               "blankWord": "gusta",
-              "blankOptions": ["gusta", "gustan"]
+              "blankOptions": [
+                "gusta",
+                "gustan"
+              ]
             },
             {
               "es": "Me gustan mucho los animales.",
               "fr": "J'aime beaucoup les animaux.",
               "blankWord": "gustan",
-              "blankOptions": ["gusta", "gustan"]
+              "blankOptions": [
+                "gusta",
+                "gustan"
+              ]
             },
             {
               "es": "¿Te gusta este regalo?",
               "fr": "Tu aimes ce cadeau ?",
               "blankWord": "gusta",
-              "blankOptions": ["gusta", "gustan"]
+              "blankOptions": [
+                "gusta",
+                "gustan"
+              ]
             },
             {
               "es": "A los niños les gustan los dulces.",
               "fr": "Les enfants aiment les bonbons.",
               "blankWord": "gustan",
-              "blankOptions": ["gusta", "gustan"]
+              "blankOptions": [
+                "gusta",
+                "gustan"
+              ]
             }
           ]
         },
@@ -4107,695 +5329,80 @@
           ]
         },
         {
-          "id": "gramatica-muy-mucho-estructura",
-          "title": "MUY y MUCHO/A/OS/AS: estructura",
+          "id": "gramatica-hacer-conjugacion",
+          "title": "El verbo HACER: conjugación",
           "kind": "vocab",
-          "updated": "2026-11-16",
+          "lockDirection": "es-fr",
+          "updated": "2026-11-30",
           "notes": [
-            "MUY es un adverbio invariable: va delante de un adjetivo o de otro adverbio (muy alto, muy bien). MUCHO es variable cuando acompaña a un sustantivo: concuerda en género y número (mucho/mucha/muchos/muchas + sustantivo). MUCHO es invariable cuando acompaña a un verbo, como adverbio de cantidad (trabaja mucho)."
+            "HACER es irregular en la primera persona (yo hago); el resto de personas sigue el patrón de los verbos en -ER. Se usa para acciones y actividades, y también para el clima (hace calor, hace frío)."
           ],
           "notesFr": [
-            "«MUY» est un adverbe invariable : il se place devant un adjectif ou devant un autre adverbe. «MUCHO» est variable quand il accompagne un nom : il s'accorde en genre et en nombre. «MUCHO» est invariable quand il accompagne un verbe, comme adverbe de quantité."
+            "«HACER» est irrégulier à la première personne (yo hago) ; les autres personnes suivent le modèle des verbes en -ER. Il s'utilise pour des actions et activités, ainsi que pour le temps qu'il fait (hace calor, hace frío)."
           ],
           "items": [
             {
-              "es": "muy alto",
-              "fr": "très grand (adjectif, invariable)"
+              "es": "yo",
+              "fr": "hago"
             },
             {
-              "es": "muy bien",
-              "fr": "très bien (adverbe, invariable)"
+              "es": "tú",
+              "fr": "haces"
             },
             {
-              "es": "mucho dinero",
-              "fr": "beaucoup d'argent (nom masc. singulier)"
+              "es": "él / ella / usted",
+              "fr": "hace"
             },
             {
-              "es": "mucha suerte",
-              "fr": "beaucoup de chance (nom fém. singulier)"
+              "es": "nosotros / nosotras",
+              "fr": "hacemos"
             },
             {
-              "es": "muchos libros",
-              "fr": "beaucoup de livres (nom masc. pluriel)"
+              "es": "vosotros / vosotras",
+              "fr": "hacéis (*solo en España)"
             },
             {
-              "es": "muchas casas",
-              "fr": "beaucoup de maisons (nom fém. pluriel)"
-            },
-            {
-              "es": "Como mucho.",
-              "fr": "Je mange beaucoup. (après un verbe, invariable)"
-            },
-            {
-              "es": "Trabaja mucho.",
-              "fr": "Il/Elle travaille beaucoup. (après un verbe, invariable)"
+              "es": "ellos / ellas / ustedes",
+              "fr": "hacen"
             }
           ]
         },
         {
-          "id": "gramatica-muy-mucho-frases",
-          "title": "Completa con MUY o MUCHO/A/OS/AS",
-          "kind": "phrase",
-          "updated": "2026-11-16",
-          "items": [
-            {
-              "es": "Este libro es muy interesante.",
-              "fr": "Ce livre est très intéressant.",
-              "blankWord": "muy",
-              "blankOptions": ["muy", "mucho", "mucha"]
-            },
-            {
-              "es": "Tengo mucho trabajo.",
-              "fr": "J'ai beaucoup de travail.",
-              "blankWord": "mucho",
-              "blankOptions": ["muy", "mucho", "mucha"]
-            },
-            {
-              "es": "Hay muchas personas en la fiesta.",
-              "fr": "Il y a beaucoup de personnes à la fête.",
-              "blankWord": "muchas",
-              "blankOptions": ["muy", "muchos", "muchas"]
-            },
-            {
-              "es": "Duerme mucho los fines de semana.",
-              "fr": "Il/Elle dort beaucoup le week-end.",
-              "blankWord": "mucho",
-              "blankOptions": ["muy", "mucho", "mucha"]
-            },
-            {
-              "es": "Mi hermana tiene muchos amigos.",
-              "fr": "Ma sœur a beaucoup d'amis.",
-              "blankWord": "muchos",
-              "blankOptions": ["muy", "muchos", "muchas"]
-            },
-            {
-              "es": "Él está muy nervioso.",
-              "fr": "Il est très nerveux.",
-              "blankWord": "muy",
-              "blankOptions": ["muy", "mucho", "muchos"]
-            },
-            {
-              "es": "Bebe mucha agua cada día.",
-              "fr": "Il/Elle boit beaucoup d'eau chaque jour.",
-              "blankWord": "mucha",
-              "blankOptions": ["muy", "mucho", "mucha"]
-            },
-            {
-              "es": "Hace mucho calor en verano.",
-              "fr": "Il fait très chaud en été.",
-              "blankWord": "mucho",
-              "blankOptions": ["muy", "mucho", "mucha"]
-            },
-            {
-              "es": "Las chicas están muy contentas.",
-              "fr": "Les filles sont très contentes.",
-              "blankWord": "muy",
-              "blankOptions": ["muy", "mucho", "muchas"]
-            },
-            {
-              "es": "Necesito mucha paciencia.",
-              "fr": "J'ai besoin de beaucoup de patience.",
-              "blankWord": "mucha",
-              "blankOptions": ["muy", "mucho", "mucha"]
-            }
-          ]
-        },
-        {
-          "id": "gramatica-porque-por-para-estructura",
-          "title": "PORQUE / POR / PARA: estructura",
+          "id": "gramatica-comprobar-conjugacion",
+          "title": "El verbo COMPROBAR: conjugación",
           "kind": "vocab",
-          "updated": "2026-11-17",
+          "lockDirection": "es-fr",
+          "updated": "2026-11-30",
           "notes": [
-            "Para expresar un motivo actual: POR + sustantivo, o PORQUE + verbo conjugado (No salgo por la lluvia. No salgo porque llueve.).",
-            "Para expresar un plan o un motivo futuro: PARA + infinitivo, o PORQUE + quiero/quieres + infinitivo (Estudio para aprobar el examen. Estudio porque quiero aprobar el examen.)."
+            "COMPROBAR (vérifier/contrôler) es un verbo con diptongación o→ue: la o se convierte en ue en todas las personas excepto nosotros y vosotros."
           ],
           "notesFr": [
-            "Pour exprimer un motif actuel : «POR» plus un nom, ou «PORQUE» plus un verbe conjugué. Par exemple : «No salgo por la lluvia», ou «No salgo porque llueve».",
-            "Pour exprimer un plan ou un motif futur : «PARA» plus un infinitif, ou «PORQUE» plus «quiero» ou «quieres» plus un infinitif. Par exemple : «Estudio para aprobar el examen», ou «Estudio porque quiero aprobar el examen»."
+            "«COMPROBAR» (vérifier/contrôler) est un verbe à diphtongue o→ue : le o devient ue à toutes les personnes sauf nosotros et vosotros."
           ],
           "items": [
             {
-              "es": "No salgo por la lluvia.",
-              "fr": "Je ne sors pas à cause de la pluie. (motif actuel : POR + nom)"
+              "es": "yo",
+              "fr": "compruebo"
             },
             {
-              "es": "No salgo porque llueve.",
-              "fr": "Je ne sors pas parce qu'il pleut. (motif actuel : PORQUE + verbe conjugué)"
+              "es": "tú",
+              "fr": "compruebas"
             },
             {
-              "es": "Estoy cansado por el viaje.",
-              "fr": "Je suis fatigué à cause du voyage. (motif actuel : POR + nom)"
+              "es": "él / ella / usted",
+              "fr": "comprueba"
             },
             {
-              "es": "Estoy cansado porque viajé mucho.",
-              "fr": "Je suis fatigué parce que j'ai beaucoup voyagé. (motif actuel : PORQUE + verbe conjugué)"
+              "es": "nosotros / nosotras",
+              "fr": "comprobamos"
             },
             {
-              "es": "Estudio para aprobar el examen.",
-              "fr": "J'étudie pour réussir l'examen. (plan futur : PARA + infinitif)"
+              "es": "vosotros / vosotras",
+              "fr": "comprobáis (*solo en España)"
             },
             {
-              "es": "Estudio porque quiero aprobar el examen.",
-              "fr": "J'étudie parce que je veux réussir l'examen. (plan futur : PORQUE + quiero + infinitif)"
-            },
-            {
-              "es": "Ahorro dinero para viajar.",
-              "fr": "J'économise de l'argent pour voyager. (plan futur : PARA + infinitif)"
-            },
-            {
-              "es": "Ahorro dinero porque quiero viajar.",
-              "fr": "J'économise de l'argent parce que je veux voyager. (plan futur : PORQUE + quiero + infinitif)"
-            },
-            {
-              "es": "Trabajas mucho para ganar más.",
-              "fr": "Tu travailles beaucoup pour gagner plus. (plan futur : PARA + infinitif)"
-            },
-            {
-              "es": "Trabajas mucho porque quieres ganar más.",
-              "fr": "Tu travailles beaucoup parce que tu veux gagner plus. (plan futur : PORQUE + quieres + infinitif)"
-            }
-          ]
-        },
-        {
-          "id": "gramatica-porque-por-para-frases",
-          "title": "Completa con PORQUE, POR o PARA",
-          "kind": "phrase",
-          "updated": "2026-11-17",
-          "items": [
-            {
-              "es": "No fui a la fiesta porque estaba enfermo.",
-              "fr": "Je ne suis pas allé à la fête parce que j'étais malade.",
-              "blankWord": "porque",
-              "blankOptions": ["porque", "por", "para"]
-            },
-            {
-              "es": "Este libro es para ti.",
-              "fr": "Ce livre est pour toi.",
-              "blankWord": "para",
-              "blankOptions": ["porque", "por", "para"]
-            },
-            {
-              "es": "Gracias por tu ayuda.",
-              "fr": "Merci pour ton aide.",
-              "blankWord": "por",
-              "blankOptions": ["porque", "por", "para"]
-            },
-            {
-              "es": "Viajamos por avión.",
-              "fr": "Nous voyageons en avion.",
-              "blankWord": "por",
-              "blankOptions": ["porque", "por", "para"]
-            },
-            {
-              "es": "Estudio español porque quiero trabajar en España.",
-              "fr": "J'étudie l'espagnol parce que je veux travailler en Espagne.",
-              "blankWord": "porque",
-              "blankOptions": ["porque", "por", "para"]
-            },
-            {
-              "es": "Necesito el informe para el viernes.",
-              "fr": "J'ai besoin du rapport pour vendredi.",
-              "blankWord": "para",
-              "blankOptions": ["porque", "por", "para"]
-            },
-            {
-              "es": "Caminamos por el centro de la ciudad.",
-              "fr": "Nous marchons à travers le centre-ville.",
-              "blankWord": "por",
-              "blankOptions": ["porque", "por", "para"]
-            },
-            {
-              "es": "Compré flores para mi madre.",
-              "fr": "J'ai acheté des fleurs pour ma mère.",
-              "blankWord": "para",
-              "blankOptions": ["porque", "por", "para"]
-            }
-          ]
-        },
-        {
-          "id": "gramatica-se-su-estructura",
-          "title": "SE y SU/SUS: estructura",
-          "kind": "vocab",
-          "updated": "2026-11-22",
-          "notes": [
-            "SE es el pronombre reflexivo de verbos como LLAMARSE: se usa con él/ella/usted (se llama) y con ellos/ellas/ustedes (se llaman).",
-            "SU/SUS es un adjetivo posesivo que va delante de un sustantivo y significa de él, de ella, de usted, de ellos, de ellas o de ustedes. Solo cambia según el sustantivo (singular su, plural sus), nunca según el género o el número del poseedor."
-          ],
-          "notesFr": [
-            "«SE» est le pronom réfléchi des verbes comme «LLAMARSE» : on l'utilise avec il/elle/vous de politesse («se llama») et avec ils/elles/vous de politesse au pluriel («se llaman»).",
-            "«SU»/«SUS» est un adjectif possessif placé devant un nom. Il signifie son, sa ou leur selon le contexte. Il ne varie que selon le nom possédé (singulier «su», pluriel «sus»), jamais selon le genre ou le nombre du possesseur, contrairement au français son/sa/leur."
-          ],
-          "items": [
-            {
-              "es": "Ella se llama María.",
-              "fr": "Elle s'appelle María. (SE : pronom réfléchi de llamarse)"
-            },
-            {
-              "es": "Su apellido es García.",
-              "fr": "Son nom de famille est García. (SU : adjectif possessif devant un nom)"
-            },
-            {
-              "es": "Él se llama Pedro.",
-              "fr": "Il s'appelle Pedro. (SE : pronom réfléchi de llamarse)"
-            },
-            {
-              "es": "Su nombre es Pedro.",
-              "fr": "Son prénom est Pedro. (SU : adjectif possessif devant un nom)"
-            },
-            {
-              "es": "¿Cómo se llama tu amigo?",
-              "fr": "Comment s'appelle ton ami ? (SE : pronom réfléchi de llamarse)"
-            },
-            {
-              "es": "Su amigo se llama Luis.",
-              "fr": "Son ami s'appelle Luis. (SU devant le nom, SE avec le verbe)"
-            },
-            {
-              "es": "Los niños se llaman Ana y Luis.",
-              "fr": "Les enfants s'appellent Ana et Luis. (SE : pronom réfléchi, pluriel)"
-            },
-            {
-              "es": "Sus nombres son Ana y Luis.",
-              "fr": "Leurs prénoms sont Ana et Luis. (SUS : pluriel du nom, pas du possesseur)"
-            },
-            {
-              "es": "Usted se llama señor López, ¿verdad?",
-              "fr": "Vous vous appelez monsieur López, n'est-ce pas ? (SE : pronom réfléchi avec usted)"
-            },
-            {
-              "es": "Su correo electrónico es importante.",
-              "fr": "Son adresse e-mail est importante. (SU : adjectif possessif devant un nom)"
-            }
-          ]
-        },
-        {
-          "id": "gramatica-se-su-frases",
-          "title": "Completa con SE o SU/SUS",
-          "kind": "phrase",
-          "updated": "2026-11-22",
-          "items": [
-            {
-              "es": "Mi amigo se llama Pedro.",
-              "fr": "Mon ami s'appelle Pedro.",
-              "blankWord": "se",
-              "blankOptions": ["se", "su", "sus"]
-            },
-            {
-              "es": "El perro de mi vecino se llama Rex.",
-              "fr": "Le chien de mon voisin s'appelle Rex.",
-              "blankWord": "se",
-              "blankOptions": ["se", "su", "sus"]
-            },
-            {
-              "es": "Me gusta su apellido.",
-              "fr": "J'aime son nom de famille.",
-              "blankWord": "su",
-              "blankOptions": ["se", "su", "sus"]
-            },
-            {
-              "es": "No conozco su apellido.",
-              "fr": "Je ne connais pas son nom de famille.",
-              "blankWord": "su",
-              "blankOptions": ["se", "su", "sus"]
-            },
-            {
-              "es": "Me gustan sus zapatos.",
-              "fr": "J'aime ses chaussures.",
-              "blankWord": "sus",
-              "blankOptions": ["se", "su", "sus"]
-            },
-            {
-              "es": "No sé cómo se llaman los hijos de Elena.",
-              "fr": "Je ne sais pas comment s'appellent les enfants d'Elena.",
-              "blankWord": "se",
-              "blankOptions": ["se", "su", "sus"]
-            },
-            {
-              "es": "Tengo dos amigas y siempre recuerdo sus nombres.",
-              "fr": "J'ai deux amies et je me souviens toujours de leurs prénoms.",
-              "blankWord": "sus",
-              "blankOptions": ["se", "su", "sus"]
-            },
-            {
-              "es": "Nunca olvido su número de teléfono.",
-              "fr": "Je n'oublie jamais son numéro de téléphone.",
-              "blankWord": "su",
-              "blankOptions": ["se", "su", "sus"]
-            }
-          ]
-        },
-        {
-          "id": "gramatica-interrogativos",
-          "title": "Los interrogativos",
-          "kind": "vocab",
-          "updated": "2026-11-22",
-          "notes": [
-            "Los interrogativos siempre llevan tilde y se usan entre ¿ y ?.",
-            "CUÁL/CUÁLES y CUÁNTO/CUÁNTA/CUÁNTOS/CUÁNTAS cambian según el sustantivo al que se refieren.",
-            "QUIÉN se usa cuando se espera una sola persona en la respuesta; QUIÉNES, cuando se esperan varias personas."
-          ],
-          "notesFr": [
-            "Les mots interrogatifs portent toujours un accent écrit et s'utilisent entre ¿ et ?.",
-            "«CUÁL»/«CUÁLES» et «CUÁNTO»/«CUÁNTA»/«CUÁNTOS»/«CUÁNTAS» changent selon le nom auquel ils se réfèrent.",
-            "«QUIÉN» s'utilise quand on attend une seule personne dans la réponse ; «QUIÉNES», quand on en attend plusieurs."
-          ],
-          "items": [
-            {
-              "es": "¿quién?",
-              "fr": "qui ?"
-            },
-            {
-              "es": "¿quiénes?",
-              "fr": "qui ? (plusieurs personnes)"
-            },
-            {
-              "es": "¿dónde?",
-              "fr": "où ?"
-            },
-            {
-              "es": "¿de dónde?",
-              "fr": "d'où ?"
-            },
-            {
-              "es": "¿por qué?",
-              "fr": "pourquoi ?"
-            },
-            {
-              "es": "¿qué?",
-              "fr": "quoi ? / quel(le) ?"
-            },
-            {
-              "es": "¿cómo?",
-              "fr": "comment ?"
-            },
-            {
-              "es": "¿cuál?",
-              "fr": "lequel ? / quel(le) ? (singulier)"
-            },
-            {
-              "es": "¿cuáles?",
-              "fr": "lesquels ? / quel(le)s ? (pluriel)"
-            },
-            {
-              "es": "¿cuándo?",
-              "fr": "quand ?"
-            },
-            {
-              "es": "¿cuánto?",
-              "fr": "combien ? (masculin singulier)"
-            },
-            {
-              "es": "¿cuántos?",
-              "fr": "combien ? (masculin pluriel)"
-            },
-            {
-              "es": "¿cuánta?",
-              "fr": "combien ? (féminin singulier)"
-            },
-            {
-              "es": "¿cuántas?",
-              "fr": "combien ? (féminin pluriel)"
-            }
-          ]
-        },
-        {
-          "id": "gramatica-interrogativos-frases",
-          "title": "Completa con el interrogativo",
-          "kind": "phrase",
-          "updated": "2026-11-22",
-          "items": [
-            {
-              "es": "¿Quién es tu profesor?",
-              "fr": "Qui est ton professeur ?",
-              "blankWord": "Quién",
-              "blankOptions": ["Quién", "Quiénes", "Qué", "Cómo"]
-            },
-            {
-              "es": "¿Quiénes son esos chicos?",
-              "fr": "Qui sont ces garçons ?",
-              "blankWord": "Quiénes",
-              "blankOptions": ["Quién", "Quiénes", "Cuáles", "Qué"]
-            },
-            {
-              "es": "¿Dónde vives?",
-              "fr": "Où habites-tu ?",
-              "blankWord": "Dónde",
-              "blankOptions": ["Dónde", "Cuándo", "Cómo", "Qué"]
-            },
-            {
-              "es": "¿De dónde es tu familia?",
-              "fr": "D'où vient ta famille ?",
-              "blankWord": "dónde",
-              "blankOptions": ["dónde", "cuándo", "cómo", "qué"]
-            },
-            {
-              "es": "¿Por qué estudias español?",
-              "fr": "Pourquoi étudies-tu l'espagnol ?",
-              "blankWord": "Por qué",
-              "blankOptions": ["Por qué", "Qué", "Cómo", "Cuándo"]
-            },
-            {
-              "es": "¿Qué quieres comer?",
-              "fr": "Qu'est-ce que tu veux manger ?",
-              "blankWord": "Qué",
-              "blankOptions": ["Qué", "Cuál", "Cómo", "Cuándo"]
-            },
-            {
-              "es": "¿Cómo llegamos a la estación?",
-              "fr": "Comment arrive-t-on à la gare ?",
-              "blankWord": "Cómo",
-              "blankOptions": ["Cómo", "Cuándo", "Dónde", "Qué"]
-            },
-            {
-              "es": "¿Cuál es tu color favorito?",
-              "fr": "Quelle est ta couleur préférée ?",
-              "blankWord": "Cuál",
-              "blankOptions": ["Cuál", "Cuáles", "Qué", "Cómo"]
-            },
-            {
-              "es": "¿Cuáles son tus películas favoritas?",
-              "fr": "Quels sont tes films préférés ?",
-              "blankWord": "Cuáles",
-              "blankOptions": ["Cuáles", "Cuál", "Qué", "Quiénes"]
-            },
-            {
-              "es": "¿Cuándo empiezan las clases?",
-              "fr": "Quand commencent les cours ?",
-              "blankWord": "Cuándo",
-              "blankOptions": ["Cuándo", "Dónde", "Cómo", "Qué"]
-            },
-            {
-              "es": "¿Cuánto cuesta este libro?",
-              "fr": "Combien coûte ce livre ?",
-              "blankWord": "Cuánto",
-              "blankOptions": ["Cuánto", "Cuántos", "Cuánta", "Cuántas"]
-            },
-            {
-              "es": "¿Cuántos hermanos tienes?",
-              "fr": "Combien de frères et sœurs as-tu ?",
-              "blankWord": "Cuántos",
-              "blankOptions": ["Cuántos", "Cuánto", "Cuánta", "Cuántas"]
-            },
-            {
-              "es": "¿Cuánta agua necesitas?",
-              "fr": "De combien d'eau as-tu besoin ?",
-              "blankWord": "Cuánta",
-              "blankOptions": ["Cuánta", "Cuánto", "Cuántos", "Cuántas"]
-            },
-            {
-              "es": "¿Cuántas personas hay en tu familia?",
-              "fr": "Combien de personnes y a-t-il dans ta famille ?",
-              "blankWord": "Cuántas",
-              "blankOptions": ["Cuántas", "Cuántos", "Cuánto", "Cuánta"]
-            },
-            {
-              "es": "¿Cuál de estos platos me recomiendas?",
-              "fr": "Lequel de ces plats me recommandes-tu ?",
-              "blankWord": "Cuál",
-              "blankOptions": ["Cuál", "Cuáles", "Qué", "Cómo"]
-            },
-            {
-              "es": "¿Qué hay aquí adentro?",
-              "fr": "Qu'est-ce qu'il y a là-dedans ?",
-              "blankWord": "Qué",
-              "blankOptions": ["Qué", "Cuál", "Dónde", "Cómo"]
-            },
-            {
-              "es": "¿Cuántas personas vendrán?",
-              "fr": "Combien de personnes viendront ?",
-              "blankWord": "Cuántas",
-              "blankOptions": ["Cuántas", "Cuántos", "Cuánto", "Cuánta"]
-            }
-          ]
-        },
-        {
-          "id": "gramatica-porque-por-que",
-          "title": "¿POR QUÉ? / PORQUE",
-          "kind": "vocab",
-          "updated": "2026-11-22",
-          "notes": [
-            "¿POR QUÉ? (2 palabras, con tilde en qué) se usa para preguntar: ¿Por qué no vienes?",
-            "PORQUE (1 palabra, sin tilde) se usa para responder, dando la razón: No vengo porque estoy enfermo."
-          ],
-          "notesFr": [
-            "«¿POR QUÉ?» (2 mots, avec accent sur qué) sert à poser une question : «¿Por qué no vienes?» = Pourquoi ne viens-tu pas ?",
-            "«PORQUE» (1 mot, sans accent) sert à répondre, en donnant la raison : «No vengo porque estoy enfermo». = Je ne viens pas parce que je suis malade."
-          ],
-          "items": [
-            {
-              "es": "¿Por qué estudias español?",
-              "fr": "Pourquoi étudies-tu l'espagnol ? (question)"
-            },
-            {
-              "es": "Estudio español porque me gusta.",
-              "fr": "J'étudie l'espagnol parce que ça me plaît. (réponse)"
-            },
-            {
-              "es": "¿Por qué no vienes a la fiesta?",
-              "fr": "Pourquoi ne viens-tu pas à la fête ? (question)"
-            },
-            {
-              "es": "No vengo porque estoy enfermo.",
-              "fr": "Je ne viens pas parce que je suis malade. (réponse)"
-            },
-            {
-              "es": "¿Por qué llegaste tarde?",
-              "fr": "Pourquoi es-tu arrivé en retard ? (question)"
-            },
-            {
-              "es": "Llegué tarde porque perdí el autobús.",
-              "fr": "Je suis arrivé en retard parce que j'ai manqué le bus. (réponse)"
-            }
-          ]
-        },
-        {
-          "id": "gramatica-porque-por-que-frases",
-          "title": "Completa con POR QUÉ o PORQUE",
-          "kind": "phrase",
-          "updated": "2026-11-22",
-          "items": [
-            {
-              "es": "¿Por qué estás triste?",
-              "fr": "Pourquoi es-tu triste ?",
-              "blankWord": "Por qué",
-              "blankOptions": ["Por qué", "Porque"]
-            },
-            {
-              "es": "Estoy triste porque perdí mi trabajo.",
-              "fr": "Je suis triste parce que j'ai perdu mon travail.",
-              "blankWord": "porque",
-              "blankOptions": ["Por qué", "porque"]
-            },
-            {
-              "es": "¿Por qué no me llamaste ayer?",
-              "fr": "Pourquoi ne m'as-tu pas appelé hier ?",
-              "blankWord": "Por qué",
-              "blankOptions": ["Por qué", "Porque"]
-            },
-            {
-              "es": "No te llamé porque no tenía tiempo.",
-              "fr": "Je ne t'ai pas appelé parce que je n'avais pas le temps.",
-              "blankWord": "porque",
-              "blankOptions": ["Por qué", "porque"]
-            },
-            {
-              "es": "¿Por qué estudias tanto?",
-              "fr": "Pourquoi étudies-tu autant ?",
-              "blankWord": "Por qué",
-              "blankOptions": ["Por qué", "Porque"]
-            },
-            {
-              "es": "Estudio tanto porque quiero aprobar.",
-              "fr": "J'étudie autant parce que je veux réussir.",
-              "blankWord": "porque",
-              "blankOptions": ["Por qué", "porque"]
-            }
-          ]
-        },
-        {
-          "id": "posicion-preposiciones",
-          "title": "Preposiciones de posición",
-          "kind": "vocab",
-          "items": [
-            {
-              "es": "sobre / encima de",
-              "fr": "sur / au-dessus de"
-            },
-            {
-              "es": "debajo de",
-              "fr": "sous / en dessous de"
-            },
-            {
-              "es": "a la izquierda de",
-              "fr": "à gauche de"
-            },
-            {
-              "es": "a la derecha de",
-              "fr": "à droite de"
-            },
-            {
-              "es": "delante de",
-              "fr": "devant"
-            },
-            {
-              "es": "detrás de",
-              "fr": "derrière"
-            },
-            {
-              "es": "dentro de / en",
-              "fr": "dans / à l'intérieur de"
-            },
-            {
-              "es": "fuera de",
-              "fr": "hors de / à l'extérieur de"
-            }
-          ],
-          "diagram": "<svg viewBox='0 0 430 610' xmlns='http://www.w3.org/2000/svg' role='img' aria-label='Diagrama de posiciones'><g transform='translate(10,10)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='100' cy='26' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>encima / sobre</text></g><g transform='translate(220,10)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='100' cy='114' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>debajo</text></g><g transform='translate(10,160)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='54' cy='70' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>a la izquierda</text></g><g transform='translate(220,160)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='146' cy='70' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>a la derecha</text></g><g transform='translate(10,310)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='88' cy='96' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>delante</text></g><g transform='translate(220,310)'><circle cx='112' cy='58' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>detrás</text></g><g transform='translate(10,460)'><rect x='78' y='48' width='44' height='44' rx='6' fill='none' stroke='var(--primary)' stroke-width='3'/><circle cx='100' cy='70' r='14' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>dentro / en</text></g><g transform='translate(220,460)'><rect x='78' y='48' width='44' height='44' rx='6' fill='var(--primary)'/><circle cx='165' cy='105' r='16' fill='#f2b134' stroke='#c98a12' stroke-width='2'/><text x='100' y='138' text-anchor='middle' font-size='15' fill='var(--text)'>fuera</text></g></svg>"
-        },
-        {
-          "id": "posicion-contrarios",
-          "title": "Forma la frase contraria",
-          "kind": "phrase",
-          "items": [
-            {
-              "es": "El libro está sobre la mesa.",
-              "fr": "Le livre est sur la table."
-            },
-            {
-              "es": "La bicicleta está fuera del garaje.",
-              "fr": "Le vélo est en dehors du garage."
-            },
-            {
-              "es": "La estatua está detrás del museo.",
-              "fr": "La statue est derrière le musée."
-            },
-            {
-              "es": "El diccionario está debajo del cuaderno.",
-              "fr": "Le dictionnaire est sous le cahier."
-            },
-            {
-              "es": "El hotel está a la derecha de la calle.",
-              "fr": "L'hôtel est à droite de la rue."
-            },
-            {
-              "es": "El documento está sobre el libro.",
-              "fr": "Le document est sur le livre."
-            },
-            {
-              "es": "La pelota está fuera del armario.",
-              "fr": "Le ballon est en dehors de l'armoire."
-            },
-            {
-              "es": "El dinero está a la izquierda de la foto.",
-              "fr": "L'argent est à gauche de la photo."
-            },
-            {
-              "es": "El gato está debajo de la silla.",
-              "fr": "Le chat est sous la chaise."
-            },
-            {
-              "es": "La ventana está a la derecha del salón.",
-              "fr": "La fenêtre est à droite du salon."
+              "es": "ellos / ellas / ustedes",
+              "fr": "comprueban"
             }
           ]
         }
