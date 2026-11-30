@@ -3470,6 +3470,150 @@
           ]
         },
         {
+          "id": "gramatica-se-su-estructura",
+          "title": "SE y SU/SUS: estructura",
+          "kind": "vocab",
+          "updated": "2026-11-22",
+          "notes": [
+            "SE es el pronombre reflexivo de verbos como LLAMARSE: se usa con él/ella/usted (se llama) y con ellos/ellas/ustedes (se llaman).",
+            "SU/SUS es un adjetivo posesivo que va delante de un sustantivo y significa de él, de ella, de usted, de ellos, de ellas o de ustedes. Solo cambia según el sustantivo (singular su, plural sus), nunca según el género o el número del poseedor."
+          ],
+          "notesFr": [
+            "«SE» est le pronom réfléchi des verbes comme «LLAMARSE» : on l'utilise avec il/elle/vous de politesse («se llama») et avec ils/elles/vous de politesse au pluriel («se llaman»).",
+            "«SU»/«SUS» est un adjectif possessif placé devant un nom. Il signifie son, sa ou leur selon le contexte. Il ne varie que selon le nom possédé (singulier «su», pluriel «sus»), jamais selon le genre ou le nombre du possesseur, contrairement au français son/sa/leur."
+          ],
+          "items": [
+            {
+              "es": "Ella se llama María.",
+              "fr": "Elle s'appelle María. (SE : pronom réfléchi de llamarse)"
+            },
+            {
+              "es": "Su apellido es García.",
+              "fr": "Son nom de famille est García. (SU : adjectif possessif devant un nom)"
+            },
+            {
+              "es": "Él se llama Pedro.",
+              "fr": "Il s'appelle Pedro. (SE : pronom réfléchi de llamarse)"
+            },
+            {
+              "es": "Su nombre es Pedro.",
+              "fr": "Son prénom est Pedro. (SU : adjectif possessif devant un nom)"
+            },
+            {
+              "es": "¿Cómo se llama tu amigo?",
+              "fr": "Comment s'appelle ton ami ? (SE : pronom réfléchi de llamarse)"
+            },
+            {
+              "es": "Su amigo se llama Luis.",
+              "fr": "Son ami s'appelle Luis. (SU devant le nom, SE avec le verbe)"
+            },
+            {
+              "es": "Los niños se llaman Ana y Luis.",
+              "fr": "Les enfants s'appellent Ana et Luis. (SE : pronom réfléchi, pluriel)"
+            },
+            {
+              "es": "Sus nombres son Ana y Luis.",
+              "fr": "Leurs prénoms sont Ana et Luis. (SUS : pluriel du nom, pas du possesseur)"
+            },
+            {
+              "es": "Usted se llama señor López, ¿verdad?",
+              "fr": "Vous vous appelez monsieur López, n'est-ce pas ? (SE : pronom réfléchi avec usted)"
+            },
+            {
+              "es": "Su correo electrónico es importante.",
+              "fr": "Son adresse e-mail est importante. (SU : adjectif possessif devant un nom)"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-se-su-frases",
+          "title": "Completa con SE o SU/SUS",
+          "kind": "phrase",
+          "updated": "2026-11-22",
+          "items": [
+            {
+              "es": "Mi amigo se llama Pedro.",
+              "fr": "Mon ami s'appelle Pedro.",
+              "blankWord": "se",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "El perro de mi vecino se llama Rex.",
+              "fr": "Le chien de mon voisin s'appelle Rex.",
+              "blankWord": "se",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "Me gusta su apellido.",
+              "fr": "J'aime son nom de famille.",
+              "blankWord": "su",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "No conozco su apellido.",
+              "fr": "Je ne connais pas son nom de famille.",
+              "blankWord": "su",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "Me gustan sus zapatos.",
+              "fr": "J'aime ses chaussures.",
+              "blankWord": "sus",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "No sé cómo se llaman los hijos de Elena.",
+              "fr": "Je ne sais pas comment s'appellent les enfants d'Elena.",
+              "blankWord": "se",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "Tengo dos amigas y siempre recuerdo sus nombres.",
+              "fr": "J'ai deux amies et je me souviens toujours de leurs prénoms.",
+              "blankWord": "sus",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            },
+            {
+              "es": "Nunca olvido su número de teléfono.",
+              "fr": "Je n'oublie jamais son numéro de téléphone.",
+              "blankWord": "su",
+              "blankOptions": [
+                "se",
+                "su",
+                "sus"
+              ]
+            }
+          ]
+        },
+        {
           "id": "gramatica-porque-por-para-estructura",
           "title": "PORQUE / POR / PARA: estructura",
           "kind": "vocab",
@@ -3614,145 +3758,103 @@
           ]
         },
         {
-          "id": "gramatica-se-su-estructura",
-          "title": "SE y SU/SUS: estructura",
+          "id": "gramatica-porque-por-que",
+          "title": "¿POR QUÉ? / PORQUE",
           "kind": "vocab",
           "updated": "2026-11-22",
           "notes": [
-            "SE es el pronombre reflexivo de verbos como LLAMARSE: se usa con él/ella/usted (se llama) y con ellos/ellas/ustedes (se llaman).",
-            "SU/SUS es un adjetivo posesivo que va delante de un sustantivo y significa de él, de ella, de usted, de ellos, de ellas o de ustedes. Solo cambia según el sustantivo (singular su, plural sus), nunca según el género o el número del poseedor."
+            "¿POR QUÉ? (2 palabras, con tilde en qué) se usa para preguntar: ¿Por qué no vienes?",
+            "PORQUE (1 palabra, sin tilde) se usa para responder, dando la razón: No vengo porque estoy enfermo."
           ],
           "notesFr": [
-            "«SE» est le pronom réfléchi des verbes comme «LLAMARSE» : on l'utilise avec il/elle/vous de politesse («se llama») et avec ils/elles/vous de politesse au pluriel («se llaman»).",
-            "«SU»/«SUS» est un adjectif possessif placé devant un nom. Il signifie son, sa ou leur selon le contexte. Il ne varie que selon le nom possédé (singulier «su», pluriel «sus»), jamais selon le genre ou le nombre du possesseur, contrairement au français son/sa/leur."
+            "«¿POR QUÉ?» (2 mots, avec accent sur qué) sert à poser une question : «¿Por qué no vienes?» = Pourquoi ne viens-tu pas ?",
+            "«PORQUE» (1 mot, sans accent) sert à répondre, en donnant la raison : «No vengo porque estoy enfermo». = Je ne viens pas parce que je suis malade."
           ],
           "items": [
             {
-              "es": "Ella se llama María.",
-              "fr": "Elle s'appelle María. (SE : pronom réfléchi de llamarse)"
+              "es": "¿Por qué estudias español?",
+              "fr": "Pourquoi étudies-tu l'espagnol ? (question)"
             },
             {
-              "es": "Su apellido es García.",
-              "fr": "Son nom de famille est García. (SU : adjectif possessif devant un nom)"
+              "es": "Estudio español porque me gusta.",
+              "fr": "J'étudie l'espagnol parce que ça me plaît. (réponse)"
             },
             {
-              "es": "Él se llama Pedro.",
-              "fr": "Il s'appelle Pedro. (SE : pronom réfléchi de llamarse)"
+              "es": "¿Por qué no vienes a la fiesta?",
+              "fr": "Pourquoi ne viens-tu pas à la fête ? (question)"
             },
             {
-              "es": "Su nombre es Pedro.",
-              "fr": "Son prénom est Pedro. (SU : adjectif possessif devant un nom)"
+              "es": "No vengo porque estoy enfermo.",
+              "fr": "Je ne viens pas parce que je suis malade. (réponse)"
             },
             {
-              "es": "¿Cómo se llama tu amigo?",
-              "fr": "Comment s'appelle ton ami ? (SE : pronom réfléchi de llamarse)"
+              "es": "¿Por qué llegaste tarde?",
+              "fr": "Pourquoi es-tu arrivé en retard ? (question)"
             },
             {
-              "es": "Su amigo se llama Luis.",
-              "fr": "Son ami s'appelle Luis. (SU devant le nom, SE avec le verbe)"
-            },
-            {
-              "es": "Los niños se llaman Ana y Luis.",
-              "fr": "Les enfants s'appellent Ana et Luis. (SE : pronom réfléchi, pluriel)"
-            },
-            {
-              "es": "Sus nombres son Ana y Luis.",
-              "fr": "Leurs prénoms sont Ana et Luis. (SUS : pluriel du nom, pas du possesseur)"
-            },
-            {
-              "es": "Usted se llama señor López, ¿verdad?",
-              "fr": "Vous vous appelez monsieur López, n'est-ce pas ? (SE : pronom réfléchi avec usted)"
-            },
-            {
-              "es": "Su correo electrónico es importante.",
-              "fr": "Son adresse e-mail est importante. (SU : adjectif possessif devant un nom)"
+              "es": "Llegué tarde porque perdí el autobús.",
+              "fr": "Je suis arrivé en retard parce que j'ai manqué le bus. (réponse)"
             }
           ]
         },
         {
-          "id": "gramatica-se-su-frases",
-          "title": "Completa con SE o SU/SUS",
+          "id": "gramatica-porque-por-que-frases",
+          "title": "Completa con POR QUÉ o PORQUE",
           "kind": "phrase",
           "updated": "2026-11-22",
           "items": [
             {
-              "es": "Mi amigo se llama Pedro.",
-              "fr": "Mon ami s'appelle Pedro.",
-              "blankWord": "se",
+              "es": "¿Por qué estás triste?",
+              "fr": "Pourquoi es-tu triste ?",
+              "blankWord": "Por qué",
               "blankOptions": [
-                "se",
-                "su",
-                "sus"
+                "Por qué",
+                "Porque"
               ]
             },
             {
-              "es": "El perro de mi vecino se llama Rex.",
-              "fr": "Le chien de mon voisin s'appelle Rex.",
-              "blankWord": "se",
+              "es": "Estoy triste porque perdí mi trabajo.",
+              "fr": "Je suis triste parce que j'ai perdu mon travail.",
+              "blankWord": "porque",
               "blankOptions": [
-                "se",
-                "su",
-                "sus"
+                "Por qué",
+                "porque"
               ]
             },
             {
-              "es": "Me gusta su apellido.",
-              "fr": "J'aime son nom de famille.",
-              "blankWord": "su",
+              "es": "¿Por qué no me llamaste ayer?",
+              "fr": "Pourquoi ne m'as-tu pas appelé hier ?",
+              "blankWord": "Por qué",
               "blankOptions": [
-                "se",
-                "su",
-                "sus"
+                "Por qué",
+                "Porque"
               ]
             },
             {
-              "es": "No conozco su apellido.",
-              "fr": "Je ne connais pas son nom de famille.",
-              "blankWord": "su",
+              "es": "No te llamé porque no tenía tiempo.",
+              "fr": "Je ne t'ai pas appelé parce que je n'avais pas le temps.",
+              "blankWord": "porque",
               "blankOptions": [
-                "se",
-                "su",
-                "sus"
+                "Por qué",
+                "porque"
               ]
             },
             {
-              "es": "Me gustan sus zapatos.",
-              "fr": "J'aime ses chaussures.",
-              "blankWord": "sus",
+              "es": "¿Por qué estudias tanto?",
+              "fr": "Pourquoi étudies-tu autant ?",
+              "blankWord": "Por qué",
               "blankOptions": [
-                "se",
-                "su",
-                "sus"
+                "Por qué",
+                "Porque"
               ]
             },
             {
-              "es": "No sé cómo se llaman los hijos de Elena.",
-              "fr": "Je ne sais pas comment s'appellent les enfants d'Elena.",
-              "blankWord": "se",
+              "es": "Estudio tanto porque quiero aprobar.",
+              "fr": "J'étudie autant parce que je veux réussir.",
+              "blankWord": "porque",
               "blankOptions": [
-                "se",
-                "su",
-                "sus"
-              ]
-            },
-            {
-              "es": "Tengo dos amigas y siempre recuerdo sus nombres.",
-              "fr": "J'ai deux amies et je me souviens toujours de leurs prénoms.",
-              "blankWord": "sus",
-              "blankOptions": [
-                "se",
-                "su",
-                "sus"
-              ]
-            },
-            {
-              "es": "Nunca olvido su número de teléfono.",
-              "fr": "Je n'oublie jamais son numéro de téléphone.",
-              "blankWord": "su",
-              "blankOptions": [
-                "se",
-                "su",
-                "sus"
+                "Por qué",
+                "porque"
               ]
             }
           ]
@@ -4022,108 +4124,6 @@
                 "Cuántos",
                 "Cuánto",
                 "Cuánta"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "gramatica-porque-por-que",
-          "title": "¿POR QUÉ? / PORQUE",
-          "kind": "vocab",
-          "updated": "2026-11-22",
-          "notes": [
-            "¿POR QUÉ? (2 palabras, con tilde en qué) se usa para preguntar: ¿Por qué no vienes?",
-            "PORQUE (1 palabra, sin tilde) se usa para responder, dando la razón: No vengo porque estoy enfermo."
-          ],
-          "notesFr": [
-            "«¿POR QUÉ?» (2 mots, avec accent sur qué) sert à poser une question : «¿Por qué no vienes?» = Pourquoi ne viens-tu pas ?",
-            "«PORQUE» (1 mot, sans accent) sert à répondre, en donnant la raison : «No vengo porque estoy enfermo». = Je ne viens pas parce que je suis malade."
-          ],
-          "items": [
-            {
-              "es": "¿Por qué estudias español?",
-              "fr": "Pourquoi étudies-tu l'espagnol ? (question)"
-            },
-            {
-              "es": "Estudio español porque me gusta.",
-              "fr": "J'étudie l'espagnol parce que ça me plaît. (réponse)"
-            },
-            {
-              "es": "¿Por qué no vienes a la fiesta?",
-              "fr": "Pourquoi ne viens-tu pas à la fête ? (question)"
-            },
-            {
-              "es": "No vengo porque estoy enfermo.",
-              "fr": "Je ne viens pas parce que je suis malade. (réponse)"
-            },
-            {
-              "es": "¿Por qué llegaste tarde?",
-              "fr": "Pourquoi es-tu arrivé en retard ? (question)"
-            },
-            {
-              "es": "Llegué tarde porque perdí el autobús.",
-              "fr": "Je suis arrivé en retard parce que j'ai manqué le bus. (réponse)"
-            }
-          ]
-        },
-        {
-          "id": "gramatica-porque-por-que-frases",
-          "title": "Completa con POR QUÉ o PORQUE",
-          "kind": "phrase",
-          "updated": "2026-11-22",
-          "items": [
-            {
-              "es": "¿Por qué estás triste?",
-              "fr": "Pourquoi es-tu triste ?",
-              "blankWord": "Por qué",
-              "blankOptions": [
-                "Por qué",
-                "Porque"
-              ]
-            },
-            {
-              "es": "Estoy triste porque perdí mi trabajo.",
-              "fr": "Je suis triste parce que j'ai perdu mon travail.",
-              "blankWord": "porque",
-              "blankOptions": [
-                "Por qué",
-                "porque"
-              ]
-            },
-            {
-              "es": "¿Por qué no me llamaste ayer?",
-              "fr": "Pourquoi ne m'as-tu pas appelé hier ?",
-              "blankWord": "Por qué",
-              "blankOptions": [
-                "Por qué",
-                "Porque"
-              ]
-            },
-            {
-              "es": "No te llamé porque no tenía tiempo.",
-              "fr": "Je ne t'ai pas appelé parce que je n'avais pas le temps.",
-              "blankWord": "porque",
-              "blankOptions": [
-                "Por qué",
-                "porque"
-              ]
-            },
-            {
-              "es": "¿Por qué estudias tanto?",
-              "fr": "Pourquoi étudies-tu autant ?",
-              "blankWord": "Por qué",
-              "blankOptions": [
-                "Por qué",
-                "Porque"
-              ]
-            },
-            {
-              "es": "Estudio tanto porque quiero aprobar.",
-              "fr": "J'étudie autant parce que je veux réussir.",
-              "blankWord": "porque",
-              "blankOptions": [
-                "Por qué",
-                "porque"
               ]
             }
           ]
