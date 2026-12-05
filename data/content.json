@@ -1035,10 +1035,6 @@
               "fr": "la fleur"
             },
             {
-              "es": "la ciudad",
-              "fr": "la ville"
-            },
-            {
               "es": "el documento",
               "fr": "le document"
             },
@@ -1071,20 +1067,12 @@
               "fr": "les chaussettes"
             },
             {
-              "es": "la playa",
-              "fr": "la plage"
-            },
-            {
               "es": "el taxi",
               "fr": "le taxi"
             },
             {
               "es": "el tren",
               "fr": "le train"
-            },
-            {
-              "es": "el país",
-              "fr": "le pays"
             },
             {
               "es": "la manzana",
@@ -2346,22 +2334,6 @@
               "fr": "le tennis"
             },
             {
-              "es": "en verano",
-              "fr": "en été"
-            },
-            {
-              "es": "en invierno",
-              "fr": "en hiver"
-            },
-            {
-              "es": "en otoño",
-              "fr": "en automne"
-            },
-            {
-              "es": "llueve",
-              "fr": "il pleut"
-            },
-            {
               "es": "la telenovela",
               "fr": "le feuilleton télévisé"
             },
@@ -2478,24 +2450,12 @@
               "fr": "le dîner"
             },
             {
-              "es": "la montaña",
-              "fr": "la montagne"
-            },
-            {
               "es": "la guitarra",
               "fr": "la guitare"
             },
             {
               "es": "el avión",
               "fr": "l'avion"
-            },
-            {
-              "es": "el viento",
-              "fr": "le vent"
-            },
-            {
-              "es": "el mar",
-              "fr": "la mer"
             },
             {
               "es": "¿Qué hora es?",
@@ -2508,10 +2468,6 @@
             {
               "es": "la moto",
               "fr": "la moto"
-            },
-            {
-              "es": "la lluvia",
-              "fr": "la pluie"
             },
             {
               "es": "la noche",
@@ -2700,10 +2656,10 @@
           ]
         },
         {
-          "id": "vocab-geografia-clima",
-          "title": "Geografía y clima",
+          "id": "vocab-geografia",
+          "title": "Geografía",
           "kind": "vocab",
-          "updated": "2026-11-30",
+          "updated": "2026-12-05",
           "items": [
             {
               "es": "más de",
@@ -2718,8 +2674,148 @@
               "fr": "dans le sud"
             },
             {
+              "es": "en el oeste",
+              "fr": "dans l'ouest"
+            },
+            {
               "es": "un lago",
               "fr": "un lac"
+            },
+            {
+              "es": "el mar",
+              "fr": "la mer"
+            },
+            {
+              "es": "la montaña",
+              "fr": "la montagne"
+            },
+            {
+              "es": "la playa",
+              "fr": "la plage"
+            },
+            {
+              "es": "la ciudad",
+              "fr": "la ville"
+            },
+            {
+              "es": "el país",
+              "fr": "le pays"
+            },
+            {
+              "es": "el centro del pueblo",
+              "fr": "le centre du village"
+            },
+            {
+              "es": "en el norte",
+              "fr": "dans le nord"
+            },
+            {
+              "es": "en el este",
+              "fr": "dans l'est"
+            },
+            {
+              "es": "el volcán",
+              "fr": "le volcan"
+            },
+            {
+              "es": "el desierto",
+              "fr": "le désert"
+            },
+            {
+              "es": "el río",
+              "fr": "le fleuve / la rivière"
+            },
+            {
+              "es": "la selva",
+              "fr": "la jungle"
+            },
+            {
+              "es": "la isla",
+              "fr": "l'île"
+            }
+          ]
+        },
+        {
+          "id": "vocab-el-tiempo",
+          "title": "El tiempo (la meteorología)",
+          "kind": "vocab",
+          "updated": "2026-12-05",
+          "items": [
+            {
+              "es": "llueve",
+              "fr": "il pleut"
+            },
+            {
+              "es": "la lluvia",
+              "fr": "la pluie"
+            },
+            {
+              "es": "el viento",
+              "fr": "le vent"
+            },
+            {
+              "es": "la nieve",
+              "fr": "la neige"
+            },
+            {
+              "es": "hace mucho calor",
+              "fr": "il fait très chaud"
+            },
+            {
+              "es": "muy húmedo",
+              "fr": "très humide"
+            },
+            {
+              "es": "hace frío",
+              "fr": "il fait froid"
+            },
+            {
+              "es": "hace sol",
+              "fr": "il fait du soleil"
+            },
+            {
+              "es": "hace viento",
+              "fr": "il fait du vent"
+            },
+            {
+              "es": "está nublado",
+              "fr": "c'est nuageux"
+            },
+            {
+              "es": "hay muchas nubes",
+              "fr": "il y a beaucoup de nuages"
+            },
+            {
+              "es": "en verano",
+              "fr": "en été"
+            },
+            {
+              "es": "en invierno",
+              "fr": "en hiver"
+            },
+            {
+              "es": "en otoño",
+              "fr": "en automne"
+            },
+            {
+              "es": "en primavera",
+              "fr": "au printemps"
+            },
+            {
+              "es": "está despejado",
+              "fr": "c'est dégagé"
+            },
+            {
+              "es": "está lloviendo",
+              "fr": "il est en train de pleuvoir"
+            },
+            {
+              "es": "hay niebla",
+              "fr": "il y a du brouillard"
+            },
+            {
+              "es": "va a llover",
+              "fr": "il va pleuvoir"
             },
             {
               "es": "el clima",
@@ -2728,10 +2824,6 @@
             {
               "es": "tropical",
               "fr": "tropical"
-            },
-            {
-              "es": "en el oeste",
-              "fr": "dans l'ouest"
             }
           ]
         },
@@ -2770,10 +2862,6 @@
               "fr": "tes réponses"
             },
             {
-              "es": "la nieve",
-              "fr": "la neige"
-            },
-            {
               "es": "la carne",
               "fr": "la viande"
             },
@@ -2784,6 +2872,50 @@
             {
               "es": "aquí todo es precioso",
               "fr": "ici, tout est magnifique"
+            },
+            {
+              "es": "una playa de arena negra",
+              "fr": "une plage de sable noir"
+            },
+            {
+              "es": "muy bonita",
+              "fr": "très jolie"
+            },
+            {
+              "es": "increíble",
+              "fr": "incroyable"
+            },
+            {
+              "es": "muy simpática",
+              "fr": "très sympathique"
+            },
+            {
+              "es": "todo el mundo",
+              "fr": "tout le monde"
+            },
+            {
+              "es": "mi plato favorito es",
+              "fr": "mon plat favori est"
+            },
+            {
+              "es": "pero no importa",
+              "fr": "mais ça n'a pas d'importance"
+            },
+            {
+              "es": "tengo muchas ganas",
+              "fr": "j'ai très envie"
+            },
+            {
+              "es": "muy conocido",
+              "fr": "très connu"
+            },
+            {
+              "es": "palacios",
+              "fr": "palais"
+            },
+            {
+              "es": "plazas",
+              "fr": "places / esplanades"
             }
           ]
         }
@@ -4503,6 +4635,140 @@
                 "copas",
                 "tapas",
                 "viaje"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gramatica-superlativos-estructura",
+          "title": "Los superlativos: es el/la más... de/del",
+          "kind": "vocab",
+          "updated": "2026-12-05",
+          "notes": [
+            "El superlativo relativo se forma así: artículo (el/la/los/las) + sustantivo + MÁS/MENOS + adjetivo + DE (+ complemento). Cuando el complemento empieza con el artículo masculino EL, DE + EL se contrae en DEL (el acuerdo es con el sustantivo que sigue a DE, no con el sujeto). Para decir que algo pertenece a un grupo, se usa UNO DE LOS / UNA DE LAS + sustantivo plural + MÁS/MENOS + adjetivo + DE/DEL. Algunos adjetivos tienen una forma superlativa irregular y no usan MÁS: bueno → el/la mejor, malo → el/la peor, grande → el/la mayor, pequeño → el/la menor."
+          ],
+          "notesFr": [
+            "Le superlatif relatif se forme ainsi : article (el/la/los/las) + nom + MÁS/MENOS + adjectif + DE (+ complément). Quand le complément commence par l'article masculin «EL», «DE + EL» se contracte en «DEL» — l'accord se fait avec le nom qui suit «DE», pas avec le sujet. Pour dire qu'une chose appartient à un groupe, on utilise «UNO DE LOS» / «UNA DE LAS» + nom pluriel + MÁS/MENOS + adjectif + DE/DEL. Certains adjectifs ont une forme superlative irrégulière et n'utilisent pas «MÁS» : bueno → el/la mejor, malo → el/la peor, grande → el/la mayor, pequeño → el/la menor."
+          ],
+          "items": [
+            {
+              "es": "Es la ciudad más grande de España.",
+              "fr": "C'est la ville la plus grande d'Espagne."
+            },
+            {
+              "es": "Es el edificio más alto del mundo.",
+              "fr": "C'est le bâtiment le plus haut du monde."
+            },
+            {
+              "es": "Es uno de los monumentos más visitados del país.",
+              "fr": "C'est un des monuments les plus visités du pays."
+            },
+            {
+              "es": "Son las playas más bonitas del país.",
+              "fr": "Ce sont les plus belles plages du pays."
+            },
+            {
+              "es": "Es una de las ciudades más visitadas del mundo.",
+              "fr": "C'est une des villes les plus visitées du monde."
+            },
+            {
+              "es": "Son los mayores problemas del mundo.",
+              "fr": "Ce sont les plus grands problèmes du monde."
+            },
+            {
+              "es": "Es el mejor restaurante de la ciudad.",
+              "fr": "C'est le meilleur restaurant de la ville."
+            },
+            {
+              "es": "Es la peor película del año.",
+              "fr": "C'est le pire film de l'année."
+            }
+          ]
+        },
+        {
+          "id": "gramatica-superlativos-frases",
+          "title": "Completa el superlativo",
+          "kind": "phrase",
+          "updated": "2026-12-05",
+          "items": [
+            {
+              "es": "Es el río más largo del mundo.",
+              "fr": "C'est le fleuve le plus long du monde.",
+              "blankWord": "del",
+              "blankOptions": [
+                "del",
+                "de",
+                "de la"
+              ]
+            },
+            {
+              "es": "Es la montaña más alta de Europa.",
+              "fr": "C'est la montagne la plus haute d'Europe.",
+              "blankWord": "de",
+              "blankOptions": [
+                "de",
+                "del",
+                "de los"
+              ]
+            },
+            {
+              "es": "Son las playas más visitadas del país.",
+              "fr": "Ce sont les plages les plus visitées du pays.",
+              "blankWord": "las",
+              "blankOptions": [
+                "las",
+                "los",
+                "uno"
+              ]
+            },
+            {
+              "es": "Es uno de los monumentos más famosos de España.",
+              "fr": "C'est un des monuments les plus célèbres d'Espagne.",
+              "blankWord": "de",
+              "blankOptions": [
+                "de",
+                "del",
+                "en"
+              ]
+            },
+            {
+              "es": "Esta tarta es la mejor de todas.",
+              "fr": "Ce gâteau est le meilleur de tous.",
+              "blankWord": "mejor",
+              "blankOptions": [
+                "mejor",
+                "más buena",
+                "buenísima"
+              ]
+            },
+            {
+              "es": "Esta es la peor solución del problema.",
+              "fr": "C'est la pire solution du problème.",
+              "blankWord": "peor",
+              "blankOptions": [
+                "peor",
+                "más mala",
+                "malísima"
+              ]
+            },
+            {
+              "es": "Mi abuelo es el mayor de la familia.",
+              "fr": "Mon grand-père est le plus âgé de la famille.",
+              "blankWord": "mayor",
+              "blankOptions": [
+                "mayor",
+                "más grande",
+                "grandísimo"
+              ]
+            },
+            {
+              "es": "Tiene el menor número de errores de la clase.",
+              "fr": "Il/Elle a le plus petit nombre d'erreurs de la classe.",
+              "blankWord": "menor",
+              "blankOptions": [
+                "menor",
+                "más pequeño",
+                "pequeñísimo"
               ]
             }
           ]
