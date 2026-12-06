@@ -2918,6 +2918,82 @@
               "fr": "places / esplanades"
             }
           ]
+        },
+        {
+          "id": "vocab-ropa",
+          "title": "La ropa",
+          "kind": "vocab",
+          "updated": "2026-12-06",
+          "items": [
+            {
+              "es": "unos pantalones grises",
+              "fr": "un pantalon gris"
+            },
+            {
+              "es": "un vestido muy bonito",
+              "fr": "une robe très jolie"
+            },
+            {
+              "es": "un gorro y unos guantes",
+              "fr": "un bonnet et des gants"
+            },
+            {
+              "es": "un traje negro",
+              "fr": "un costume noir"
+            },
+            {
+              "es": "una camisa y una corbata",
+              "fr": "une chemise et une cravate"
+            },
+            {
+              "es": "una camiseta",
+              "fr": "un tee-shirt"
+            },
+            {
+              "es": "una bufanda",
+              "fr": "une écharpe"
+            },
+            {
+              "es": "unas botas de agua",
+              "fr": "des bottes de pluie"
+            },
+            {
+              "es": "una gorra",
+              "fr": "une casquette"
+            },
+            {
+              "es": "un jersey",
+              "fr": "un pull"
+            },
+            {
+              "es": "las gafas de sol",
+              "fr": "les lunettes de soleil"
+            },
+            {
+              "es": "la chaqueta",
+              "fr": "la veste"
+            },
+            {
+              "es": "los vaqueros",
+              "fr": "le jean"
+            },
+            {
+              "es": "el bolso",
+              "fr": "le sac"
+            },
+            {
+              "es": "el calcetín",
+              "fr": "la chaussette"
+            },
+            {
+              "es": "el cinturón",
+              "fr": "la ceinture"
+            },
+            {
+              "es": "los calzoncillos",
+              "fr": "le caleçon"
+            }
+          ]
         }
       ]
     },
@@ -4772,6 +4848,50 @@
               ]
             }
           ]
+        },
+        {
+          "id": "gramatica-llevar-ponerse-llevarse",
+          "title": "LLEVAR / PONERSE / LLEVARSE: la ropa",
+          "kind": "vocab",
+          "updated": "2026-12-06",
+          "notes": [
+            "LLEVAR indica qué ropa tiene puesta una persona en un momento dado: Lleva una camisa roja.",
+            "PONERSE es la acción de vestirse con una prenda, el momento de enfilarla: Me pongo los zapatos.",
+            "LLEVARSE significa tomar algo consigo para llevarlo a otro lugar, sin que esté necesariamente puesto: Me llevo las gafas de sol a la playa.",
+            "En resumen: PONERSE es la acción de enfilarse una prenda; LLEVARSE es llevar algo consigo, puesto o no. Fuera de la ropa, LLEVARSE tiene otros usos: llevarse bien o mal con alguien, o llevarse un premio, por ejemplo."
+          ],
+          "notesFr": [
+            "«LLEVAR» indique quel vêtement une personne porte sur elle à un moment donné : «Lleva una camisa roja».",
+            "«PONERSE» désigne l'action de mettre un vêtement, le moment de l'enfiler : «Me pongo los zapatos».",
+            "«LLEVARSE» signifie emporter quelque chose avec soi, sans que ce soit forcément porté sur le corps : «Me llevo las gafas de sol a la playa».",
+            "En résumé : «PONERSE» correspond à enfiler un vêtement ; «LLEVARSE» correspond à emporter quelque chose avec soi, porté ou non. Hors du contexte des vêtements, «LLEVARSE» a d'autres usages : «llevarse bien» ou «llevarse mal con alguien» (bien ou mal s'entendre avec quelqu'un), ou «llevarse un premio» (gagner un prix)."
+          ],
+          "items": [
+            {
+              "es": "Lleva una camisa roja.",
+              "fr": "Il porte une chemise rouge. (LLEVAR : porter sur soi)"
+            },
+            {
+              "es": "¿Qué llevas hoy?",
+              "fr": "Qu'est-ce que tu portes aujourd'hui ? (LLEVAR : porter sur soi)"
+            },
+            {
+              "es": "Me pongo los zapatos.",
+              "fr": "Je mets mes chaussures. (PONERSE : l'action d'enfiler)"
+            },
+            {
+              "es": "Nos ponemos el abrigo antes de salir.",
+              "fr": "Nous mettons notre manteau avant de sortir. (PONERSE : l'action d'enfiler)"
+            },
+            {
+              "es": "Cuando voy a la playa, me llevo gafas de sol.",
+              "fr": "Quand je vais à la plage, j'emporte des lunettes de soleil. (LLEVARSE : emporter avec soi)"
+            },
+            {
+              "es": "Me llevo un paraguas por si llueve.",
+              "fr": "J'emporte un parapluie au cas où il pleuvrait. (LLEVARSE : emporter avec soi)"
+            }
+          ]
         }
       ]
     },
@@ -5604,7 +5724,7 @@
             "HACER es irregular en la primera persona (yo hago); el resto de personas sigue el patrón de los verbos en -ER. Se usa para acciones y actividades, y también para el clima (hace calor, hace frío)."
           ],
           "notesFr": [
-            "«HACER» est irrégulier à la première personne (yo hago) ; les autres personnes suivent le modèle des verbes en -ER. Il s'utilise pour des actions et activités, ainsi que pour le temps qu'il fait (hace calor, hace frío)."
+            "«HACER» est irrégulier à la première personne («yo hago») ; les autres personnes suivent le modèle des verbes en -ER. Il s'utilise pour des actions et activités, ainsi que pour le temps qu'il fait («hace calor, hace frío»)."
           ],
           "items": [
             {
@@ -5669,6 +5789,45 @@
             {
               "es": "ellos / ellas / ustedes",
               "fr": "comprueban"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-ponerse-conjugacion",
+          "title": "El verbo PONERSE: conjugación",
+          "kind": "vocab",
+          "lockDirection": "es-fr",
+          "updated": "2026-12-06",
+          "notes": [
+            "PONERSE es irregular en la primera persona (pongo); el resto de personas sigue el patrón de los verbos en -ER. Al ser un verbo reflexivo, el pronombre (me, te, se, nos, os, se) se coloca delante del verbo."
+          ],
+          "notesFr": [
+            "«PONERSE» est irrégulier à la première personne («pongo») ; les autres personnes suivent le modèle des verbes en -ER. Comme c'est un verbe réfléchi, le pronom (me, te, se, nos, os, se) se place devant le verbe."
+          ],
+          "items": [
+            {
+              "es": "yo",
+              "fr": "me pongo"
+            },
+            {
+              "es": "tú",
+              "fr": "te pones"
+            },
+            {
+              "es": "él / ella / usted",
+              "fr": "se pone"
+            },
+            {
+              "es": "nosotros / nosotras",
+              "fr": "nos ponemos"
+            },
+            {
+              "es": "vosotros / vosotras",
+              "fr": "os ponéis (*solo en España)"
+            },
+            {
+              "es": "ellos / ellas / ustedes",
+              "fr": "se ponen"
             }
           ]
         }
