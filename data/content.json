@@ -2168,6 +2168,140 @@
             {
               "es": "volver",
               "fr": "revenir / retourner"
+            },
+            {
+              "es": "suspender",
+              "fr": "échouer / rater (un examen)"
+            },
+            {
+              "es": "interrumpir",
+              "fr": "interrompre"
+            },
+            {
+              "es": "discutir",
+              "fr": "discuter / se disputer"
+            }
+          ]
+        },
+        {
+          "id": "vocgen-verbos-ar-habitos",
+          "title": "Verbos -AR: hábitos y acciones",
+          "updated": "2026-12-07",
+          "kind": "vocab",
+          "items": [
+            {
+              "es": "cantar",
+              "fr": "chanter"
+            },
+            {
+              "es": "coleccionar",
+              "fr": "collectionner"
+            },
+            {
+              "es": "desayunar",
+              "fr": "prendre le petit-déjeuner"
+            },
+            {
+              "es": "cocinar",
+              "fr": "cuisiner"
+            },
+            {
+              "es": "nadar",
+              "fr": "nager"
+            },
+            {
+              "es": "dibujar",
+              "fr": "dessiner"
+            },
+            {
+              "es": "sudar",
+              "fr": "transpirer / suer"
+            },
+            {
+              "es": "esconder",
+              "fr": "cacher"
+            },
+            {
+              "es": "barrer",
+              "fr": "balayer"
+            }
+          ]
+        },
+        {
+          "id": "vocgen-preguntas-habitos",
+          "title": "Preguntas sobre hábitos (verbos -AR)",
+          "updated": "2026-12-07",
+          "kind": "phrase",
+          "items": [
+            {
+              "es": "¿Cantas bajo la ducha?",
+              "fr": "Tu chantes sous la douche ?"
+            },
+            {
+              "es": "¿Coleccionas algo?",
+              "fr": "Tu collectionnes quelque chose ?"
+            },
+            {
+              "es": "¿Desayunas por la mañana?",
+              "fr": "Tu prends ton petit-déjeuner le matin ?"
+            },
+            {
+              "es": "¿Cocinas a menudo?",
+              "fr": "Tu cuisines souvent ?"
+            },
+            {
+              "es": "¿Nadas con frecuencia?",
+              "fr": "Tu nages fréquemment ?"
+            },
+            {
+              "es": "¿Dibujas en tus ratos libres?",
+              "fr": "Tu dessines pendant ton temps libre ?"
+            },
+            {
+              "es": "¿Caminas despacio o deprisa?",
+              "fr": "Tu marches lentement ou vite ?"
+            },
+            {
+              "es": "¿Barres el suelo?",
+              "fr": "Tu balaies le sol ?"
+            }
+          ]
+        },
+        {
+          "id": "vocgen-preguntas-habitos-2",
+          "title": "Preguntas sobre hábitos (verbos -ER/-IR)",
+          "updated": "2026-12-07",
+          "kind": "phrase",
+          "notes": [
+            "«Partir» tiene dos sentidos: salir/irse, o cortar/dividir algo (partir las nueces)."
+          ],
+          "notesFr": [
+            "«Partir» a deux sens : partir/s'en aller, ou couper/diviser quelque chose (partir las nueces = casser les noix)."
+          ],
+          "items": [
+            {
+              "es": "¿Suspendes un examen?",
+              "fr": "Tu rates un examen ?"
+            },
+            {
+              "es": "¿Recibes regalos en tu cumpleaños?",
+              "fr": "Tu reçois des cadeaux pour ton anniversaire ?"
+            },
+            {
+              "es": "¿Subes escaleras a diario?",
+              "fr": "Tu montes des escaliers tous les jours ?"
+            },
+            {
+              "es": "¿Interrumpes al profe?",
+              "fr": "Tu interromps le prof ?"
+            },
+            {
+              "es": "¿Discutes con tu amigo?",
+              "fr": "Tu te disputes avec ton ami ?"
+            },
+            {
+              "es": "¿Cómo partes las nueces?",
+              "fr": "Comment casses-tu les noix ?"
             }
           ]
         },
@@ -2256,6 +2390,18 @@
             {
               "es": "Tengo que estudiar.",
               "fr": "Je dois étudier."
+            },
+            {
+              "es": "los secretos",
+              "fr": "les secrets"
+            },
+            {
+              "es": "un error",
+              "fr": "une erreur"
+            },
+            {
+              "es": "a través de la tele",
+              "fr": "à travers la télé"
             }
           ]
         },
