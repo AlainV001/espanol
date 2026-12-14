@@ -2436,10 +2436,6 @@
               "fr": "un pain"
             },
             {
-              "es": "la panadería",
-              "fr": "la boulangerie"
-            },
-            {
               "es": "un zumo de melocotón",
               "fr": "un jus de pêche"
             },
@@ -2456,16 +2452,8 @@
               "fr": "légumes et fruits"
             },
             {
-              "es": "la carnicería",
-              "fr": "la boucherie"
-            },
-            {
               "es": "el carnicero",
               "fr": "le boucher"
-            },
-            {
-              "es": "el mercado",
-              "fr": "le marché"
             },
             {
               "es": "el fútbol",
@@ -2640,10 +2628,6 @@
               "fr": "la châtaigne"
             },
             {
-              "es": "un banco",
-              "fr": "une banque"
-            },
-            {
               "es": "estoy soltero",
               "fr": "je suis célibataire"
             },
@@ -2676,20 +2660,12 @@
               "fr": "enseigner"
             },
             {
-              "es": "enero",
-              "fr": "janvier"
-            },
-            {
               "es": "una de la tarde",
               "fr": "une heure de l'après-midi"
             },
             {
               "es": "son las tres y media de la tarde",
               "fr": "il est trois heures et demie de l'après-midi"
-            },
-            {
-              "es": "la tienda",
-              "fr": "le magasin"
             },
             {
               "es": "¿qué es eso?",
@@ -2738,10 +2714,66 @@
           ]
         },
         {
-          "id": "vocab-dias-semana",
-          "title": "Los días de la semana",
+          "id": "vocab-calendario-meses",
+          "title": "Calendario: los meses del año",
           "kind": "vocab",
-          "updated": "2026-11-30",
+          "updated": "2026-12-14",
+          "items": [
+            {
+              "es": "enero",
+              "fr": "janvier"
+            },
+            {
+              "es": "febrero",
+              "fr": "février"
+            },
+            {
+              "es": "marzo",
+              "fr": "mars"
+            },
+            {
+              "es": "abril",
+              "fr": "avril"
+            },
+            {
+              "es": "mayo",
+              "fr": "mai"
+            },
+            {
+              "es": "junio",
+              "fr": "juin"
+            },
+            {
+              "es": "julio",
+              "fr": "juillet"
+            },
+            {
+              "es": "agosto",
+              "fr": "août"
+            },
+            {
+              "es": "septiembre",
+              "fr": "septembre"
+            },
+            {
+              "es": "octubre",
+              "fr": "octobre"
+            },
+            {
+              "es": "noviembre",
+              "fr": "novembre"
+            },
+            {
+              "es": "diciembre",
+              "fr": "décembre"
+            }
+          ]
+        },
+        {
+          "id": "vocab-dias-semana",
+          "title": "Calendario: los días de la semana",
+          "kind": "vocab",
+          "updated": "2026-12-14",
           "items": [
             {
               "es": "lunes",
@@ -2774,6 +2806,42 @@
           ]
         },
         {
+          "id": "vocab-calendario-fecha",
+          "title": "Calendario: la fecha y expresiones de tiempo",
+          "kind": "vocab",
+          "updated": "2026-12-14",
+          "items": [
+            {
+              "es": "la fecha",
+              "fr": "la date"
+            },
+            {
+              "es": "es el 5 de diciembre de 2026",
+              "fr": "c'est le 5 décembre 2026"
+            },
+            {
+              "es": "hoy es jueves",
+              "fr": "aujourd'hui, c'est jeudi"
+            },
+            {
+              "es": "mañana es miércoles",
+              "fr": "demain, c'est mercredi"
+            },
+            {
+              "es": "ayer fue lunes",
+              "fr": "hier, c'était lundi"
+            },
+            {
+              "es": "el próximo mes",
+              "fr": "le mois prochain"
+            },
+            {
+              "es": "la semana pasada",
+              "fr": "la semaine dernière"
+            }
+          ]
+        },
+        {
           "id": "vocab-expresiones-variadas",
           "title": "Expresiones variadas",
           "kind": "vocab",
@@ -2798,6 +2866,122 @@
             {
               "es": "verdadero o falso",
               "fr": "vrai ou faux"
+            }
+          ]
+        },
+        {
+          "id": "vocab-tiendas",
+          "title": "Tiendas y lugares de la ciudad",
+          "kind": "vocab",
+          "updated": "2026-12-14",
+          "items": [
+            {
+              "es": "la tienda",
+              "fr": "le magasin"
+            },
+            {
+              "es": "el supermercado",
+              "fr": "le supermarché"
+            },
+            {
+              "es": "el mercado",
+              "fr": "le marché"
+            },
+            {
+              "es": "la panadería",
+              "fr": "la boulangerie"
+            },
+            {
+              "es": "la carnicería",
+              "fr": "la boucherie"
+            },
+            {
+              "es": "un banco",
+              "fr": "une banque"
+            },
+            {
+              "es": "la gasolinera",
+              "fr": "la station-service"
+            },
+            {
+              "es": "la heladería",
+              "fr": "le marchand de glaces"
+            },
+            {
+              "es": "la droguería",
+              "fr": "la droguerie"
+            },
+            {
+              "es": "la lavandería",
+              "fr": "la laverie"
+            },
+            {
+              "es": "la frutería",
+              "fr": "le magasin de fruits et légumes"
+            },
+            {
+              "es": "la pescadería",
+              "fr": "la poissonnerie"
+            },
+            {
+              "es": "la librería",
+              "fr": "la librairie"
+            },
+            {
+              "es": "la zapatería",
+              "fr": "le magasin de chaussures"
+            },
+            {
+              "es": "la joyería",
+              "fr": "la bijouterie"
+            },
+            {
+              "es": "la floristería",
+              "fr": "le fleuriste (boutique)"
+            },
+            {
+              "es": "la pastelería",
+              "fr": "la pâtisserie"
+            },
+            {
+              "es": "la perfumería",
+              "fr": "la parfumerie"
+            },
+            {
+              "es": "la relojería",
+              "fr": "l'horlogerie"
+            },
+            {
+              "es": "el quiosco",
+              "fr": "le kiosque"
+            },
+            {
+              "es": "la papelería",
+              "fr": "la papeterie"
+            },
+            {
+              "es": "el centro comercial",
+              "fr": "le centre commercial"
+            },
+            {
+              "es": "la farmacia",
+              "fr": "la pharmacie"
+            },
+            {
+              "es": "la peluquería",
+              "fr": "le salon de coiffure"
+            },
+            {
+              "es": "la ferretería",
+              "fr": "la quincaillerie"
+            },
+            {
+              "es": "la pizzería",
+              "fr": "la pizzeria"
+            },
+            {
+              "es": "la óptica",
+              "fr": "l'opticien (boutique)"
             }
           ]
         },
@@ -2882,14 +3066,86 @@
           ]
         },
         {
-          "id": "vocab-el-tiempo",
-          "title": "El tiempo (la meteorología)",
+          "id": "vocab-el-tiempo-estar",
+          "title": "El tiempo: con ESTAR",
           "kind": "vocab",
-          "updated": "2026-12-05",
+          "updated": "2026-12-14",
+          "items": [
+            {
+              "es": "está nublado",
+              "fr": "c'est nuageux"
+            },
+            {
+              "es": "está despejado",
+              "fr": "c'est dégagé"
+            },
+            {
+              "es": "está lloviendo",
+              "fr": "il est en train de pleuvoir"
+            },
+            {
+              "es": "está nevando",
+              "fr": "il est en train de neiger"
+            }
+          ]
+        },
+        {
+          "id": "vocab-el-tiempo-hacer",
+          "title": "El tiempo: con HACER",
+          "kind": "vocab",
+          "updated": "2026-12-14",
+          "items": [
+            {
+              "es": "hace mucho calor",
+              "fr": "il fait très chaud"
+            },
+            {
+              "es": "hace frío",
+              "fr": "il fait froid"
+            },
+            {
+              "es": "hace sol",
+              "fr": "il fait du soleil"
+            },
+            {
+              "es": "hace viento",
+              "fr": "il fait du vent"
+            }
+          ]
+        },
+        {
+          "id": "vocab-el-tiempo-hay",
+          "title": "El tiempo: con HAY",
+          "kind": "vocab",
+          "updated": "2026-12-14",
+          "items": [
+            {
+              "es": "hay muchas nubes",
+              "fr": "il y a beaucoup de nuages"
+            },
+            {
+              "es": "hay niebla",
+              "fr": "il y a du brouillard"
+            },
+            {
+              "es": "hay tormenta",
+              "fr": "il y a de l'orage"
+            }
+          ]
+        },
+        {
+          "id": "vocab-el-tiempo",
+          "title": "El tiempo (vocabulario general)",
+          "kind": "vocab",
+          "updated": "2026-12-14",
           "items": [
             {
               "es": "llueve",
               "fr": "il pleut"
+            },
+            {
+              "es": "va a llover",
+              "fr": "il va pleuvoir"
             },
             {
               "es": "la lluvia",
@@ -2904,32 +3160,16 @@
               "fr": "la neige"
             },
             {
-              "es": "hace mucho calor",
-              "fr": "il fait très chaud"
-            },
-            {
               "es": "muy húmedo",
               "fr": "très humide"
             },
             {
-              "es": "hace frío",
-              "fr": "il fait froid"
+              "es": "el clima",
+              "fr": "le climat"
             },
             {
-              "es": "hace sol",
-              "fr": "il fait du soleil"
-            },
-            {
-              "es": "hace viento",
-              "fr": "il fait du vent"
-            },
-            {
-              "es": "está nublado",
-              "fr": "c'est nuageux"
-            },
-            {
-              "es": "hay muchas nubes",
-              "fr": "il y a beaucoup de nuages"
+              "es": "tropical",
+              "fr": "tropical"
             },
             {
               "es": "en verano",
@@ -2946,30 +3186,6 @@
             {
               "es": "en primavera",
               "fr": "au printemps"
-            },
-            {
-              "es": "está despejado",
-              "fr": "c'est dégagé"
-            },
-            {
-              "es": "está lloviendo",
-              "fr": "il est en train de pleuvoir"
-            },
-            {
-              "es": "hay niebla",
-              "fr": "il y a du brouillard"
-            },
-            {
-              "es": "va a llover",
-              "fr": "il va pleuvoir"
-            },
-            {
-              "es": "el clima",
-              "fr": "le climat"
-            },
-            {
-              "es": "tropical",
-              "fr": "tropical"
             }
           ]
         },
