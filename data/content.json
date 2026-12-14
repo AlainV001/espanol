@@ -6116,80 +6116,41 @@
           ]
         },
         {
-          "id": "gramatica-comprobar-conjugacion",
-          "title": "El verbo COMPROBAR: conjugación",
+          "id": "gramatica-ir-conjugacion",
+          "title": "El verbo IR: conjugación",
           "kind": "vocab",
           "lockDirection": "es-fr",
-          "updated": "2026-11-30",
+          "updated": "2026-12-14",
           "notes": [
-            "COMPROBAR (vérifier/contrôler) es un verbo con diptongación o→ue: la o se convierte en ue en todas las personas excepto nosotros y vosotros."
+            "IR es muy irregular: no sigue ningún patrón de los verbos en -AR, -ER o -IR. Se usa para expresar movimiento (ir a un lugar) y también para el futuro próximo (ir a + infinitivo)."
           ],
           "notesFr": [
-            "«COMPROBAR» (vérifier/contrôler) est un verbe à diphtongue o→ue : le o devient ue à toutes les personnes sauf nosotros et vosotros."
+            "«IR» est très irrégulier : il ne suit aucun modèle des verbes en -AR, -ER ou -IR. Il s'utilise pour exprimer un mouvement (aller quelque part) et aussi pour le futur proche («ir a» + infinitif)."
           ],
           "items": [
             {
               "es": "yo",
-              "fr": "compruebo"
+              "fr": "voy"
             },
             {
               "es": "tú",
-              "fr": "compruebas"
+              "fr": "vas"
             },
             {
               "es": "él / ella / usted",
-              "fr": "comprueba"
+              "fr": "va"
             },
             {
               "es": "nosotros / nosotras",
-              "fr": "comprobamos"
+              "fr": "vamos"
             },
             {
               "es": "vosotros / vosotras",
-              "fr": "comprobáis (*solo en España)"
+              "fr": "vais (*solo en España)"
             },
             {
               "es": "ellos / ellas / ustedes",
-              "fr": "comprueban"
-            }
-          ]
-        },
-        {
-          "id": "gramatica-ponerse-conjugacion",
-          "title": "El verbo PONERSE: conjugación",
-          "kind": "vocab",
-          "lockDirection": "es-fr",
-          "updated": "2026-12-06",
-          "notes": [
-            "PONERSE es irregular en la primera persona (pongo); el resto de personas sigue el patrón de los verbos en -ER. Al ser un verbo reflexivo, el pronombre (me, te, se, nos, os, se) se coloca delante del verbo."
-          ],
-          "notesFr": [
-            "«PONERSE» est irrégulier à la première personne («pongo») ; les autres personnes suivent le modèle des verbes en -ER. Comme c'est un verbe réfléchi, le pronom (me, te, se, nos, os, se) se place devant le verbe."
-          ],
-          "items": [
-            {
-              "es": "yo",
-              "fr": "me pongo"
-            },
-            {
-              "es": "tú",
-              "fr": "te pones"
-            },
-            {
-              "es": "él / ella / usted",
-              "fr": "se pone"
-            },
-            {
-              "es": "nosotros / nosotras",
-              "fr": "nos ponemos"
-            },
-            {
-              "es": "vosotros / vosotras",
-              "fr": "os ponéis (*solo en España)"
-            },
-            {
-              "es": "ellos / ellas / ustedes",
-              "fr": "se ponen"
+              "fr": "van"
             }
           ]
         }
