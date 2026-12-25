@@ -2120,6 +2120,26 @@
             {
               "es": "dormir",
               "fr": "dormir"
+            },
+            {
+              "es": "perder",
+              "fr": "perdre"
+            },
+            {
+              "es": "reír",
+              "fr": "rire"
+            },
+            {
+              "es": "romper",
+              "fr": "casser"
+            },
+            {
+              "es": "salir",
+              "fr": "sortir"
+            },
+            {
+              "es": "zambullirse",
+              "fr": "plonger"
             }
           ]
         },
@@ -2238,6 +2258,82 @@
               "fr": "photographier"
             },
             {
+              "es": "comprar",
+              "fr": "acheter"
+            },
+            {
+              "es": "llegar",
+              "fr": "arriver"
+            },
+            {
+              "es": "estudiar",
+              "fr": "étudier"
+            },
+            {
+              "es": "descansar",
+              "fr": "se reposer"
+            },
+            {
+              "es": "patinar",
+              "fr": "patiner"
+            },
+            {
+              "es": "llamar",
+              "fr": "appeler"
+            },
+            {
+              "es": "pasear",
+              "fr": "se promener"
+            },
+            {
+              "es": "lavarse",
+              "fr": "se laver"
+            },
+            {
+              "es": "llorar",
+              "fr": "pleurer"
+            },
+            {
+              "es": "pegar",
+              "fr": "coller / frapper"
+            },
+            {
+              "es": "pelear",
+              "fr": "se battre"
+            },
+            {
+              "es": "pensar",
+              "fr": "penser"
+            },
+            {
+              "es": "pintar",
+              "fr": "peindre"
+            },
+            {
+              "es": "regalar",
+              "fr": "offrir (un cadeau)"
+            },
+            {
+              "es": "saltar",
+              "fr": "sauter"
+            },
+            {
+              "es": "saludar",
+              "fr": "saluer"
+            },
+            {
+              "es": "sonar",
+              "fr": "sonner"
+            },
+            {
+              "es": "sentarse",
+              "fr": "s'asseoir"
+            },
+            {
+              "es": "volar",
+              "fr": "voler (dans les airs)"
+            },
+            {
               "es": "gritar",
               "fr": "crier"
             },
@@ -2248,10 +2344,6 @@
             {
               "es": "coleccionar",
               "fr": "collectionner"
-            },
-            {
-              "es": "desayunar",
-              "fr": "prendre le petit-déjeuner"
             },
             {
               "es": "cocinar",
@@ -2354,6 +2446,46 @@
             {
               "es": "¿Cómo partes las nueces?",
               "fr": "Comment casses-tu les noix ?"
+            }
+          ]
+        },
+        {
+          "id": "vocgen-comidas-del-dia",
+          "title": "Las comidas del día",
+          "updated": "2026-12-25",
+          "kind": "vocab",
+          "items": [
+            {
+              "es": "el desayuno",
+              "fr": "le petit-déjeuner"
+            },
+            {
+              "es": "desayunar",
+              "fr": "prendre le petit-déjeuner"
+            },
+            {
+              "es": "el almuerzo",
+              "fr": "le déjeuner"
+            },
+            {
+              "es": "la merienda",
+              "fr": "le goûter"
+            },
+            {
+              "es": "almorzar",
+              "fr": "déjeuner"
+            },
+            {
+              "es": "merendar",
+              "fr": "goûter"
+            },
+            {
+              "es": "cenar",
+              "fr": "dîner"
+            },
+            {
+              "es": "la cena",
+              "fr": "le dîner"
             }
           ]
         },
@@ -2630,10 +2762,6 @@
             {
               "es": "el fuego",
               "fr": "le feu"
-            },
-            {
-              "es": "la cena",
-              "fr": "le dîner"
             },
             {
               "es": "la guitarra",
