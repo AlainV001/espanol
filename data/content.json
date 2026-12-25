@@ -832,10 +832,19 @@
           "id": "vocgen-objetos",
           "title": "Objetos y lugares",
           "kind": "vocab",
+          "updated": "2026-12-25",
           "items": [
             {
               "es": "el lápiz",
               "fr": "le crayon"
+            },
+            {
+              "es": "el cargador del móvil",
+              "fr": "le chargeur de téléphone"
+            },
+            {
+              "es": "el carné de identidad",
+              "fr": "la carte d'identité"
             },
             {
               "es": "la luz",
@@ -2492,12 +2501,20 @@
         {
           "id": "vocgen-frases",
           "title": "Frases útiles",
-          "updated": "2026-11-01",
+          "updated": "2026-12-25",
           "kind": "phrase",
           "items": [
             {
               "es": "Te puedo hacer daño.",
               "fr": "Cela peut te faire mal."
+            },
+            {
+              "es": "Es básico para él.",
+              "fr": "C'est fondamental pour lui."
+            },
+            {
+              "es": "se acuerda de",
+              "fr": "il/elle se souvient de"
             },
             {
               "es": "un día después",
@@ -3053,7 +3070,7 @@
           "id": "vocab-tiendas",
           "title": "Tiendas y lugares de la ciudad",
           "kind": "vocab",
-          "updated": "2026-12-14",
+          "updated": "2026-12-25",
           "items": [
             {
               "es": "la tienda",
@@ -3072,8 +3089,16 @@
               "fr": "la boulangerie"
             },
             {
+              "es": "una barra de pan",
+              "fr": "une baguette de pain"
+            },
+            {
               "es": "la carnicería",
               "fr": "la boucherie"
+            },
+            {
+              "es": "embutidos",
+              "fr": "de la charcuterie"
             },
             {
               "es": "un banco",
@@ -3092,12 +3117,28 @@
               "fr": "la droguerie"
             },
             {
+              "es": "productos de limpieza",
+              "fr": "des produits d'entretien"
+            },
+            {
+              "es": "el gel de baño",
+              "fr": "le gel douche"
+            },
+            {
+              "es": "el champú",
+              "fr": "le shampoing"
+            },
+            {
               "es": "la lavandería",
               "fr": "la laverie"
             },
             {
               "es": "la frutería",
               "fr": "le magasin de fruits et légumes"
+            },
+            {
+              "es": "una sandía",
+              "fr": "une pastèque"
             },
             {
               "es": "la pescadería",
@@ -3116,16 +3157,36 @@
               "fr": "la bijouterie"
             },
             {
+              "es": "unos pendientes",
+              "fr": "des boucles d'oreilles"
+            },
+            {
+              "es": "un collar",
+              "fr": "un collier"
+            },
+            {
               "es": "la floristería",
               "fr": "le fleuriste (boutique)"
+            },
+            {
+              "es": "un ramo de flores",
+              "fr": "un bouquet de fleurs"
             },
             {
               "es": "la pastelería",
               "fr": "la pâtisserie"
             },
             {
+              "es": "dos tartas",
+              "fr": "deux gâteaux"
+            },
+            {
               "es": "la perfumería",
               "fr": "la parfumerie"
+            },
+            {
+              "es": "un pintalabios",
+              "fr": "un rouge à lèvres"
             },
             {
               "es": "la relojería",
@@ -3148,12 +3209,24 @@
               "fr": "la pharmacie"
             },
             {
+              "es": "aspirinas",
+              "fr": "des aspirines"
+            },
+            {
               "es": "la peluquería",
               "fr": "le salon de coiffure"
             },
             {
+              "es": "el secador de pelo",
+              "fr": "le sèche-cheveux"
+            },
+            {
               "es": "la ferretería",
               "fr": "la quincaillerie"
+            },
+            {
+              "es": "un martillo",
+              "fr": "un marteau"
             },
             {
               "es": "la pizzería",
@@ -3162,6 +3235,62 @@
             {
               "es": "la óptica",
               "fr": "l'opticien (boutique)"
+            },
+            {
+              "es": "una agencia de viajes",
+              "fr": "une agence de voyages"
+            },
+            {
+              "es": "un billete",
+              "fr": "un billet (transport ou banque)"
+            },
+            {
+              "es": "el destino del viaje",
+              "fr": "la destination du voyage"
+            },
+            {
+              "es": "una tienda de ropa",
+              "fr": "un magasin de vêtements"
+            },
+            {
+              "es": "un bañador",
+              "fr": "un maillot de bain"
+            },
+            {
+              "es": "una toalla de playa",
+              "fr": "une serviette de plage"
+            },
+            {
+              "es": "la juguetería",
+              "fr": "le magasin de jouets"
+            },
+            {
+              "es": "una muñeca",
+              "fr": "une poupée / un poignet"
+            },
+            {
+              "es": "la verdulería",
+              "fr": "le marchand de légumes"
+            },
+            {
+              "es": "calabazas",
+              "fr": "des citrouilles / courges"
+            },
+            {
+              "es": "una tienda de muebles",
+              "fr": "un magasin de meubles"
+            },
+            {
+              "es": "una lámpara de pie",
+              "fr": "un lampadaire"
+            },
+            {
+              "es": "una tienda de mascotas",
+              "fr": "une animalerie"
+            },
+            {
+              "es": "una tienda de deportes",
+              "fr": "un magasin de sport"
             }
           ]
         },
