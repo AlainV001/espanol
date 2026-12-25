@@ -1978,7 +1978,7 @@
         {
           "id": "vocgen-verbos",
           "title": "Verbos útiles",
-          "updated": "2026-11-01",
+          "updated": "2026-12-25",
           "kind": "vocab",
           "items": [
             {
@@ -1988,6 +1988,10 @@
             {
               "es": "dar",
               "fr": "donner"
+            },
+            {
+              "es": "cruzar",
+              "fr": "traverser"
             },
             {
               "es": "escuchar",
@@ -2100,6 +2104,22 @@
             {
               "es": "depender (de)",
               "fr": "dépendre (de)"
+            },
+            {
+              "es": "conducir",
+              "fr": "conduire"
+            },
+            {
+              "es": "caer",
+              "fr": "tomber"
+            },
+            {
+              "es": "contar",
+              "fr": "compter / raconter"
+            },
+            {
+              "es": "dormir",
+              "fr": "dormir"
             }
           ]
         },
@@ -2186,12 +2206,44 @@
         {
           "id": "vocgen-verbos-ar-habitos",
           "title": "Verbos -AR: hábitos y acciones",
-          "updated": "2026-12-07",
+          "updated": "2026-12-25",
           "kind": "vocab",
           "items": [
             {
               "es": "cantar",
               "fr": "chanter"
+            },
+            {
+              "es": "besar",
+              "fr": "embrasser"
+            },
+            {
+              "es": "arreglar",
+              "fr": "arranger / réparer"
+            },
+            {
+              "es": "bajar",
+              "fr": "descendre"
+            },
+            {
+              "es": "cortar",
+              "fr": "couper"
+            },
+            {
+              "es": "enviar",
+              "fr": "envoyer"
+            },
+            {
+              "es": "fotografiar",
+              "fr": "photographier"
+            },
+            {
+              "es": "gritar",
+              "fr": "crier"
+            },
+            {
+              "es": "despertarse",
+              "fr": "se réveiller"
             },
             {
               "es": "coleccionar",
@@ -5215,7 +5267,7 @@
           "id": "gramatica-llevar-ponerse-llevarse",
           "title": "LLEVAR / PONERSE / LLEVARSE: la ropa",
           "kind": "vocab",
-          "updated": "2026-12-06",
+          "updated": "2026-12-25",
           "notes": [
             "LLEVAR indica qué ropa tiene puesta una persona en un momento dado: Lleva una camisa roja.",
             "PONERSE es la acción de vestirse con una prenda, el momento de enfilarla: Me pongo los zapatos.",
@@ -5252,6 +5304,10 @@
             {
               "es": "Me llevo un paraguas por si llueve.",
               "fr": "J'emporte un parapluie au cas où il pleuvrait. (LLEVARSE : emporter avec soi)"
+            },
+            {
+              "es": "Me desvisto antes de ducharme.",
+              "fr": "Je me déshabille avant de me doucher. (DESVESTIRSE : antónimo de PONERSE/VESTIRSE)"
             }
           ]
         }
