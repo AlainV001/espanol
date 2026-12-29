@@ -1985,18 +1985,20 @@
           ]
         },
         {
-          "id": "vocgen-verbos",
-          "title": "Verbos útiles",
-          "updated": "2026-12-25",
+          "id": "vocgen-verbos-regulares",
+          "title": "Verbos útiles: regulares en presente",
           "kind": "vocab",
+          "updated": "2026-12-29",
+          "notes": [
+            "Estos verbos siguen el patrón regular de conjugación en presente (-ar, -er, -ir), sin cambios en la raíz ni en la persona yo."
+          ],
+          "notesFr": [
+            "Ces verbes suivent le schéma régulier de conjugaison au présent (-ar, -er, -ir), sans changement de radical ni à la personne yo."
+          ],
           "items": [
             {
               "es": "trabajar",
               "fr": "travailler"
-            },
-            {
-              "es": "dar",
-              "fr": "donner"
             },
             {
               "es": "cruzar",
@@ -2007,20 +2009,8 @@
               "fr": "écouter"
             },
             {
-              "es": "servir",
-              "fr": "servir"
-            },
-            {
-              "es": "hacer",
-              "fr": "faire"
-            },
-            {
               "es": "hablar",
               "fr": "parler"
-            },
-            {
-              "es": "ver",
-              "fr": "voir"
             },
             {
               "es": "leer",
@@ -2029,10 +2019,6 @@
             {
               "es": "usar",
               "fr": "utiliser"
-            },
-            {
-              "es": "dirigirse (a)",
-              "fr": "s'adresser (à)"
             },
             {
               "es": "marcar",
@@ -2115,49 +2101,13 @@
               "fr": "dépendre (de)"
             },
             {
-              "es": "conducir",
-              "fr": "conduire"
-            },
-            {
-              "es": "caer",
-              "fr": "tomber"
-            },
-            {
-              "es": "contar",
-              "fr": "compter / raconter"
-            },
-            {
-              "es": "dormir",
-              "fr": "dormir"
-            },
-            {
-              "es": "perder",
-              "fr": "perdre"
-            },
-            {
-              "es": "reír",
-              "fr": "rire"
-            },
-            {
               "es": "romper",
               "fr": "casser"
             },
             {
-              "es": "salir",
-              "fr": "sortir"
-            },
-            {
               "es": "zambullirse",
               "fr": "plonger"
-            }
-          ]
-        },
-        {
-          "id": "vocgen-verbos-p2",
-          "title": "Verbos útiles P2",
-          "updated": "2026-11-01",
-          "kind": "vocab",
-          "items": [
+            },
             {
               "es": "temer",
               "fr": "craindre"
@@ -2199,24 +2149,12 @@
               "fr": "imprimer"
             },
             {
-              "es": "saber hacer",
-              "fr": "savoir faire"
-            },
-            {
               "es": "poseer",
               "fr": "posséder"
             },
             {
-              "es": "soñar",
-              "fr": "rêver"
-            },
-            {
               "es": "viajar",
               "fr": "voyager"
-            },
-            {
-              "es": "volver",
-              "fr": "revenir / retourner"
             },
             {
               "es": "suspender",
@@ -2229,6 +2167,174 @@
             {
               "es": "discutir",
               "fr": "discuter / se disputer"
+            }
+          ]
+        },
+        {
+          "id": "vocgen-verbos-irregulares",
+          "title": "Verbos útiles: irregulares en presente",
+          "kind": "vocab",
+          "updated": "2026-12-29",
+          "notes": [
+            "Estos verbos tienen una forma irregular en la primera persona del singular (yo) en presente; las demás personas siguen el patrón regular."
+          ],
+          "notesFr": [
+            "Ces verbes ont une forme irrégulière à la première personne du singulier (yo) au présent ; les autres personnes suivent le schéma régulier."
+          ],
+          "items": [
+            {
+              "es": "dar",
+              "fr": "donner"
+            },
+            {
+              "es": "hacer",
+              "fr": "faire"
+            },
+            {
+              "es": "ver",
+              "fr": "voir"
+            },
+            {
+              "es": "conducir",
+              "fr": "conduire"
+            },
+            {
+              "es": "caer",
+              "fr": "tomber"
+            },
+            {
+              "es": "salir",
+              "fr": "sortir"
+            },
+            {
+              "es": "saber hacer",
+              "fr": "savoir faire"
+            }
+          ]
+        },
+        {
+          "id": "vocgen-verbos-diptongacion-eie",
+          "title": "Verbos útiles: diptongación e→ie",
+          "kind": "vocab",
+          "updated": "2026-12-29",
+          "notes": [
+            "Estos verbos cambian la e de la raíz en ie en presente, en todas las personas excepto nosotros/vosotros."
+          ],
+          "notesFr": [
+            "Ces verbes changent le e du radical en ie au présent, à toutes les personnes sauf nosotros/vosotros."
+          ],
+          "items": [
+            {
+              "es": "perder",
+              "fr": "perdre"
+            }
+          ]
+        },
+        {
+          "id": "vocgen-verbos-diptongacion-oue",
+          "title": "Verbos útiles: diptongación o→ue",
+          "kind": "vocab",
+          "updated": "2026-12-29",
+          "notes": [
+            "Estos verbos cambian la o de la raíz en ue en presente, en todas las personas excepto nosotros/vosotros."
+          ],
+          "notesFr": [
+            "Ces verbes changent le o du radical en ue au présent, à toutes les personnes sauf nosotros/vosotros."
+          ],
+          "items": [
+            {
+              "es": "contar historias",
+              "fr": "raconter des histoires"
+            },
+            {
+              "es": "dormir muy mal",
+              "fr": "très mal dormir"
+            },
+            {
+              "es": "soñar",
+              "fr": "rêver"
+            },
+            {
+              "es": "volver",
+              "fr": "revenir / retourner"
+            },
+            {
+              "es": "poder",
+              "fr": "pouvoir"
+            },
+            {
+              "es": "encontrar",
+              "fr": "trouver / rencontrer"
+            },
+            {
+              "es": "costar",
+              "fr": "coûter"
+            },
+            {
+              "es": "soler ir al cine",
+              "fr": "avoir l'habitude d'aller au cinéma"
+            },
+            {
+              "es": "comprobar todo",
+              "fr": "tout vérifier"
+            },
+            {
+              "es": "colgar la ropa",
+              "fr": "étendre le linge"
+            },
+            {
+              "es": "probar",
+              "fr": "essayer / goûter"
+            },
+            {
+              "es": "volar",
+              "fr": "voler (dans les airs)"
+            },
+            {
+              "es": "tostar",
+              "fr": "griller / toaster"
+            },
+            {
+              "es": "mover",
+              "fr": "bouger / déplacer"
+            },
+            {
+              "es": "envolver",
+              "fr": "envelopper / emballer"
+            },
+            {
+              "es": "resolver",
+              "fr": "résoudre"
+            },
+            {
+              "es": "almorzar",
+              "fr": "déjeuner"
+            }
+          ]
+        },
+        {
+          "id": "vocgen-verbos-diptongacion-ei",
+          "title": "Verbos útiles: diptongación e→i",
+          "kind": "vocab",
+          "updated": "2026-12-29",
+          "notes": [
+            "Estos verbos cambian la e de la raíz en i en presente, en todas las personas excepto nosotros/vosotros."
+          ],
+          "notesFr": [
+            "Ces verbes changent le e du radical en i au présent, à toutes les personnes sauf nosotros/vosotros."
+          ],
+          "items": [
+            {
+              "es": "servir",
+              "fr": "servir"
+            },
+            {
+              "es": "dirigirse (a)",
+              "fr": "s'adresser (à)"
+            },
+            {
+              "es": "reír",
+              "fr": "rire"
             }
           ]
         },
@@ -2337,10 +2443,6 @@
             {
               "es": "sentarse",
               "fr": "s'asseoir"
-            },
-            {
-              "es": "volar",
-              "fr": "voler (dans les airs)"
             },
             {
               "es": "gritar",
@@ -3663,6 +3765,58 @@
             {
               "es": "los calzoncillos",
               "fr": "le caleçon"
+            }
+          ]
+        },
+        {
+          "id": "vocab-navidad",
+          "title": "La Navidad",
+          "kind": "vocab",
+          "updated": "2026-12-29",
+          "items": [
+            {
+              "es": "¡Feliz Navidad!",
+              "fr": "Joyeux Noël !"
+            },
+            {
+              "es": "¡Próspero Año y Felicidad!",
+              "fr": "Prospère année et bonheur !"
+            },
+            {
+              "es": "el árbol de Navidad",
+              "fr": "le sapin de Noël"
+            },
+            {
+              "es": "Papá Noel",
+              "fr": "le Père Noël"
+            },
+            {
+              "es": "la bola de Navidad",
+              "fr": "la boule de Noël"
+            },
+            {
+              "es": "la vela",
+              "fr": "la bougie"
+            },
+            {
+              "es": "el copo de nieve",
+              "fr": "le flocon de neige"
+            },
+            {
+              "es": "el muñeco de nieve",
+              "fr": "le bonhomme de neige"
+            },
+            {
+              "es": "el reno",
+              "fr": "le renne"
+            },
+            {
+              "es": "la guirnalda de Navidad",
+              "fr": "la guirlande de Noël"
+            },
+            {
+              "es": "el adorno de Navidad",
+              "fr": "la décoration de Noël"
             }
           ]
         }
@@ -5383,6 +5537,96 @@
                 "tapas",
                 "viaje"
               ]
+            }
+          ]
+        },
+        {
+          "id": "gramatica-ir-a-destino",
+          "title": "Ir a + destino",
+          "kind": "vocab",
+          "updated": "2026-12-29",
+          "notes": [
+            "Ir a + destino expresa un desplazamiento hacia un lugar preciso.",
+            "No lleva artículo con nombres propios de lugar ni con algunos nombres genéricos (casa, clase, trabajo).",
+            "Ir a + infinitivo también expresa el futuro próximo (voy a trabajar)."
+          ],
+          "notesFr": [
+            "Ir a + destination exprime un déplacement vers un lieu précis.",
+            "Pas d'article avec les noms propres de lieu ni avec certains noms génériques (casa, clase, trabajo).",
+            "Ir a + infinitif exprime aussi le futur proche (voy a trabajar)."
+          ],
+          "items": [
+            {
+              "es": "ir a Madrid",
+              "fr": "aller à Madrid"
+            },
+            {
+              "es": "ir a casa",
+              "fr": "rentrer à la maison"
+            },
+            {
+              "es": "ir a trabajar",
+              "fr": "aller travailler"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-ir-a-la-al",
+          "title": "Ir a la / al + lugar",
+          "kind": "vocab",
+          "updated": "2026-12-29",
+          "notes": [
+            "Ir a la / al + lugar se usa con nombres comunes de lugares que llevan artículo (la playa, el cine, el mercado).",
+            "'A + el' se contrae siempre en 'al' (nunca 'a el').",
+            "Comparar: ir a casa (sin artículo) frente a ir al trabajo (con artículo)."
+          ],
+          "notesFr": [
+            "Ir a la / al + lieu s'utilise avec les noms communs de lieux qui prennent un article (la playa, el cine, el mercado).",
+            "'A + el' se contracte toujours en 'al' (jamais 'a el').",
+            "Comparer : ir a casa (sans article) vs ir al trabajo (avec article)."
+          ],
+          "items": [
+            {
+              "es": "ir a la playa",
+              "fr": "aller à la plage"
+            },
+            {
+              "es": "ir al cine",
+              "fr": "aller au cinéma"
+            },
+            {
+              "es": "ir al mercado",
+              "fr": "aller au marché"
+            }
+          ]
+        },
+        {
+          "id": "gramatica-ir-en",
+          "title": "Ir en + medio de transporte",
+          "kind": "vocab",
+          "updated": "2026-12-29",
+          "notes": [
+            "Ir en + medio de transporte (sin artículo) indica cómo se desplaza alguien.",
+            "Excepción: 'ir a pie' usa 'a', no 'en'.",
+            "Se puede combinar con un destino: voy a la playa en coche."
+          ],
+          "notesFr": [
+            "Ir en + moyen de transport (sans article) indique comment on se déplace.",
+            "Exception : 'ir a pie' utilise 'a', pas 'en'.",
+            "Peut se combiner avec une destination : voy a la playa en coche."
+          ],
+          "items": [
+            {
+              "es": "ir en coche",
+              "fr": "aller en voiture"
+            },
+            {
+              "es": "ir en avión",
+              "fr": "aller en avion"
+            },
+            {
+              "es": "ir a pie",
+              "fr": "aller à pied"
             }
           ]
         },
