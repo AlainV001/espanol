@@ -2183,31 +2183,31 @@
           ],
           "items": [
             {
-              "es": "dar",
+              "es": "dar (yo doy)",
               "fr": "donner"
             },
             {
-              "es": "hacer",
+              "es": "hacer (yo hago)",
               "fr": "faire"
             },
             {
-              "es": "ver",
+              "es": "ver (yo veo)",
               "fr": "voir"
             },
             {
-              "es": "conducir",
+              "es": "conducir (yo conduzco)",
               "fr": "conduire"
             },
             {
-              "es": "caer",
+              "es": "caer (yo caigo)",
               "fr": "tomber"
             },
             {
-              "es": "salir",
+              "es": "salir (yo salgo)",
               "fr": "sortir"
             },
             {
-              "es": "saber hacer",
+              "es": "saber hacer (yo sé hacer)",
               "fr": "savoir faire"
             }
           ]
@@ -2225,20 +2225,72 @@
           ],
           "items": [
             {
-              "es": "perder",
+              "es": "perder (yo pierdo)",
               "fr": "perdre"
             },
             {
-              "es": "pensar",
+              "es": "pensar (yo pienso)",
               "fr": "penser"
             },
             {
-              "es": "sentarse",
+              "es": "sentarse (yo me siento)",
               "fr": "s'asseoir"
             },
             {
-              "es": "despertarse",
+              "es": "despertarse (yo me despierto)",
               "fr": "se réveiller"
+            },
+            {
+              "es": "cerrar (yo cierro)",
+              "fr": "fermer"
+            },
+            {
+              "es": "empezar (yo empiezo)",
+              "fr": "commencer"
+            },
+            {
+              "es": "preferir (yo prefiero)",
+              "fr": "préférer"
+            },
+            {
+              "es": "querer (yo quiero)",
+              "fr": "vouloir"
+            },
+            {
+              "es": "sentir (yo siento)",
+              "fr": "sentir / ressentir"
+            },
+            {
+              "es": "entender (yo entiendo)",
+              "fr": "comprendre"
+            },
+            {
+              "es": "atender (yo atiendo)",
+              "fr": "s'occuper de / prêter attention"
+            },
+            {
+              "es": "comenzar (yo comienzo)",
+              "fr": "commencer"
+            },
+            {
+              "es": "calentar la comida (yo caliento la comida)",
+              "fr": "réchauffer le repas"
+            },
+            {
+              "es": "fregar los platos (yo friego los platos)",
+              "fr": "faire la vaisselle"
+            },
+            {
+              "es": "mentir (yo miento)",
+              "fr": "mentir"
+            },
+            {
+              "es": "recomendar (yo recomiendo)",
+              "fr": "recommander"
+            },
+            {
+              "es": "temblar (yo tiemblo)",
+              "fr": "trembler"
             }
           ]
         },
@@ -2255,75 +2307,75 @@
           ],
           "items": [
             {
-              "es": "contar historias",
+              "es": "contar historias (yo cuento historias)",
               "fr": "raconter des histoires"
             },
             {
-              "es": "dormir muy mal",
+              "es": "dormir muy mal (yo duermo muy mal)",
               "fr": "très mal dormir"
             },
             {
-              "es": "soñar",
+              "es": "soñar (yo sueño)",
               "fr": "rêver"
             },
             {
-              "es": "sonar",
+              "es": "sonar (yo sueno)",
               "fr": "sonner"
             },
             {
-              "es": "volver",
+              "es": "volver (yo vuelvo)",
               "fr": "revenir / retourner"
             },
             {
-              "es": "poder",
+              "es": "poder (yo puedo)",
               "fr": "pouvoir"
             },
             {
-              "es": "encontrar",
+              "es": "encontrar (yo encuentro)",
               "fr": "trouver / rencontrer"
             },
             {
-              "es": "costar",
+              "es": "costar (yo cuesto)",
               "fr": "coûter"
             },
             {
-              "es": "soler ir al cine",
+              "es": "soler ir al cine (yo suelo ir al cine)",
               "fr": "avoir l'habitude d'aller au cinéma"
             },
             {
-              "es": "comprobar todo",
+              "es": "comprobar todo (yo compruebo todo)",
               "fr": "tout vérifier"
             },
             {
-              "es": "colgar la ropa",
+              "es": "colgar la ropa (yo cuelgo la ropa)",
               "fr": "étendre le linge"
             },
             {
-              "es": "probar",
+              "es": "probar (yo pruebo)",
               "fr": "essayer / goûter"
             },
             {
-              "es": "volar",
+              "es": "volar (yo vuelo)",
               "fr": "voler (dans les airs)"
             },
             {
-              "es": "tostar",
+              "es": "tostar (yo tuesto)",
               "fr": "griller / toaster"
             },
             {
-              "es": "mover",
+              "es": "mover (yo muevo)",
               "fr": "bouger / déplacer"
             },
             {
-              "es": "envolver",
+              "es": "envolver (yo envuelvo)",
               "fr": "envelopper / emballer"
             },
             {
-              "es": "resolver",
+              "es": "resolver (yo resuelvo)",
               "fr": "résoudre"
             },
             {
-              "es": "almorzar",
+              "es": "almorzar (yo almuerzo)",
               "fr": "déjeuner"
             }
           ]
@@ -2341,15 +2393,15 @@
           ],
           "items": [
             {
-              "es": "servir",
+              "es": "servir (yo sirvo)",
               "fr": "servir"
             },
             {
-              "es": "dirigirse (a)",
+              "es": "dirigirse a (yo me dirijo a)",
               "fr": "s'adresser (à)"
             },
             {
-              "es": "reír",
+              "es": "reír (yo río)",
               "fr": "rire"
             }
           ]
@@ -2853,10 +2905,6 @@
             {
               "es": "en voz alta",
               "fr": "à voix haute"
-            },
-            {
-              "es": "preferir",
-              "fr": "préférer"
             },
             {
               "es": "el apartado",
