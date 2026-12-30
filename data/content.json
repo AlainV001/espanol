@@ -2216,7 +2216,7 @@
           "id": "vocgen-verbos-diptongacion-eie",
           "title": "Verbos útiles: diptongación e→ie",
           "kind": "vocab",
-          "updated": "2026-12-29",
+          "updated": "2026-12-30",
           "notes": [
             "Estos verbos cambian la e de la raíz en ie en presente, en todas las personas excepto nosotros/vosotros."
           ],
@@ -2227,6 +2227,18 @@
             {
               "es": "perder",
               "fr": "perdre"
+            },
+            {
+              "es": "pensar",
+              "fr": "penser"
+            },
+            {
+              "es": "sentarse",
+              "fr": "s'asseoir"
+            },
+            {
+              "es": "despertarse",
+              "fr": "se réveiller"
             }
           ]
         },
@@ -2234,7 +2246,7 @@
           "id": "vocgen-verbos-diptongacion-oue",
           "title": "Verbos útiles: diptongación o→ue",
           "kind": "vocab",
-          "updated": "2026-12-29",
+          "updated": "2026-12-30",
           "notes": [
             "Estos verbos cambian la o de la raíz en ue en presente, en todas las personas excepto nosotros/vosotros."
           ],
@@ -2253,6 +2265,10 @@
             {
               "es": "soñar",
               "fr": "rêver"
+            },
+            {
+              "es": "sonar",
+              "fr": "sonner"
             },
             {
               "es": "volver",
@@ -2340,8 +2356,8 @@
         },
         {
           "id": "vocgen-verbos-ar-habitos",
-          "title": "Verbos -AR: hábitos y acciones",
-          "updated": "2026-12-25",
+          "title": "Verbos regulares: hábitos y acciones",
+          "updated": "2026-12-30",
           "kind": "vocab",
           "items": [
             {
@@ -2417,10 +2433,6 @@
               "fr": "se battre"
             },
             {
-              "es": "pensar",
-              "fr": "penser"
-            },
-            {
               "es": "pintar",
               "fr": "peindre"
             },
@@ -2437,20 +2449,8 @@
               "fr": "saluer"
             },
             {
-              "es": "sonar",
-              "fr": "sonner"
-            },
-            {
-              "es": "sentarse",
-              "fr": "s'asseoir"
-            },
-            {
               "es": "gritar",
               "fr": "crier"
-            },
-            {
-              "es": "despertarse",
-              "fr": "se réveiller"
             },
             {
               "es": "coleccionar",
@@ -2484,9 +2484,15 @@
         },
         {
           "id": "vocgen-preguntas-habitos",
-          "title": "Preguntas sobre hábitos (verbos -AR)",
-          "updated": "2026-12-07",
+          "title": "Preguntas sobre hábitos",
+          "updated": "2026-12-30",
           "kind": "phrase",
+          "notes": [
+            "«Partir» tiene dos sentidos: salir/irse, o cortar/dividir algo (partir las nueces)."
+          ],
+          "notesFr": [
+            "«Partir» a deux sens : partir/s'en aller, ou couper/diviser quelque chose (partir las nueces = casser les noix)."
+          ],
           "items": [
             {
               "es": "¿Cantas bajo la ducha?",
@@ -2519,21 +2525,7 @@
             {
               "es": "¿Barres el suelo?",
               "fr": "Tu balaies le sol ?"
-            }
-          ]
-        },
-        {
-          "id": "vocgen-preguntas-habitos-2",
-          "title": "Preguntas sobre hábitos (verbos -ER/-IR)",
-          "updated": "2026-12-07",
-          "kind": "phrase",
-          "notes": [
-            "«Partir» tiene dos sentidos: salir/irse, o cortar/dividir algo (partir las nueces)."
-          ],
-          "notesFr": [
-            "«Partir» a deux sens : partir/s'en aller, ou couper/diviser quelque chose (partir las nueces = casser les noix)."
-          ],
-          "items": [
+            },
             {
               "es": "¿Suspendes un examen?",
               "fr": "Tu rates un examen ?"
