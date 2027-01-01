@@ -1532,7 +1532,7 @@
             },
             {
               "es": "estadounidense",
-              "fr": "américain / américaine (des Estados Unidos)"
+              "fr": "américain / américaine (des États-Unis)"
             },
             {
               "es": "chino / china",
@@ -2218,10 +2218,12 @@
           "kind": "vocab",
           "updated": "2026-12-30",
           "notes": [
-            "Estos verbos cambian la e de la raíz en ie en presente, en todas las personas excepto nosotros/vosotros."
+            "Estos verbos cambian la e de la raíz en ie en presente, en todas las personas excepto nosotros/vosotros.",
+            "Ejemplo completo con pensar: pienso, piensas, piensa, pensamos, pensáis, piensan."
           ],
           "notesFr": [
-            "Ces verbes changent le e du radical en ie au présent, à toutes les personnes sauf nosotros/vosotros."
+            "Ces verbes changent le e du radical en ie au présent, à toutes les personnes sauf nosotros/vosotros.",
+            "Exemple complet avec «pensar» : «pienso, piensas, piensa, pensamos, pensáis, piensan»."
           ],
           "items": [
             {
@@ -2300,10 +2302,12 @@
           "kind": "vocab",
           "updated": "2026-12-30",
           "notes": [
-            "Estos verbos cambian la o de la raíz en ue en presente, en todas las personas excepto nosotros/vosotros."
+            "Estos verbos cambian la o de la raíz en ue en presente, en todas las personas excepto nosotros/vosotros.",
+            "Ejemplo completo con volver: vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven."
           ],
           "notesFr": [
-            "Ces verbes changent le o du radical en ue au présent, à toutes les personnes sauf nosotros/vosotros."
+            "Ces verbes changent le o du radical en ue au présent, à toutes les personnes sauf nosotros/vosotros.",
+            "Exemple complet avec «volver» : «vuelvo, vuelves, vuelve, volvemos, volvéis, vuelven»."
           ],
           "items": [
             {
@@ -2386,10 +2390,12 @@
           "kind": "vocab",
           "updated": "2026-12-29",
           "notes": [
-            "Estos verbos cambian la e de la raíz en i en presente, en todas las personas excepto nosotros/vosotros."
+            "Estos verbos cambian la e de la raíz en i en presente, en todas las personas excepto nosotros/vosotros.",
+            "Ejemplo completo con servir: sirvo, sirves, sirve, servimos, servís, sirven."
           ],
           "notesFr": [
-            "Ces verbes changent le e du radical en i au présent, à toutes les personnes sauf nosotros/vosotros."
+            "Ces verbes changent le e du radical en i au présent, à toutes les personnes sauf nosotros/vosotros.",
+            "Exemple complet avec «servir» : «sirvo, sirves, sirve, servimos, servís, sirven»."
           ],
           "items": [
             {
@@ -4253,7 +4259,7 @@
             },
             {
               "es": "allá",
-              "fr": "là-bas (más lejos)"
+              "fr": "là-bas (plus loin)"
             }
           ]
         },
@@ -4734,43 +4740,43 @@
           "items": [
             {
               "es": "Ella se llama María.",
-              "fr": "Elle s'appelle María. (SE : pronom réfléchi de llamarse)"
+              "fr": "Elle s'appelle María."
             },
             {
               "es": "Su apellido es García.",
-              "fr": "Son nom de famille est García. (SU : adjectif possessif devant un nom)"
+              "fr": "Son nom de famille est García."
             },
             {
               "es": "Él se llama Pedro.",
-              "fr": "Il s'appelle Pedro. (SE : pronom réfléchi de llamarse)"
+              "fr": "Il s'appelle Pedro."
             },
             {
               "es": "Su nombre es Pedro.",
-              "fr": "Son prénom est Pedro. (SU : adjectif possessif devant un nom)"
+              "fr": "Son prénom est Pedro."
             },
             {
               "es": "¿Cómo se llama tu amigo?",
-              "fr": "Comment s'appelle ton ami ? (SE : pronom réfléchi de llamarse)"
+              "fr": "Comment s'appelle ton ami ?"
             },
             {
               "es": "Su amigo se llama Luis.",
-              "fr": "Son ami s'appelle Luis. (SU devant le nom, SE avec le verbe)"
+              "fr": "Son ami s'appelle Luis."
             },
             {
               "es": "Los niños se llaman Ana y Luis.",
-              "fr": "Les enfants s'appellent Ana et Luis. (SE : pronom réfléchi, pluriel)"
+              "fr": "Les enfants s'appellent Ana et Luis."
             },
             {
               "es": "Sus nombres son Ana y Luis.",
-              "fr": "Leurs prénoms sont Ana et Luis. (SUS : pluriel du nom, pas du possesseur)"
+              "fr": "Leurs prénoms sont Ana et Luis."
             },
             {
               "es": "Usted se llama señor López, ¿verdad?",
-              "fr": "Vous vous appelez monsieur López, n'est-ce pas ? (SE : pronom réfléchi avec usted)"
+              "fr": "Vous vous appelez monsieur López, n'est-ce pas ?"
             },
             {
               "es": "Su correo electrónico es importante.",
-              "fr": "Son adresse e-mail est importante. (SU : adjectif possessif devant un nom)"
+              "fr": "Son adresse e-mail est importante."
             }
           ]
         },
@@ -5591,9 +5597,9 @@
             "Ir a + infinitivo también expresa el futuro próximo (voy a trabajar)."
           ],
           "notesFr": [
-            "Ir a + destination exprime un déplacement vers un lieu précis.",
-            "Pas d'article avec les noms propres de lieu ni avec certains noms génériques (casa, clase, trabajo).",
-            "Ir a + infinitif exprime aussi le futur proche (voy a trabajar)."
+            "«Ir a» + destination exprime un déplacement vers un lieu précis.",
+            "Pas d'article avec les noms propres de lieu ni avec certains noms génériques («casa», «clase», «trabajo»).",
+            "«Ir a» + infinitif exprime aussi le futur proche («voy a trabajar»)."
           ],
           "items": [
             {
@@ -5621,9 +5627,9 @@
             "Comparar: ir a casa (sin artículo) frente a ir al trabajo (con artículo)."
           ],
           "notesFr": [
-            "Ir a la / al + lieu s'utilise avec les noms communs de lieux qui prennent un article (la playa, el cine, el mercado).",
-            "'A + el' se contracte toujours en 'al' (jamais 'a el').",
-            "Comparer : ir a casa (sans article) vs ir al trabajo (avec article)."
+            "«Ir a la» / «al» + lieu s'utilise avec les noms communs de lieux qui prennent un article («la playa», «el cine», «el mercado»).",
+            "«A + el» se contracte toujours en «al» (jamais «a el»).",
+            "Comparer : «ir a casa» (sans article) vs «ir al trabajo» (avec article)."
           ],
           "items": [
             {
@@ -5651,9 +5657,9 @@
             "Se puede combinar con un destino: voy a la playa en coche."
           ],
           "notesFr": [
-            "Ir en + moyen de transport (sans article) indique comment on se déplace.",
-            "Exception : 'ir a pie' utilise 'a', pas 'en'.",
-            "Peut se combiner avec une destination : voy a la playa en coche."
+            "«Ir en» + moyen de transport (sans article) indique comment on se déplace.",
+            "Exception : «ir a pie» utilise «a», pas «en».",
+            "Peut se combiner avec une destination : «voy a la playa en coche»."
           ],
           "items": [
             {
@@ -5824,31 +5830,31 @@
           "items": [
             {
               "es": "Lleva una camisa roja.",
-              "fr": "Il porte une chemise rouge. (LLEVAR : porter sur soi)"
+              "fr": "Il porte une chemise rouge."
             },
             {
               "es": "¿Qué llevas hoy?",
-              "fr": "Qu'est-ce que tu portes aujourd'hui ? (LLEVAR : porter sur soi)"
+              "fr": "Qu'est-ce que tu portes aujourd'hui ?"
             },
             {
               "es": "Me pongo los zapatos.",
-              "fr": "Je mets mes chaussures. (PONERSE : l'action d'enfiler)"
+              "fr": "Je mets mes chaussures."
             },
             {
               "es": "Nos ponemos el abrigo antes de salir.",
-              "fr": "Nous mettons notre manteau avant de sortir. (PONERSE : l'action d'enfiler)"
+              "fr": "Nous mettons notre manteau avant de sortir."
             },
             {
               "es": "Cuando voy a la playa, me llevo gafas de sol.",
-              "fr": "Quand je vais à la plage, j'emporte des lunettes de soleil. (LLEVARSE : emporter avec soi)"
+              "fr": "Quand je vais à la plage, j'emporte des lunettes de soleil."
             },
             {
               "es": "Me llevo un paraguas por si llueve.",
-              "fr": "J'emporte un parapluie au cas où il pleuvrait. (LLEVARSE : emporter avec soi)"
+              "fr": "J'emporte un parapluie au cas où il pleuvrait."
             },
             {
               "es": "Me desvisto antes de ducharme.",
-              "fr": "Je me déshabille avant de me doucher. (DESVESTIRSE : antónimo de PONERSE/VESTIRSE)"
+              "fr": "Je me déshabille avant de me doucher."
             }
           ]
         }
@@ -6330,7 +6336,7 @@
             },
             {
               "es": "os gusta",
-              "fr": "ça vous plaît / vous aimez (vosotros)"
+              "fr": "ça vous plaît / vous aimez (pluriel)"
             },
             {
               "es": "les gusta",
@@ -6414,7 +6420,7 @@
             },
             {
               "es": "a vosotros os gusta",
-              "fr": "à vous, vous aimez (bien) (vosotros)"
+              "fr": "à vous, vous aimez (bien) (pluriel)"
             },
             {
               "es": "a ellos / a ellas les gusta",
@@ -6457,7 +6463,7 @@
             },
             {
               "es": "¿Os gustan las fiestas?",
-              "fr": "Vous aimez les fêtes ? (vosotros)",
+              "fr": "Vous aimez les fêtes ?",
               "blankWord": "gustan",
               "blankOptions": [
                 "gusta",
