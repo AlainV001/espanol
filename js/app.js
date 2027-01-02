@@ -15,6 +15,8 @@ async function router() {
     renderMistakesSession(content, parts[1]);
   } else if (parts[0] === 'mistakes') {
     renderMistakesHub(content);
+  } else if (parts[0] === 'auto' && parts[1] === 'verbs') {
+    renderAutoListening(content, true);
   } else if (parts[0] === 'auto') {
     renderAutoListening(content);
   } else {
@@ -75,6 +77,10 @@ function renderHome(content) {
     <a class="theme-card auto-card" href="#/auto">
       <div class="theme-card-title">🔀 Lectura automática</div>
       <div class="theme-card-meta">Escucha secciones al azar, cada una repetida dos veces</div>
+    </a>
+    <a class="theme-card auto-card" href="#/auto/verbs">
+      <div class="theme-card-title">🚗 Modo coche: verbos</div>
+      <div class="theme-card-meta">Solo secciones de verbos, para repasar conduciendo</div>
     </a>
     ${mistakeCount ? `
       <a class="theme-card mistakes-card" href="#/mistakes">
@@ -165,21 +171,22 @@ function renderTheme(content, themeId) {
   });
 }
 
-function renderAutoListening(content) {
-  const allSubs = window.Data.allSubsections(content);
+function renderAutoListening(content, verbsOnly) {
+  const allSubs = verbsOnly ? window.Data.verbSubsections(content) : window.Data.allSubsections(content);
+  const title = verbsOnly ? '🚗 Modo coche: verbos' : '🔀 Lectura automática';
   app.innerHTML = `
     <header class="app-header">
       <div class="app-header-top">
         <a class="back-link btn-stop" href="#/">⏹ Detener</a>
         ${window.Direction.toggleHtml()}
       </div>
-      <p class="subtitle session-subtitle">🔀 Lectura automática</p>
+      <p class="subtitle session-subtitle">${title}</p>
     </header>
     <div id="session-container"></div>
   `;
-  window.Direction.bindToggle(app, () => renderAutoListening(content));
+  window.Direction.bindToggle(app, () => renderAutoListening(content, verbsOnly));
   if (!allSubs.length) {
-    document.getElementById('session-container').innerHTML = `<div class="notes-box">No hay secciones para leer.</div>`;
+    document.getElementById('session-container').innerHTML = `<div class="notes-box">No hay secciones${verbsOnly ? ' de verbos' : ''} para leer.</div>`;
     return;
   }
   window.Exercises.runAutoListening(document.getElementById('session-container'), allSubs);

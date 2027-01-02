@@ -32,6 +32,17 @@ function allSubsections(content) {
   return out;
 }
 
+// A subsection counts as "about verbs" if it lives in the Conjugación theme
+// (SER, ESTAR, GUSTAR, HACER, IR...) or is one of the "Verbos útiles" vocab
+// groups — used by car-mode to restrict auto-play to verb drills.
+function isVerbSubsection(theme, sub) {
+  return theme.id === 'conjugacion' || sub.id.startsWith('vocgen-verbos');
+}
+
+function verbSubsections(content) {
+  return allSubsections(content).filter(({ theme, subsection }) => isVerbSubsection(theme, subsection));
+}
+
 // Every item across all themes/subsections whose most recent answer was wrong.
 // Each item carries its original SRS id (_id) so answering it here updates the
 // same underlying record — get it right and it drops out of this list.
@@ -106,6 +117,6 @@ function shuffle(arr) {
 }
 
 window.Data = {
-  loadContent, findTheme, findSubsection, allSubsections, collectMistakeItems, subsectionMistakeItems,
+  loadContent, findTheme, findSubsection, allSubsections, verbSubsections, collectMistakeItems, subsectionMistakeItems,
   pickBlankWord, buildBlankSentence, keywordPool, shuffle
 };

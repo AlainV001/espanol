@@ -2263,6 +2263,10 @@
               "fr": "sentir / ressentir"
             },
             {
+              "es": "sentir el frío (yo siento el frío)",
+              "fr": "sentir le froid"
+            },
+            {
               "es": "entender (yo entiendo)",
               "fr": "comprendre"
             },
@@ -2407,8 +2411,80 @@
               "fr": "s'adresser (à)"
             },
             {
+              "es": "pedir (yo pido)",
+              "fr": "demander"
+            },
+            {
+              "es": "repetir (yo repito)",
+              "fr": "répéter"
+            },
+            {
+              "es": "seguir (yo sigo)",
+              "fr": "suivre / continuer"
+            },
+            {
+              "es": "corregir a alguien (yo corrijo a alguien)",
+              "fr": "corriger quelqu'un"
+            },
+            {
+              "es": "despedir a alguien (yo despido a alguien)",
+              "fr": "dire au revoir à quelqu'un / licencier quelqu'un"
+            },
+            {
+              "es": "despedirse de alguien (yo me despido de alguien)",
+              "fr": "se dire au revoir à quelqu'un / prendre congé"
+            },
+            {
+              "es": "impedir (yo impido)",
+              "fr": "empêcher"
+            },
+            {
+              "es": "elegir (yo elijo)",
+              "fr": "choisir / élire"
+            },
+            {
+              "es": "vestirse (yo me visto)",
+              "fr": "s'habiller"
+            },
+            {
+              "es": "perseguir (yo persigo)",
+              "fr": "poursuivre"
+            },
+            {
+              "es": "competir en algo (yo compito en algo)",
+              "fr": "concourir dans quelque chose"
+            },
+            {
+              "es": "medir (yo mido)",
+              "fr": "mesurer"
+            },
+            {
+              "es": "conseguir (yo consigo)",
+              "fr": "obtenir / réussir à"
+            },
+            {
+              "es": "Siempre consigo mis objetivos.",
+              "fr": "J'atteins toujours mes objectifs."
+            },
+            {
+              "es": "reñir con alguien (yo riño con alguien)",
+              "fr": "se disputer avec quelqu'un"
+            },
+            {
               "es": "reír (yo río)",
               "fr": "rire"
+            },
+            {
+              "es": "reírse con alguien (yo me río con alguien)",
+              "fr": "rire avec quelqu'un"
+            },
+            {
+              "es": "freír (yo frío)",
+              "fr": "frire"
+            },
+            {
+              "es": "gemir por algo (yo gimo por algo)",
+              "fr": "gémir à cause de quelque chose"
             }
           ]
         },
